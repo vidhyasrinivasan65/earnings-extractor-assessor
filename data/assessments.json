@@ -14220,5 +14220,870 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-11-28T06:38:04+08:00"
+  },
+  {
+    "accession": "0001213900-26-122000",
+    "cik": "1838987",
+    "company": "SunPower Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 65,090 thousand (65.09 millions), but the 10-Q for the quarter ended 30 September 2026 is not filed yet."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds the GAAP loss of (51,978) thousand (-51.978 millions), but the 10-Q for the quarter ended 30 September 2026 is not filed yet."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty. The release gives no net income, only operating income."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty. The release gives no earnings per share."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Both quotes are in the release and hold their numbers (65,090 and (51,978) thousand). The check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "Revenue, operating income and the Q4 revenue target of 61.8 million are there. The release gives no net income or EPS, so the empty figures are not a fault."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable, but the release calls its figures preliminary and unaudited and the 10-Q is late; the extract does not say so, and the analyst should bear it in mind."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "65.09 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-09-30 under Revenues or RevenueFromContractWithCustomerExcludingAssessedTax. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "operating_income": {
+        "extracted": "-51.978 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-09-30 under OperatingIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "does not match",
+        "reason": "Revenue 65.09 against 54.858 last quarter (up 18.7%, about 10.2) bears out the first part, and the non-GAAP loss fell to 4,905 from 17,815 thousand. But the reported operating loss widened to 51.978 from 23.456, and margin fell to -79.9% from -42.8%."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "Headcount and revenue per employee are not in the fundamentals or the release tables. Operating margin fell to -79.9% from -42.8% last quarter and -2.5% a year ago, but that cannot test the headcount figures."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "Outlook. Non-GAAP opex fell to 25,580 from 44,214 thousand, consistent with cost cuts, but GAAP opex rose to 72,261 from 47,942 and the operating loss widened to 51.978 from 23.456. Q4 costs cannot be tested yet."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "A claim about the accounting function, not a figure. The release calls its results preliminary and unaudited, in line with the admission, and the 10-Q is not filed yet."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Mixed numbers fit balanced: revenue up 18.7% on last quarter (65.09 against 54.858) and the non-GAAP loss smaller, but the reported operating loss widened to 51.978 from 23.456 and 1.596 a year ago."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 65.09,
+        "this_quarter_from": "release",
+        "year_ago": 64.487,
+        "change_year": 0.9,
+        "previous_quarter": 54.858,
+        "change_quarter": 18.7
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": -51.978,
+        "this_quarter_from": "release",
+        "year_ago": -1.596,
+        "change_year": null,
+        "previous_quarter": -23.456,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": -13.69,
+        "change_year": null,
+        "previous_quarter": 6.894,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": -0.15,
+        "change_year": null,
+        "previous_quarter": 0,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": -79.85558457520357,
+        "this_quarter_from": "release",
+        "year_ago": -2.474917425217486,
+        "change_year": -77.4,
+        "previous_quarter": -42.757665244813886,
+        "change_quarter": -37.1
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": -21.229084931846728,
+        "change_year": null,
+        "previous_quarter": 12.566991140763426,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter revenue rose by $10.2 million over the second quarter and the non-GAAP operating loss fell to $4.9 million.",
+        "quote": "we are very pleased to report Q3’26 revenue of $65.1 million, an increase of $10.2 million over Q2’26, which led to a 3.6x reduction in our operating losses to $4.9 million vs. Q2’26.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says headcount fell from 705 to 640, raising annual revenue per employee from $369,000 to $406,000.",
+        "quote": "We have taken another step towards profitability by decreasing our headcount to 640 from 705 in Q3’26, driving our annual revenue per employee from $369,000 to $406,000",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the fourth quarter will be the first full quarter with the full cost cuts in effect.",
+        "quote": "The Q4’26 quarter will be the first full quarter in which the full cost cutting is effective.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the company's accounting has fallen short and Deloitte has been retained to take it over.",
+        "quote": "SunPower’s accounting has never met the zero-defect standards I enjoyed as the CEO of a Silicon Valley company, and we have now retained Deloitte",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO is pleased with revenue and the smaller loss, but admits accounting problems and two poor earlier quarters."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-29T06:37:43+08:00"
+  },
+  {
+    "accession": "0001628280-26-075606",
+    "cik": "1409171",
+    "company": "Titan Machinery Inc.",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 545,670 thousand (545.67 millions), but the 10-Q for the quarter ended 31 October 2026 is not filed yet."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 6,555 thousand (6.555 millions), but the 10-Q for the quarter ended 31 October 2026 is not filed yet."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 1,244 thousand (1.244 millions), but the 10-Q for the quarter ended 31 October 2026 is not filed yet."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 0.05, but the 10-Q for the quarter ended 31 October 2026 is not filed yet."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (545,670, 6,555 and 1,244 thousand, and 0.05). The check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, with guidance: the Agriculture revenue assumption, now down 10% to 15%, is captured with its quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable as it stands, but the guidance gives only the Agriculture assumption; the reaffirmed adjusted diluted loss per share of 1.25 to 1.75 is not in the extract."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "545.67 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under Revenues or RevenueFromContractWithCustomerExcludingAssessedTax. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "operating_income": {
+        "extracted": "6.555 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under OperatingIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "net_income": {
+        "extracted": "1.244 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under NetIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "diluted_eps": {
+        "extracted": "0.05 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under EarningsPerShareDiluted. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release tables: equipment margin 10.6% against 8.1% (361,325 less 323,118 against 459,912 less 422,448); net income 1.244 is a profit, as revenue fell 15.3%. But operating margin was 1.2% against 1.6% a year ago (-0.4 pts)."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release segment figures: Construction 79.5 against 76.7, Australia 46.5 against 29.9, Europe 61.0 against 117.0, Agriculture 358.7 against 420.9. Total revenue fell 15.3% on a year ago (545.67 against 644.51)."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the trend: revenue down 15.3% and operating income down 36.4% on a year ago (6.555 against 10.304). The reiterated adjusted pre-tax loss of 28 to 39 fits a nine-month pre-tax loss of 20,460 thousand."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Mixed numbers fit balanced: revenue down 15.3% and operating income down 36.4% on a year ago, but net income 1.244 against 1.198 and a turn from a loss of 9.15 last quarter; operating margin 1.2% against -0.5%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 545.67,
+        "this_quarter_from": "release",
+        "year_ago": 644.51,
+        "change_year": -15.3,
+        "previous_quarter": 496.384,
+        "change_quarter": 9.9
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 6.555,
+        "this_quarter_from": "release",
+        "year_ago": 10.304,
+        "change_year": -36.4,
+        "previous_quarter": -2.271,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 1.244,
+        "this_quarter_from": "release",
+        "year_ago": 1.198,
+        "change_year": 3.8,
+        "previous_quarter": -9.15,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.05,
+        "this_quarter_from": "release",
+        "year_ago": 0.05,
+        "change_year": 0.0,
+        "previous_quarter": -0.4,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 1.2012754961790093,
+        "this_quarter_from": "release",
+        "year_ago": 1.598733921894152,
+        "change_year": -0.4,
+        "previous_quarter": -0.45750870293965956,
+        "change_quarter": 1.7
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 0.22797661590338486,
+        "this_quarter_from": "release",
+        "year_ago": 0.18587764348109415,
+        "change_year": 0.0,
+        "previous_quarter": -1.8433309695719442,
+        "change_quarter": 2.1
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says better inventory health is improving equipment margins and helped deliver a profitable quarter despite lower revenue.",
+        "quote": "Our fiscal 2027 third quarter results reflect the progress we have made on inventory health, which is translating to meaningful improvement in equipment margins and helped us deliver a profitable quarter despite lower revenue",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says domestic Agriculture demand was as expected, Construction and Australia grew, and Europe stayed soft.",
+        "quote": "Demand across our domestic Agriculture business played out largely as we anticipated, and our Construction and Australia segments both delivered growth, while conditions in Europe remained soft.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says farm economics still weigh on equipment purchases and the company is reiterating its fiscal 2027 profitability assumptions.",
+        "quote": "Current farm economics continues to impact equipment purchasing decisions, as the late-summer lift in commodity prices was short-lived. Against that backdrop, we are reiterating our fiscal 2027 modeling assumptions for profitability measures",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO stresses margin gains and growth in Construction and Australia, but also lower revenue, soft Europe and weak farm economics at the bottom of the cycle."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-29T06:37:43+08:00"
+  },
+  {
+    "accession": "0001104659-26-131741",
+    "cik": "315189",
+    "company": "DEERE & CO",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 12,115, but the 10-K for the year ended 1 November 2026 is not filed yet."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty. The release gives only segment total operating profit (1,284), not operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 1,051, but the 10-K for the year ended 1 November 2026 is not filed yet."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 3.89, but the 10-K is not filed yet, and EPS for the last quarter of the year is never filed on its own."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All three quotes are in the release and hold their numbers (12,115, 1,051, 3.89). The check against the 10-K is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "Revenue, net income, diluted EPS and the FY27 net income outlook of 4.50 to 5.25 billion are there. The release gives no GAAP operating income, so the empty figure is not a fault."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the headline figures and the FY27 outlook, each with its exact quote, are what the analyst needs before 8:30 AM."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "12,115 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-11-01 under Revenues or RevenueFromContractWithCustomerExcludingAssessedTax. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": "1,051 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-11-01 under NetIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "diluted_eps": {
+        "extracted": "3.89 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-11-01 under EarningsPerShareDiluted. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The fundamentals do not reach the last cycle. Net income was 1,051 against 1,065 a year ago (-1.3%) and 1,379 last quarter (-23.8%); net margin 8.7% against 8.6%."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "Discipline is not a figure. Net margin held at 8.7% against 8.6% a year ago while revenue fell 2.3% (12,115 against 12,394), which is consistent with it."
+      },
+      "M3": {
+        "verdict": "does not match",
+        "reason": "Outlook against the trend: release tables show Production & Precision Ag (large ag) sales fell 15% (4,018 against 4,740) and its operating profit 33%; total revenue fell 2.3%. The FY27 outlook expects large ag up 5 to 15%."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the trend: revenue down 2.3% on a year ago and 3.9% on last quarter; net income down 23.8% on last quarter. The FY27 range of 4.50 to 5.25 billion spans FY26 net income of 4.860."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Mixed numbers fit balanced: revenue down 2.3% (12,115 against 12,394) and net income down 1.3% on a year ago, but net margin steady at 8.7% against 8.6%; net income down 23.8% on last quarter."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 12115,
+        "this_quarter_from": "release",
+        "year_ago": 12394.0,
+        "change_year": -2.3,
+        "previous_quarter": 12608.0,
+        "change_quarter": -3.9
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 1051,
+        "this_quarter_from": "release",
+        "year_ago": 1065.0,
+        "change_year": -1.3,
+        "previous_quarter": 1379.0,
+        "change_quarter": -23.8
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 3.89,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": 5.1,
+        "change_quarter": -23.7
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 8.67519603796946,
+        "this_quarter_from": "release",
+        "year_ago": 8.592867516540261,
+        "change_year": 0.1,
+        "previous_quarter": 10.9375,
+        "change_quarter": -2.3
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says results are structurally stronger than at the same point in the last cycle.",
+        "quote": "Our results are structurally stronger compared with the same point in the last cycle, and we delivered them while sustaining investments and continuing to return capital to shareholders.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the company executed with discipline even at cyclical lows.",
+        "quote": "Even at cyclical lows, we executed with discipline.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO sees early signs of improvement in large agriculture, led by North America.",
+        "quote": "As we enter fiscal 2027, we’re seeing early signs of improvement in large agriculture, led by North America,",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the outlook has a wider range of outcomes because of continued uncertainty in key end markets.",
+        "quote": "Given continued uncertainty in key end markets, our outlook reflects a wider range of outcomes.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO stresses disciplined execution and early signs of improvement, but also cyclical lows and continued uncertainty in key end markets."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-29T06:37:43+08:00"
+  },
+  {
+    "accession": "0001193125-26-479475",
+    "cik": "1333822",
+    "company": "SemiLEDs Corp",
+    "period_end": "2026-08-31",
+    "period_label": "quarter ended 31 August 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "confirmed",
+        "reason": "Matches the 10-K (6.417 millions, full year less nine months, filed 2026-11-27) within 0.016 per cent; the quote holds 6,416 thousand."
+      },
+      "operating_income": {
+        "verdict": "confirmed",
+        "reason": "Matches the 10-K (0.453 millions, full year less nine months, filed 2026-11-27) within 0.221 per cent; the quote holds 454 thousand."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 640 thousand (0.64 millions), but the 10-K gives no three-month net income for the quarter ended 31 August 2026."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 0.08, but EPS for the last quarter of the fiscal year is never filed on its own in the 10-K."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Revenue (6.416) and operating income (0.454) are confirmed against the 10-K. The net income (640 thousand) and EPS (0.08) quotes are in the release and hold their numbers; no quarterly filing exists for them."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no numeric guidance, only a warning that results may vary, so the empty guidance is not a fault."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the four figures, each with its exact quote, and the warning about buy-sell orders are what the analyst needs before 8:30 AM."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "6.416 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": "6.417 USD millions (Revenues, 2026-06-01 to 2026-08-31, 92 days, 10-K (full year less nine months) filed 2026-11-27)",
+        "filed_value": 6.417,
+        "filed_tag": "Revenues",
+        "filed_form": "10-K (full year less nine months)",
+        "filed_on": "2026-11-27",
+        "filed_period": "2026-06-01 to 2026-08-31, 92 days",
+        "difference": "0.016 per cent",
+        "match": true,
+        "note": "The filed figure matches the extracted one (the rule: within 0.5 per cent)."
+      },
+      "operating_income": {
+        "extracted": "0.454 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": "0.453 USD millions (OperatingIncomeLoss, 2026-06-01 to 2026-08-31, 92 days, 10-K (full year less nine months) filed 2026-11-27)",
+        "filed_value": 0.453,
+        "filed_tag": "OperatingIncomeLoss",
+        "filed_form": "10-K (full year less nine months)",
+        "filed_on": "2026-11-27",
+        "filed_period": "2026-06-01 to 2026-08-31, 92 days",
+        "difference": "0.221 per cent",
+        "match": true,
+        "note": "The filed figure matches the extracted one (the rule: within 0.5 per cent)."
+      },
+      "net_income": {
+        "extracted": "0.64 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-08-31 under NetIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "diluted_eps": {
+        "extracted": "0.08 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-08-31 under EarningsPerShareDiluted. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Revenue 6.417 against 9.074 last quarter (-29.3%). The claim leaves out the year-ago fall, from 13.225 (-51.5%), but its words are correct."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release tables: gross profit 1,481 on revenue 6,416 thousand (23.1%) against 2,460 on 9,074 (27.1%) last quarter."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Operating margin 7.1% against 15.6% last quarter (-8.5 pts), as the fundamentals show; it was -7.5% a year ago."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the trend: revenue swung from 13.225 a year ago to 9.074 last quarter and 6.417 now (-51.5% and -29.3%), and operating income fell 68.0% on last quarter."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Revenue fell 29.3% on last quarter and 51.5% on a year ago, and operating margin fell to 7.1% from 15.6%, which fits cautious, though the quarter turned a profit against a year-ago loss of 1.194."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 6.417,
+        "this_quarter_from": "10-K",
+        "year_ago": 13.225,
+        "change_year": -51.5,
+        "previous_quarter": 9.074,
+        "change_quarter": -29.3
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 0.453,
+        "this_quarter_from": "10-K",
+        "year_ago": -0.986,
+        "change_year": null,
+        "previous_quarter": 1.415,
+        "change_quarter": -68.0
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 0.64,
+        "this_quarter_from": "release",
+        "year_ago": -1.194,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.08,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": 0.18,
+        "change_quarter": -55.6
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 7.059373539036934,
+        "this_quarter_from": "10-K",
+        "year_ago": -7.455576559546313,
+        "change_year": 14.5,
+        "previous_quarter": 15.594004849019177,
+        "change_quarter": -8.5
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 9.973507869721054,
+        "this_quarter_from": "release",
+        "year_ago": -9.028355387523629,
+        "change_year": 19.0,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue fell to $6.4 million from $9.1 million in the third quarter.",
+        "quote": "Revenue for the fourth quarter of fiscal 2026 was $6.4 million, compared to $9.1 million in the third quarter of fiscal 2026.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin fell to 23% from 27% in the third quarter.",
+        "quote": "GAAP gross margin for the fourth quarter of fiscal 2026 decreased to 23%, compared to 27% for the third quarter of fiscal 2026.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Operating margin fell to 7% from 16% in the third quarter.",
+        "quote": "Operating margin for the fourth quarter of fiscal 2026 decreased to 7%, compared to 16% for the third quarter of fiscal 2026.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects more buy-sell equipment orders in fiscal 2027, so its revenue and costs may vary a great deal from quarter to quarter.",
+        "quote": "As a result of these purchase orders and the associated uncertainty of the business, the Company’s revenue, cost of revenues, receivables, inventories and customer deposits may vary significantly over future quarters.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "cautious",
+      "reason": "The release reports falls in revenue and margins on the quarter and warns that results may vary significantly over future quarters."
+    },
+    "picked_from_radar": true,
+    "filing_found": true,
+    "recheck": false,
+    "assessed_at": "2026-11-29T06:37:43+08:00"
   }
 ]
