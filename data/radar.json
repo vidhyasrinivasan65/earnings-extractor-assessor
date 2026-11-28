@@ -125,6 +125,15 @@
       "results_filings": 7,
       "new": 0,
       "offline": false
+    },
+    {
+      "run_at": "2026-11-29T06:08:02+08:00",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "hits": 3,
+      "results_filings": 2,
+      "new": 2,
+      "offline": false
     }
   ],
   "filings": {
@@ -57141,7 +57150,37 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1901637/000092708926000198/0000927089-26-000198-index.htm",
       "first_seen": "2026-11-27T06:08:11+08:00"
+    },
+    "0001193125-26-479597": {
+      "accession": "0001193125-26-479597",
+      "file_date": "2026-11-27",
+      "company": "Fidelity Core Real Estate Fund",
+      "tickers": [],
+      "cik": "1953520",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1953520/000119312526479597/0001193125-26-479597-index.htm",
+      "first_seen": "2026-11-29T06:08:02+08:00"
+    },
+    "0001193125-26-479475": {
+      "accession": "0001193125-26-479475",
+      "file_date": "2026-11-27",
+      "company": "SemiLEDs Corp",
+      "tickers": [
+        "LEDS"
+      ],
+      "cik": "1333822",
+      "form": "8-K",
+      "items": [
+        "2.02"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
+      "first_seen": "2026-11-29T06:08:02+08:00"
     }
   },
-  "updated_at": "2026-11-28T06:08:17+08:00"
+  "updated_at": "2026-11-29T06:08:02+08:00"
 }
