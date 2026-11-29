@@ -15085,5 +15085,432 @@
     "filing_found": true,
     "recheck": false,
     "assessed_at": "2026-11-29T06:37:43+08:00"
+  },
+  {
+    "accession": "0001628280-26-075606",
+    "cik": "1409171",
+    "company": "Titan Machinery Inc.",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 545,670 thousand (545.67 millions), but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 6,555 thousand (6.555 millions), but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 1,244 thousand (1.244 millions), but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 0.05, but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (545,670, 6,555 and 1,244 thousand, and 0.05). The 10-Q check is still to come; the filed figures could not be read today."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, with guidance: the Agriculture revenue assumption, now down 10% to 15%, is captured with its quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable as it stands, but the guidance gives only the Agriculture assumption; the reaffirmed adjusted diluted loss per share of 1.25 to 1.75 is not in the extract."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "545.67 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "6.555 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "1.244 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.05 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release tables: equipment margin 10.6% against 8.1% a year ago (361,325 less 323,118 against 459,912 less 422,448); net income 1,244 thousand is a profit while revenue fell to 545,670 from 644,510. Operating margin was 1.2% against 1.6%."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release segment table: Construction 79,483 against 76,701 (+3.6%), Australia 46,484 against 29,856 (+55.7%), Europe 61,015 against 117,012 (-47.9%), Agriculture 358,688 against 420,941 (-14.8%)."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the trend in the release tables: revenue 545,670 against 644,510 and operating income 6,555 against 10,304 a year ago. The reiterated adjusted pre-tax loss of 28.0 to 39.0 fits a nine-month pre-tax loss of 20,460 thousand."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Release tables show mixed numbers that fit balanced: revenue 545,670 against 644,510 and operating income 6,555 against 10,304 a year ago, but net income 1,244 against 1,198 and equipment margin 10.6% against 8.1%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 545.67,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 6.555,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 1.244,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.05,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 1.2012754961790093,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 0.22797661590338486,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says better inventory health is improving equipment margins and helped deliver a profitable quarter despite lower revenue.",
+        "quote": "Our fiscal 2027 third quarter results reflect the progress we have made on inventory health, which is translating to meaningful improvement in equipment margins and helped us deliver a profitable quarter despite lower revenue",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says domestic Agriculture demand was as expected, Construction and Australia grew, and Europe stayed soft.",
+        "quote": "Demand across our domestic Agriculture business played out largely as we anticipated, and our Construction and Australia segments both delivered growth, while conditions in Europe remained soft.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says farm economics still weigh on equipment purchases and the company is reiterating its fiscal 2027 profitability assumptions.",
+        "quote": "Current farm economics continues to impact equipment purchasing decisions, as the late-summer lift in commodity prices was short-lived. Against that backdrop, we are reiterating our fiscal 2027 modeling assumptions for profitability measures",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO stresses margin gains and growth in Construction and Australia, but also lower revenue, soft Europe and weak farm economics at the bottom of the cycle."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-30T06:37:53+08:00"
+  },
+  {
+    "accession": "0001104659-26-131741",
+    "cik": "315189",
+    "company": "DEERE & CO",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 12,115, but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty. The release gives only segment total operating profit (1,284), not GAAP operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 1,051, but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 3.89, but the filed figures could not be read today: data.sec.gov was blocked (403) and sec_cache/ was too old to use."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All three quotes are in the release and hold their numbers (12,115, 1,051, 3.89). The check against the filed figures is still to come; they could not be read today."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "Revenue, net income, diluted EPS and the FY27 net income outlook of 4.50 to 5.25 billion are there. The release gives no GAAP operating income, so the empty figure is not a fault."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the headline figures and the FY27 outlook, each with its exact quote, are what the analyst needs before 8:30 AM."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "12,115 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": "1,051 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "3.89 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "Neither the fundamentals nor the release tables reach the last cycle. Release tables: net income 1,051 against 1,065 a year ago; fully diluted EPS 3.89 against 3.93."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "Discipline is not a figure. Release tables: net margin 8.7% against 8.6% a year ago (1,051 of 12,115 against 1,065 of 12,394), which is consistent with it, but cannot test it."
+      },
+      "M3": {
+        "verdict": "does not match",
+        "reason": "Outlook against the trend: release tables show Production & Precision Ag (large ag) sales 4,018 against 4,740 (-15%) and its operating profit 406 against 604 (-33%). The FY27 outlook expects it up 5 to 15%."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the trend in the release tables: revenue 12,115 against 12,394 (-2%), total operating profit 1,284 against 1,351 (-5%). The FY27 range of 4.50 to 5.25 billion spans FY26 net income of 4,860."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Release tables show mixed numbers that fit balanced: revenue 12,115 against 12,394 and net income 1,051 against 1,065 a year ago, but net margin steady at 8.7% against 8.6%; Small Ag and C&F sales up 10% and 12%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 12115,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 1051,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 3.89,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 8.67519603796946,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says results are structurally stronger than at the same point in the last cycle.",
+        "quote": "Our results are structurally stronger compared with the same point in the last cycle, and we delivered them while sustaining investments and continuing to return capital to shareholders.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the company executed with discipline even at cyclical lows.",
+        "quote": "Even at cyclical lows, we executed with discipline.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO sees early signs of improvement in large agriculture, led by North America.",
+        "quote": "As we enter fiscal 2027, we’re seeing early signs of improvement in large agriculture, led by North America,",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the outlook has a wider range of outcomes because of continued uncertainty in key end markets.",
+        "quote": "Given continued uncertainty in key end markets, our outlook reflects a wider range of outcomes.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO stresses disciplined execution and early signs of improvement, but also cyclical lows and continued uncertainty in key end markets."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-30T06:37:53+08:00"
   }
 ]
