@@ -1,0 +1,776 @@
+Company: Quantum Space, Inc. (CIK 2145371)
+Accession: 0001213900-26-124660
+Results released: 2026-11-30
+Press release: https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm
+Saved: 2026-12-02T06:08:31+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 28 ea031258801ex99-1.htm AUDITED CONSOLIDATED FINANCIAL STATEMENTS OF QUANTUM SPACE, LLC AS OF AND FOR THE YEARS ENDED DECEMBER 31, 2025 AND 2024
+Exhibit 99.1
+INDEX TO CONSOLIDATED FINANCIAL STATEMENTS
+QUANTUM SPACE, LLC
+Audited Consolidated Financial Statements for the Years Ended December 31, 2025 and 2024
+Report of Independent Registered Public Accounting Firm — WithumSmith+Brown, PC, New York, New York (PCAOB ID: 100) | F-2
+Consolidated Balance Sheets as of December 31, 2025 and 2024 | F-3
+Consolidated Statements of Operations for the Years Ended December 31, 2025 and 2024 | F-4
+Consolidated Statements of Changes in Members’ Deficit and Mezzanine Equity for the Years Ended December 31, 2025 and 2024 | F-5
+Consolidated Statements of Cash Flows for the Years Ended December 31, 2025 and 2024 | F-6
+Notes to Consolidated Financial Statements | F-7
+F-1
+REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+To the Board of Directors and Members of
+Quantum Space, LLC:
+Opinions on the Financial Statements
+We have audited the accompanying consolidated balance sheets of Quantum Space, LLC (the “Company”) as of December 31, 2025 and 2024, and the related consolidated statements of operations, members’ deficit, and mezzanine equity and cash flows for the years ended December 31, 2025 and 2024, and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2025 and 2024, and the results of its operations and its cash flows for the years ended December 31, 2025 and 2024, in conformity with accounting principles generally accepted in the United States of America.
+Substantial Doubt About the Company’s Ability to Continue as a Going Concern
+The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has suffered recurring losses from operations, has experienced negative cash flows from operating activities since inception, and has an accumulated deficit, that raise substantial doubt about its ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of this uncertainty.
+Basis for Opinions
+These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on these financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to Quantum Space, LLC in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB and in accordance with auditing standards generally accepted in the United States of America. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits, we are required to obtain an understanding of internal control over financial reporting but not for the purpose of expressing an opinion on the effectiveness of the entity’s internal control over financial reporting. Accordingly, we express no such opinion.
+Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion.
+/s/ WithumSmith+Brown, PC
+We have served as the Company’s auditor since 2026.
+New York, New York
+August 12, 2026
+F-2
+QUANTUM SPACE, LLC
+CONSOLIDATED BALANCE SHEETS
+(in thousands, except units)
+December 31, 2025 | December 31, 2024
+ASSETS
+Current assets
+Cash | $ | 4,423 | $ | 703
+Accounts receivable | 2,741 | 223
+Prepaid expenses and other current assets | 3,850 | 910
+Deferred costs, current | 1,680 | 9,522
+Total current assets | 12,694 | 11,358
+Property and equipment, net | 2,486 | 28
+Finance lease right-of-use assets, net | 955 | —
+Operating lease right-of-use assets, net | 3,337 | 684
+Intangible assets, net | 7,069 | 584
+Deferred costs | — | 1,680
+Other assets | 878 | 54
+Total assets | $ | 27,419 | $ | 14,388
+LIABILITIES, MEZZANINE EQUITY, AND MEMBERS’ DEFICIT
+Current liabilities
+Accounts payable | $ | 2,963 | $ | 3,955
+Accrued expenses and other current liabilities | 586 | 704
+Operating lease liabilities, current | 371 | 258
+Contingent consideration, current | 2,200 | —
+Debt | 3,700 | 5,000
+Finance lease liabilities, current | 493 | —
+Side letter right liability | — | 5,383
+Total current liabilities | 10,313 | 15,300
+Operating lease liabilities, non-current | 2,963 | 520
+Indemnification holdback liability | 1,320 | —
+Finance lease liabilities, non-current | 424 | —
+Total liabilities | 15,020 | 15,820
+Commitments and contingencies (Note 16)
+Mezzanine equity
+Junior preferred units: no par value, 80,000,000 units authorized, issued and outstanding as of December 31, 2025, and 2024; liquidation preference of $8,000 as of December 31, 2025 and 2024 | 7,931 | 7,931
+Series A preferred units: no par value, 65,228,979 units authorized, 59,489,858 units issued and outstanding as of December 31, 2025, and 50,375,935 units authorized, 29,135,104 units issued and outstanding as of December 31, 2024, respectively; liquidation preference of $64,627 and $38,749 as of December 31, 2025 and 2024, respectively | 75,266 | 38,612
+Series A-1 preferred units: no par value, 24,918,556 and 0 units authorized as of December 31, 2025 and 2024, respectively; no units issued and outstanding as of December 31, 2025 and 2024 | — | —
+Total mezzanine equity | 83,197 | 46,543
+Common units: no par value, 199,800,000 and 145,600,000 units authorized as of December 31, 2025 and 2024, respectively; no units issued and outstanding as of December 31, 2025 and 2024 | — | —
+Additional paid-in capital | 6,606 | 4,518
+Accumulated deficit | (77,404 | ) | (52,493 | )
+Total members’ deficit | (70,798 | ) | (47,975 | )
+Total liabilities, mezzanine equity, and members’ deficit | $ | 27,419 | $ | 14,388
+The accompanying notes are an integral part of these consolidated financial statements.
+F-3
+QUANTUM SPACE, LLC
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(in thousands)
+Years Ended December 31,
+2025 | 2024
+Revenue | $ | 13,563 | $ | 1,725
+Other income | — | 1,000
+Total revenue and other income | 13,563 | 2,725
+Operating expenses
+Direct costs | 11,442 | 1,341
+Selling, general and administrative | 8,448 | 9,265
+Research and development | 11,577 | 8,012
+Depreciation and amortization | 432 | 4
+Total operating expenses | 31,899 | 18,622
+Loss from operations | (18,336 | ) | (15,897 | )
+Other income (expense)
+Interest expense | (1,162 | ) | (424 | )
+Interest income | 255 | 62
+Other expense, net | (5,668 | ) | (2,960 | )
+Total other income (expense), net | (6,575 | ) | (3,322 | )
+Net loss | $ | (24,911 | ) | $ | (19,219 | )
+The accompanying notes are an integral part of these consolidated financial statements.
+F-4
+QUANTUM SPACE, LLC
+CONSOLIDATED STATEMENTS OF CHANGES IN MEMBERS’ DEFICIT AND MEZZANINE EQUITY
+(in thousands, except units)
+Junior | Series A | Total | Additional | Total
+Preferred Units | Preferred Units | Mezzanine | Paid-In | Accumulated | Members’
+Units | Amount | Units | Amount | Equity | Capital | Deficit | Deficit
+Balance as of January 1, 2024 | 80,000,000 | $ | 7,931 | 25,605,207 | $ | 33,943 | $ | 41,874 | $ | 1,982 | $ | (33,274 | ) | $ | (31,292 | )
+Issuance of Series A preferred units, net of issuance costs of $25 | — | — | 3,529,897 | 4,669 | 4,669 | — | — | —
+Issuance of warrants | — | — | — | — | — | 328 | — | 328
+Unit-based compensation expense | — | — | — | — | — | 2,208 | — | 2,208
+Net loss | — | — | — | — | — | — | (19,219 | ) | (19,219 | )
+Balance as of December 31, 2024 | 80,000,000 | $ | 7,931 | 29,135,104 | $ | 38,612 | $ | 46,543 | $ | 4,518 | $ | (52,493 | ) | $ | (47,975 | )
+Issuance of Series A preferred units, net of issuance costs of $178 | — | — | 17,993,908 | 19,322 | 19,322 | — | — | —
+Issuance of Series A preferred units upon settlement of promissory notes | — | — | 5,739,108 | 8,092 | 8,092 | — | — | —
+Extinguishment of non-SLR holders existing Series A preferred units | — | — | (6,450,895 | ) | (8,580 | (8,580 | ) | — | — | —
+Issuance of Series A preferred units to non-SLR holders upon February 2025 amendment | — | — | 7,917,035 | 12,437 | 12,437 | — | — | —
+Settlement of side letter right | — | — | 5,155,598 | 5,383 | 5,383 | — | — | —
+Substantial premium on issuance of convertible notes | — | — | — | — | — | 400 | — | 400
+Unit-based compensation expense | — | — | — | — | — | 1,688 | — | 1,688
+Net loss | — | — | — | — | — | — | (24,911 | ) | (24,911 | )
+Balance as of December 31, 2025 | 80,000,000 | $ | 7,931 | 59,489,858 | $ | 75,266 | $ | 83,197 | $ | 6,606 | $ | (77,404 | ) | $ | (70,798 | )
+The accompanying notes are an integral part of these consolidated financial statements.
+F-5
+QUANTUM SPACE, LLC
+Consolidated Statements of Cash Flows
+Years Ended December 31,
+2025 | 2024
+Cash Flows from Operating Activities:
+Net loss | $ | (24,911 | ) | $ | (19,219 | )
+Adjustments to reconcile net loss to net cash used in operating activities:
+Depreciation and amortization | 432 | 4
+Unit-based compensation expense | 1,688 | 2,208
+Change in fair value of financial instruments | — | 2,911
+Expense related to recognition of side letter right liability | — | 102
+Expense related to non-SLR holder’s Series A preferred units | 3,857 | —
+Noncash lease expense | 386 | 335
+Loss on extinguishment of debt | 1,811 | —
+Net changes in operating assets and liabilities:
+Accounts receivable, net | (2,518 | ) | (205 | )
+Deferred costs | 9,522 | (1,377 | )
+Prepaid expenses and other current assets | (3,440 | ) | (923 | )
+Other assets | (182 | ) | (54 | )
+Accounts payable | (1,375 | ) | 2,558
+Accrued expenses and other current liabilities | 1,164 | 351
+Operating lease liabilities | (484 | ) | (238 | )
+Net cash used in operating activities | (14,050 | ) | (13,547 | )
+Cash Flows from Investing Activities:
+Purchase of property and equipment | (654 | ) | (32 | )
+Receipt of government grant | 500 | 500
+Acquisition of Phase Four, Inc. assets | (1,100 | ) | —
+Acquisition of intangible assets | (173 | ) | (256 | )
+Net cash (used in) provided by investing activities | (1,427 | ) | 212
+Cash flows from Financing Activities:
+Proceeds from issuance of promissory notes | — | 5,000
+Proceeds from issuance of Series A preferred units, net of issuance costs | 19,322 | 4,669
+Payment of finance leases | (125 | ) | —
+Net cash provided by financing activities | 19,197 | 9,669
+Net change in cash | 3,720 | (3,666 | )
+Cash, beginning of period | 703 | 4,369
+Cash, end of period | $ | 4,423 | $ | 703
+Supplemental disclosures of cash flow information:
+Cash paid for interest | $ | 1,567 | $ | 20
+Supplemental disclosure of non-cash investing and financing activity:
+Purchases of property and equipment included in accounts payable | $ | 383 | $ | —
+Fair value of contingent consideration due to Phase Four, Inc. | 2,200 | —
+Settlement of promissory notes into Series A preferred units | 8,092 | —
+Settlement of side letter right | 5,383 | —
+Extinguishment of non-SLR holders existing Series A preferred units | 8,580 | —
+Issuance of Series A preferred units to non-SLR holders upon February 2025 amendment | 12,437 | —
+Issuance of warrants to acquire license | — | 328
+The accompanying notes are an integral part of these consolidated financial statements.
+F-6
+QUANTUM SPACE, LLC
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+NOTE 1 — ORGANIZATION AND NATURE OF BUSINESS
+Quantum Space, LLC (“Quantum Space” or the “Company” or “its”) is a Delaware limited liability company formed on May 19, 2021. The Company is headquartered in Rockville, Maryland. The Company is building the next generation of advanced maneuverable spacecraft to revolutionize the new orbital economy. The Company also delivers space-based services to U.S. government and commercial enterprises operating across multiple orbital regimes.
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS
+Basis of Presentation and Principles of Consolidation
+The accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) as determined by the Financial Accounting Standards Board (“FASB”). The consolidated financial statements include the accounts of the Company and its wholly owned subsidiaries. All intercompany balances and transactions have been eliminated in consolidation. All information presented in tabular form is in thousands except if otherwise noted.
+Use of Estimates
+The preparation of consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, the disclosure of contingent assets and liabilities as of the date of the financial statements and the reported amounts of revenue and expenses during the reporting periods. Significant estimates and assumptions reflected in these consolidated financial statements include, but are not limited to, selection of the method to measure progress toward completion, determination of transaction price, fair value of assets acquired and liabilities assumed in a business combination, fair value of financial instruments, unit-based compensation expense, and the incremental borrowing rate for the determination of the Company’s right-of-use (“ROU”) assets and lease liabilities. Due to the inherent uncertainty involved in making estimates, actual results could differ from those estimates which could have a material effect on the financial condition and results of operations in future periods.
+The Company bases its estimates and assumptions on historical experience, industry data, and other factors, including the current economic environment and various other judgments that it believes to be reasonable under the circumstances. The Company adjusts such estimates and assumptions when facts and circumstances dictate. Changes in those estimates resulting from continuing changes in the economic environment will be reflected in the consolidated financial statements in future periods.
+Going Concern
+The Company’s operations are subject to significant risk and uncertainties, including financial, operational, and technological risks, including the potential risk of business failure. The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the settlement of liabilities in the ordinary course of business. The Company’s commitments, together with the expected cash required to fund planned operations, are expected to exceed the Company’s cash on hand, forecasted operating cash flows, and other funds available within one year after the date these consolidated financial statements are issued.
+Management has evaluated whether its plans alleviate the conditions that raise substantial doubt about the Company’s ability to continue as a going concern. As of December 31, 2025, the Company had working capital of approximately $2.4 million, current liabilities of $10.3 million and approximately $4.4 million in cash. The Company does not have sufficient liquidity to meet its anticipated obligations over the next year from the date of the issuance of these financial statements. Management’s plans primarily consist of seeking additional debt or equity financing and generating future revenue associated with Company’s services. However, as of the date these consolidated financial statements were issued, these plans are dependent on future events outside the Company’s control, and management cannot conclude that such plans are probable of being effectively implemented or, if implemented, probable of mitigating the conditions that raise substantial doubt within one year after the date these consolidated financial statements are issued. The Company has access to funds from those events described in Note 20 — Subsequent Events to fund the working capital needs of the Company until a potential business combination, however such events cannot be certain. Accordingly, management has concluded that its plans do not alleviate substantial doubt about the Company’s ability to continue as a going concern.
+F-7
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+The consolidated financial statements do not include any adjustments relating to the recoverability or classification of recorded asset amounts or the amounts or classification of liabilities that might result from the outcome of this uncertainty.
+Certain Significant Risks and Uncertainties
+Financial instruments that potentially subject the Company to concentration of credit risk consist principally of cash. The cash levels held at banks may be in excess of federally insured limits. The Company limits its exposure to credit loss by maintaining its cash with highly rated financial institutions. Historically, the Company has not experienced material losses on its deposits of cash.
+The Company’s revenue and credit relationships are primarily concentrated within the United States Government which represents a concentration risk but a low credit risk. For the year ended December 31, 2025, two customers accounted for 87% and 10% of the Company’s total revenue. For the year ended December 31, 2024, four customers accounted for 43%, 23%, 13% and 10% of the Company’s total revenue. The customer which accounted for 13% of the Company’s total revenue for the year ended December 31, 2024 was a non-United Statements Government entity. As of December 31, 2025, two customers accounted for 82% and 13% of the Company’s accounts receivable. As of December 31, 2024, three customers accounted for 47%, 37%, and 14% of the Company’s accounts receivable. The customer which accounted for 14% of the Company’s total accounts receivable as of December 31, 2024 was a non-United Statements Government entity.
+Cash and Cash Equivalents
+Cash consists of cash held in checking and savings accounts. The Company considers all highly liquid investments with original maturities of three months or less as of the balance sheet date to be cash equivalents. As of December 31, 2025 and 2024, there were no cash equivalents or restricted cash.
+Accounts Receivable
+Accounts receivables are recorded at amortized cost, less any allowance for any potential or expected credit losses, and do not bear interest. These allowances are based on the Company’s assessment of the creditworthiness of each counterparty, historical collections experience, the collectability of accounts by considering the age of each outstanding invoice, and an evaluation of expected risk of credit loss based on current conditions and reasonable and supportable forecasts of future economic conditions over the life of the receivable. Delinquent balances are written off when management determines that collection is unlikely. Historically, the Company has not experienced any significant credit-related losses. Accordingly, historical write-offs of accounts receivable have not occurred and as of December 31, 2025 and 2024, the Company has not recorded an allowance for current expected credit losses.
+F-8
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+Deferred Costs
+The Company capitalizes incremental costs incurred to fulfill a contract with a customer when those costs (i) relate directly to an identified contract, (ii) are expected to generate or enhance resources that will be used in satisfying performance obligations, and (iii) are expected to be recovered through contract revenues. Costs that do not meet all three criteria are expensed as incurred. These capitalized costs primarily include costs of materials consumed in fulfilling a contract prior to transfer of control to the customer, and are accumulated and classified within deferred costs on the consolidated balance sheet to the extent they relate to items that have not yet been transferred to a customer or used in enhancing the resource that will satisfy the performance obligation. Capitalized costs are then recognized in direct costs in the consolidated statements of operations consistent with the pattern of revenue recognition for the associated performance obligation. During the years ended December 31, 2025 and 2024, $9.5 million and $0 million were amortized into direct costs. The Company evaluates capitalized costs for impairment at each reporting date and an impairment loss is recognized to the extent the carrying amount of the capitalized costs exceeds the remaining amount of consideration the Company expects to receive in exchange for the goods or services to which the costs related, less the costs that relate directly to providing those goods or services that have not yet been recognized as expenses. No impairment charges have been recognized for the years ended December 31, 2025 and 2024.
+Prepaid Expenses and Other Current Assets
+Prepayments generally consist of costs related to prepaid launch services and other general prepayments, such as for rent. Prepaid launch services costs are related to prepayments made for the launch of the Ranger Spacecraft.
+As of December 31, 2024, the Company recorded $0.5 million related to a government grant receivable within prepaid expenses and other current assets. Refer to the “Government Grant” section below for additional information.
+Property and Equipment, Net
+Property and equipment, net is stated at cost, less accumulated depreciation. Depreciation is calculated using the straight-line method over the estimated useful lives of the related assets as follows:
+Asset | Estimated Useful Life
+Computers and equipment | 3 years
+Warehouse and manufacturing equipment | 2 – 10 years
+Leasehold improvement | Shorter of the remaining lease term or 10 years
+Expenditures for maintenance and repairs are expensed as incurred, and expenditures that materially extend the useful lives of assets are capitalized. Upon retirement or disposal of property and equipment, the related cost and accumulated depreciation are removed from the accounts, and any resulting gain or loss is recognized in the accompanying consolidated statements of operations during the period realized. Costs for property and equipment not yet placed into service, including advance payments for materials and equipment and payments made in accordance with contractual progress milestones, are capitalized as construction-in-progress and will be depreciated in accordance with the above guidelines once placed into service.
+Leases
+The Company determines if an arrangement is a lease or contains a lease at inception. Lease classification is determined at the lease commencement date when the leased assets are made available for use. Operating and finance lease liabilities are recognized based on the present value of the remaining lease payments, discounted using the discount rate for the lease at the commencement date. As the Company’s leases typically do not provide an implicit interest rate, the Company uses the incremental borrowing rate based on the information available at the lease commencement date in determining the present value of the lease payments. The Company’s incremental borrowing rate is the rate of interest that it would have to borrow on a collateralized basis over a similar term and amount in a similar environment. Operating lease right-of-use assets and finance lease right-of-use assets are generally recognized based on the amount of the initial measurement of the lease liability, plus any lease payments made at or before the commencement date, less lease incentives received, plus any initial direct costs incurred by the Company. Lease expense for operating lease payments is recognized on a straight-line basis over the lease term. For finance leases, interest expense is recognized on the lease liability, and the right-of-use asset is amortized over the lease term.
+F-9
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+The Company has elected, as a practical expedient, to account for lease and non-lease components by class of underlying asset as a single lease component. Lease payments do not include variable lease payments other than those that depend on an index or rate. Variable lease payments that depend on an index or rate are measured using the index or rate in effect at the commencement date and included in the calculation of lease payments.
+The Company elected the short-term lease recognition exemption for all leases that qualify. Therefore, leases with an initial term of 12 months or less are not recorded on the consolidated balance sheets. Instead, lease payments are recognized as lease expense on a straight-line basis over the lease term. The depreciable life of the ROU assets and leasehold improvements are limited by the expected lease term unless the Company is reasonably certain of a transfer of title or purchase option.
+One lease includes an option to renew which is included in the Company’s determination of the Company’s ROU asset and lease liability for the specified lease. The exercise of lease renewal options is typically at the Company’s sole discretion. For leases with lease renewal options, the Company evaluates the renewal options and when they are reasonably certain of exercise, the Company includes the renewal period in the lease term.
+Intangible Assets, Net
+The Company’s intangible assets primarily include trademarks, developed technologies, customer contracts and other. The Company has determined that trademarks have an indefinite-life.
+The Company evaluates the recoverability of indefinite-life intangible assets on an annual basis or when events or changes in circumstances indicate that these assets may be impaired. The Company performs a qualitative assessment to determine whether it is more likely than not that an indefinite-life intangible asset is impaired; if not, no testing is required. If the qualitative assessment indicates it is more likely than not that the indefinite-life intangible asset is impaired, the entity performs a quantitative assessment, which consists of a comparison of the fair value of the asset with its carrying amount. The fair value techniques used require management judgment and estimates may include projected revenues, operating margins, cash flows, long-term growth rates, discount rates, and selected market multiples. If the carrying value of an intangible asset exceeds its fair value, the Company will recognize an impairment loss in an amount equal to that excess. The Company conducts an annual impairment test on October 1 each year. There were no impairments of indefinite-life intangible assets during the years ended December 31, 2025 and 2024.
+Intangible assets such as developed technologies and customer contracts have finite useful lives and are amortized on a straight-line basis over their estimated useful lives, which vary depending on the type of intangible assets.
+Impairment of Long-Lived Assets
+The Company reviews long-lived assets, including property and equipment, intangible assets, and leases for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset or asset group may not be recoverable. Indicators of impairment may include, among other things, a significant decline in the market value of an asset, significant adverse changes in the business climate or legal environment, costs significantly in excess of amounts originally expected for the acquisition or construction of an asset, current-period operating or cash flow losses combined with a history of such losses or a forecast of continuing losses associated with the asset, or a current expectation that the asset will more likely than not be sold or otherwise disposed of significantly before the end of its previously estimated useful life. When such indicators are present, the Company evaluates recoverability by comparing the carrying amount of the asset or asset group to the estimated future undiscounted cash flows expected to result from its use and eventual disposition. If the carrying amount is not recoverable, an impairment loss is recognized for the amount by which the carrying value exceeds the asset’s fair value. No impairment losses were recognized during the years ended December 31, 2025, and 2024.
+Other assets
+Other assets represent parts expected to be used in the Company’s research and development activities.
+F-10
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+Fair Value Measurements
+The Company estimates fair value based on assumptions that active market participants would use in pricing an asset or liability in the principal or most advantageous market. When considering market participant assumptions in fair value measurements, the following fair value hierarchy distinguishes between observable and unobservable inputs. Fair value measurements are categorized according to the criteria below based on the lowest level of input that is significant to the overall fair value measurement of the instrument:
+● | Level 1 inputs: Quoted prices (unadjusted) in active markets for identical assets or liabilities that the reporting entity can access at the measurement date;
+● | Level 2 inputs: Inputs other than quoted prices included within Level 1 that are observable for the asset or liability, either directly or indirectly; and
+● | Level 3 inputs:Unobservable inputs for the asset or liability. These are used to measure fair value to the extent those observable inputs are not available, thereby allowing for situations in which there is minimal, if any, market activity for the asset or liability at the measurement date.
+The carrying amounts of cash, accounts receivable and accounts payable reflected in the Company’s consolidated balance sheets approximate fair value due to the short-term maturity of these instruments.
+Debt
+Debt represents amounts borrowed under the promissory notes agreement and the convertible notes agreement and are recorded at the principal amount outstanding. The Company has not incurred any debt issuance costs or lender fees associated with the debt held by the Company as of December 31, 2025 and 2024.
+Acquisitions
+The Company evaluates each acquisition to determine whether the transaction should be accounted for as a business combination or an asset acquisition under ASC 805, Business Combinations. The Company first applies a screen test to determine whether substantially all the fair value of the gross assets acquired is concentrated on a single identifiable asset or a group of similar identifiable assets. If the screen test is not completed, the Company further evaluates whether the acquired set includes, at a minimum, an input and a substantive process that together significantly contribute to the ability to create outputs.
+Acquisitions of assets or a group of assets that do not meet the definition of a business are accounted for as asset acquisitions under ASC 805-50, using the cost accumulation method, whereby the cost of the acquisition, including certain direct transaction costs, is allocated to the identifiable assets acquired on the basis of their relative fair values. No goodwill is recognized in an asset acquisition. The estimated fair value at the acquisition date is included in the cost of the acquired assets. Any subsequent changes in the estimated fair value are recorded in the consolidated statements of operations.
+Revenue
+For the years ended December 31, 2025 and 2024, the Company generated substantially all of its revenue from contracts with either commercial enterprises or the U.S. government.
+In accordance with ASC 606, Revenue from Contracts with Customers, the amount of revenue recognized for any goods or services reflects the consideration that the Company expects to be entitled to receive in exchange for these goods or services. To ensure compliance with authoritative revenue recognition requirements, the Company applies the following five-step approach: (1) identify the contract with a customer; (2) identify the performance obligations in the contract; (3) determine the transaction price; (4) allocate the transaction price to performance obligations in the contract; and (5) recognize revenue when or as a performance obligation is satisfied. A contract is accounted for when there has been approval and commitment from both parties, the rights of the parties are identified, payment terms are identified, the contract has commercial substance, and collectability of consideration is probable.
+F-11
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+The Company enters into contracts to provide hardware development, integration, engineering support, software modification, and related services under both firm-fixed-price (“FFP”) and time-and-materials (“T&M”) arrangements. For FFP arrangements, the Company recognizes revenue over time as the underlying goods and services are highly customized, do not have an alternative use to the Company, and the Company has an enforceable right to payment for performance completed to date. The selection of the method to measure progress toward completion requires judgment and is based on the nature of the products or services to be provided. Potential methods include an output method based on contractual milestone achievement, when management believes this method appropriately depicts performance, or an input method, such as the cost-to-cost method.
+For the Company’s T&M contracts, revenue is recognized over time as the services are performed as the customer simultaneously receives and consumes the benefits provided by the Company’s performance. The Company generally applies the right-to-invoice practical expedient as provided under ASC 606 because the invoiced amount corresponds directly with the value transferred to the customer for performance completed to date. Accordingly, revenue is recognized as services are performed and as reimbursable costs are incurred to the extent such amounts are contractually billable.
+The Company assesses the terms of each contract to determine whether application of the right-to-invoice practical expedient remains appropriate. The practical expedient would generally not be used in circumstances in which invoice amounts do not correspond directly with the value transferred to the customer, such as arrangements involving significant upfront fees, deferred pricing, milestone payments unrelated to performance, or other contractual billing features that distort the relationship between billings and services provided to date.
+Performance obligations under a contract are identified based on the goods or services that will be transferred to the customer that are both capable of being distinct and are distinct in the context of the contract. To the extent a contract includes multiple promised goods or services, the Company must apply judgment to determine whether the customer can benefit from the goods or services either on their own or together with other resources that are readily available to the customer, indicating that the goods or services are distinct, and if the promise to transfer the goods or services to the customer is separately identifiable from other promises in the contract, indicating that the goods or services are distinct in the context of the contract. If these criteria are not met, the promised services are accounted for as a single performance obligation.
+The transaction price is determined based on the consideration that the Company will be entitled to in exchange for transferring goods or services to the customer. Determining the transaction price requires significant judgment. If the contract contains a single performance obligation, the entire transaction price is allocated to the single performance obligation. Contracts that contain multiple performance obligations require an allocation of the transaction price to each performance obligation based on a relative stand-alone selling price basis. Stand-alone selling price is determined by the price at which the performance obligation is sold separately. If the stand-alone selling price is not observable through past transactions, the Company estimates the stand-alone selling price through an expected cost plus a margin approach.
+Performance obligations are largely satisfied over time. In addition, the Company’s contracts with customers generally do not include significant financing components. In the event a customer contract includes consideration payable to the customer, the Company recognizes the amounts payable to the customer as a reduction of the contract transaction price.
+F-12
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+Contracts are often modified to account for changes in contract specifications or requirements. The Company considers contract modifications to exist when the modification either creates new or changes existing enforceable rights and obligations. When a contract modification changes the scope or price and the additional performance obligations are at their stand-alone selling price, the original contract is terminated and the Company accounts for the change prospectively when the new goods or services to be transferred are distinct from those already provided. Contract modifications for goods or services that are not distinct from those already provided are accounted for as part of the existing contract either on a cumulative catch-up basis or prospective basis depending on the nature of the modification.
+Refer to Note 4 — Revenue for additional information regarding revenues.
+Direct Costs
+Direct costs on the consolidated statements of operations include the provision of services and costs of the production of goods which primarily consist of costs directly associated with generating revenues, including materials, labor, and subcontracting costs. For each of the contracts, management monitors the nature and amount of costs at the contract level, which forms the basis for estimating total costs to complete the contracts. For the Company, these costs are primarily associated with production, assembly, integration, testing, and other contract-specific efforts.
+Selling, General and Administrative
+Selling, general and administrative expenses primarily include employee compensation and benefits, including unit-based compensation for personnel supporting corporate operations, including executive leadership, finance, accounting, tax, legal, information technology, marketing, and human resources, along with office occupancy costs, professional services, amortization of the right-of-use asset for operating leases, and other general corporate expenses.
+Research and Development
+The Company conducts research and development activities, largely related to the design and development of the Ranger and QS-1 Spacecrafts. The costs incurred for conducting the research and development primarily include equipment, material, subcontractor costs, labor hours, rent, utilities, and maintenance. Such costs of research and development are expensed in the period incurred.
+Additionally, the Company utilizes various property and equipment in its research and development activities. The Company evaluates, on an asset-by-asset basis, the rationale for capitalization or expense. If the Company determines that the property or equipment has an alternative future use, after its use in the research and development activity, it is capitalized as a fixed asset. On the contrary, if it is determined that the property or equipment does not have an alternative future use after its use in the development research and development activity, the associated cost is recorded as a research and development expense.
+Unit-Based Compensation
+The Company accounts for unit-based compensation in accordance with the guidance in ASC 718, Compensation — Stock Compensation, which requires the measurement and recognition of compensation expense for all unit-based awards made to employees and nonemployees in the consolidated statements of operations.
+Unit-based compensation awards are issued to employees, directors, officers, and consultants for their services. The Company recognizes unit-based compensation based on the estimated fair value of the award on the date of the grant for equity classified awards and remeasures unit-based compensation based upon the fair value on each reporting date until settlement for liability classified awards. Unit-based compensation is recognized on a straight-line basis over the requisite service period, which is generally the vesting period of the award grant. For service-based awards subject to graded vesting, the Company recognizes compensation cost on a straight-line basis over the total requisite service period of the entire award, while ensuring that the amount of compensation cost recognized at any date is at least equal to the portion of the grant-date fair value of the award that is vested at that date. For performance-based awards, the Company only recognizes compensation cost if and when it is probable that the performance condition associated with the award will be satisfied on a straight-line basis over the total requisite service period of the entire award, while ensuring that the amount of compensation cost recognized at any date is at least equal to the portion of the grant-date fair value of the award that is vested at that date. Unit-based compensation for awards that are payable upon a future liquidity event is recognized only when a liquidity event occurs.
+F-13
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+Forfeitures are accounted for in the period in which they occur as a reversal of previously recognized compensation cost. The Company included unit-based compensation expense in the same category in which the award recipients’ payroll costs are classified.
+Other Expense, Net
+Other expense, net for the years ended December 31, 2025 and 2024 consists of the following (in thousands):
+Years Ended December 31,
+2025 | 2024
+Extinguishment loss on non-SLR holders existing Series A preferred units | $ | 3,857 | $ | —
+Loss on extinguishment of debt | 1,811 | —
+Change in fair value of financial instruments | — | 2,911
+Expense related to recognition of side letter right liability | — | 102
+Other income | — | (53 | )
+Total other expense, net | $ | 5,668 | $ | 2,960
+Income Taxes
+The Company is a limited liability company which is classified as a partnership for U.S. federal and state income tax purposes. Accordingly, the Company’s operations are not subject to income taxes. The Company’s owners separately account for their pro rata share of the Company’s income, deductions, losses and credits annually.
+Government Grant
+In May 2024, the Company was awarded a $1.0 million cash grant to fund construction of the Company’s spacecraft assembly, integration, test, and engineering facility. Of this, $0.5 million was received as of December 31, 2024. The Company accounts for the grant as a grant related to asset under the deferred income approach, recognizing grant income within other income on a systematic basis over the periods in which the entity recognizes the related costs. All qualifying expenses were incurred during the year ended December 31, 2024. As such, the Company recognized the full $1.0 million of grant income in the year ended December 31, 2024, recorded as other income within the consolidated statements of operations, and $0.5 million as a grant receivable as of December 31, 2024, recorded as a prepaid expenses and other current assets within the consolidated balance sheet. The receivable was collected during the year ended December 31, 2025. The Company was in compliance with all grant conditions as of December 31, 2025.
+Mezzanine Equity
+The Company classifies certain equity instruments as mezzanine equity when they contain redemption features that are not solely within the Company’s control. Under ASC 480-10-S99-3A and SEC Regulation S-X Rule 5-02, instruments that are redeemable for cash or other assets upon the occurrence of events not solely within the Company’s control are presented outside of permanent equity in a separate mezzanine section of the consolidated balance sheets.
+Mezzanine equity instruments are initially measured at fair value on the issuance date. The Company’s mezzanine equity instruments are not required to be remeasured periodically as there are neither redeemable nor probably of becoming redeemable. The Company classifies mezzanine equity in a separate caption between liabilities and members’ deficit on the balance sheet and disclose the terms of each issue, including redemption features and dividend rights.
+F-14
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND RECENT ACCOUNTING PRONOUNCEMENTS (cont.)
+Accounting Standards Adopted
+In December 2025, the FASB issued Accounting Standards Update (“ASU”) No. 2025-10, Accounting for Government Grants Received by Business Entities, which provides guidance on the recognition, measurement, and presentation of government grants. The ASU is effective for fiscal years beginning after December 15, 2028, and interim periods within fiscal years beginning after December 15, 2028. Early adoption is permitted. The guidance can be adopted on either a modified prospective, modified retrospective or full retrospective basis. The Company elected to early adopt this ASU on January 1, 2025 on a modified retrospective basis and there is no impact upon adoption.
+Accounting Standards Not Yet Adopted
+In December 2023, the FASB issued ASU No. 2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures (“ASU 2023-09”), to enhance the transparency and decision usefulness of income tax disclosures. ASU 2023-09 is effective for annual periods beginning after December 15, 2025 on a prospective basis and early adoption is permitted. The Company is currently evaluating the impact of the adoption of this standard on its disclosures.
+In November 2024, the FASB issued ASU No. 2024-03, Income Statement — Reporting Comprehensive Income — Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses (“ASU 2024-03”), and in January 2025, the FASB issued ASU No. 2025-01, Income Statement — Reporting Comprehensive Income — Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective Date, which clarified the effective date of ASU 2024-03. ASU 2024-03 requires public business entities to provide enhanced disclosures about certain categories of expenses in the notes to the financial statements. The guidance is intended to improve the transparency and decision usefulness of expense information provided to financial statement users. The ASU is effective for fiscal years beginning after December 15, 2026, and interim periods within fiscal years beginning after December 15, 2027. Early adoption is permitted. The Company is currently evaluating the impact of this standard on its disclosures.
+In December 2025, the FASB issued ASU No. 2025-11, Interim Reporting (Topic 270): Narrow-Scope Improvements (“ASU 2025-11”), which requires entities that present interim financial statements in accordance with U.S. GAAP to follow clarified guidance on the form, content, and required disclosures of those interim financial statements, including disclosure of events since the end of the last annual reporting period that have a material impact on the entity. The ASU is effective for interim periods within annual periods beginning after December 15, 2028. Early adoption is permitted and is effective on either a prospective basis or retrospective basis. The Company is currently evaluating the impact of this standard on its disclosures.
+NOTE 3 — ASSET ACQUISITIONS
+Trademark Acquisition
+On February 29, 2024, the Company entered into a trademark license agreement with a private entity to use the Quantum Space trademark including Quantum Aerospace along with other variations of the terms “quantum”, “space”, and “aerospace” in connection with its business. The license is effective for a period of two years beginning on the agreement entrance date and ending on February 28, 2026, at the end of such two-year period, assuming all necessary payments stipulated by the agreement are made by the Company to the counterparty, the Company shall legally acquire the trademark. The trademark did not meet the definition of a business under ASC 805, Business Combinations, and therefore the Company accounted for the transaction as an asset acquisition. In an asset acquisition, goodwill is not recognized, but rather, any excess consideration transferred over the fair value of the net assets acquired is allocated on a relative fair value basis to the identifiable assets acquired.
+Costs to acquire the license were $0.7 million, comprised of cash consideration of $0.3 million, and issuance of warrants amounting to a fair value of $0.3 million and additional contingent cash consideration of $0.1 million which was capitalized as a part of the license agreement upon payment in January 2025. No other assets outside of the trademark license were acquired and the entire cost is assigned to the license agreement, which is recorded under intangible assets in the consolidated balance sheets. The acquired trademark is an indefinite lived intangible asset. Refer to Note 14 — Warrants for additional information related to warrants.
+F-15
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 3 — ASSET ACQUISITIONS (cont.)
+Acquisition of Phase Four, Inc. Assets
+On September 17, 2025, the Company consummated the acquisition of specific identified assets of Phase Four, Inc. (“Phase4”), an aerospace manufacturing company that develops advanced in-space electric propulsion systems for small satellite. The assets acquired from Phase4 did not meet the definition of a business under ASC 805, Business Combinations, and therefore the Company accounted for the transaction as an asset acquisition. In an asset acquisition, goodwill is not recognized, but rather, any excess consideration transferred over the fair value of the net assets acquired is allocated on a relative fair value basis to the identifiable assets acquired.
+The total consideration was $8.7 million and was comprised of cash payments, the settlement of Phase4 outstanding debt at closing, the issuance of convertible notes with a principal amount, and holdbacks related to potential indemnification claims and novation of certain customer contract. The novation holdback is treated as a contingent consideration as of December 31, 2025. The estimated fair value of this contingent consideration, classified as Level 3 in the fair value hierarchy, was approximately $2.2 million. The novation holdback will be settled through the issuance of a convertible note or through the issuance of Purchaser Units (defined below), depending on the timing, if any, of a Qualified Equity Financing (defined below). The related contracts were fully novated on February 19, 2026, subsequent to year end after a Qualified Equity Financing.
+The indemnification holdback has a principal balance of $1.2 million and a fair value of $1.3 million, which was recorded within the indemnification holdback liability on the consolidated balance sheets. The indemnification holdback represents security for potential indemnification claims against Phase4 arising from breaches of representations, warranties, or covenants under the Asset Purchase Agreement, Excluded Assets or Excluded Liabilities, and certain third-party claims related to the Business. The indemnification holdback will be released subject to amounts withheld for actual, pending or potential claims. The Company shall release the amount of indemnification holdback within 18 months from September 17, 2025, the acquisition date. Upon release of the indemnification holdback, the Company shall issue Purchaser Units (defined below) equal to the quotient of $1.2 million, minus any claims, divided by the Equity Unit Price (defined below).
+Purchaser Units means either of the following: (a) equity securities sold in Qualified Equity Financing if the Company consummates a Qualified Equity Financing within 12 months after the closing date or (b) if a Qualified Equity Financing is not consummated or a change of control is consummated prior to consummating a Qualified Equity Financing, then Series A Preferred Units or Series A-1 Preferred Units.
+Equity Unit Price means either of the following: (i) if the Qualified Equity Financing is consummated within 12 months after the closing date, the lowest price paid by any investor for the equity securities sold in that Qualified Equity Financing, multiplied by 0.90 or (ii) if Company (A) does not consummate a Qualified Equity Financing within 12 months after the closing date or (B) undergoes a Change of Control Event prior to consummating a Qualified Equity Financing, $1.3546.
+Direct transaction costs of $30 thousand incurred in connection with the Acquisition were capitalized as part of the cost of the assets acquired, consistent with ASC 805-50-30, rather than expensed as incurred.
+F-16
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 3 — ASSET ACQUISITIONS (cont.)
+The total consideration consisted of the following (in thousands):
+September 17, 2025
+Cash consideration, including transaction expenses | $ | 130
+Debt settled on behalf of seller | 970
+Fair value of convertible note(1) | 4,100
+Fair value of indemnification holdback | 1,320
+Fair value of novation holdback | 2,200
+Total | $ | 8,720
+(1) | The principal amount of the convertible note is $3.7 million as described in Note 9 — Debt. The difference between the fair value and the principal amount is recognized in additional paid-in capital.
+The total consideration transferred was allocated to the acquired assets as follows (in thousands):
+September 17, 2025
+Other assets | $ | 642
+Equipment | 1,602
+Developed technologies | 6,176
+Customer contracts | 300
+Total | $ | 8,720
+The identifiable intangible assets acquired were developed technologies, which have been assigned a useful life of 15 years, and customer contracts, which have been assigned a useful life of 2 years. The weighted average amortization period for the acquired intangible assets is 14.4 years. The relative fair values used to allocate the total consideration were determined using the relief-from-royalty method for developed technology and the distributor method for customer contracts.
+NOTE 4 — REVENUE
+Disaggregated Revenue
+The following tables provide information about disaggregated revenue by customer category and contract type for the years ended December 31, 2025, and 2024 (in thousands):
+Years Ended December 31,
+2025 | 2024
+Revenue by Customer:
+U.S. Government | $ | 13,303 | $ | 1,282
+Commercial | 260 | 443
+Total revenue | $ | 13,563 | $ | 1,725
+Years Ended December 31,
+2025 | 2024
+Revenue by Contract Type:
+Fixed price | $ | 11,296 | $ | 747
+Time and materials | 2,267 | 978
+Total revenue | $ | 13,563 | $ | 1,725
+F-17
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 4 — REVENUE (cont.)
+Remaining Performance Obligations
+Remaining performance obligations represent the transaction price allocated to unsatisfied or partially unsatisfied performance obligations for FFP contracts. As of December 31, 2025, the aggregate amount of the transaction price allocated to remaining performance obligations was $10.7 million. The Company expects to recognize revenue on approximately 49% of the remaining performance obligations over the next 12 months, 51% in 2027 and thereafter. As the Company has adopted the practical expedient that allows revenue to be recognized based on its right to invoice, it does not report remaining performance obligations for time-and-materials contracts.
+NOTE 5 — PROPERTY AND EQUIPMENT, NET
+Property and equipment, net consists of the following (in thousands):
+December 31,
+2025 | 2024
+Computer equipment | $ | 84 | $ | —
+Warehouse and manufacturing equipment | 2,240 | 32
+Leasehold improvements | 347 | —
+Total property and equipment | 2,671 | 32
+Less: accumulated depreciation | (185 | ) | (4 | )
+Property and equipment, net | $ | 2,486 | $ | 28
+Depreciation and amortization expense for the year ended December 31, 2025 was $0.2 million. Depreciation expense for the year ended December 31, 2024 was immaterial.
+NOTE 6 — PREPAID EXPENSES AND OTHER CURRENT ASSETS
+Prepaid expenses consist of the following (in thousands):
+December 31,
+2025 | 2024
+Prepaid launch services | $ | 3,139 | $ | 250
+Prepaid retainer | 85 | —
+Grant receivable | — | 500
+Other prepaids | 626 | 160
+Total prepaid expenses | $ | 3,850 | $ | 910
+NOTE 7 — ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES
+The following table sets forth the components of accrued expenses and other current liabilities (in thousands):
+December 31,
+2025 | 2024
+Accrued payroll | $ | 586 | $ | 361
+Interest payable | — | 343
+Total accrued expenses and other current liabilities | $ | 586 | $ | 704
+F-18
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 8 — INTANGIBLE ASSETS, NET
+Intangible assets, net consisted of the following (in thousands):
+As of December 31, 2025
+Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount
+Definite-lived intangible assets:
+Developed technologies | $ | 6,176 | $ | (120 | ) | $ | 6,056
+Customer contracts | 300 | (44 | ) | 256
+Total definite-lived intangible assets | 6,476 | (164 | ) | 6,312
+Indefinite-lived intangible assets:
+Trademarks | 684 | — | 684
+Other | 73 | — | 73
+Total indefinite-lived intangible assets | 757 | — | 757
+Total intangible assets, net | $ | 7,233 | $ | (164 | ) | $ | 7,069
+As of December 31, 2024
+Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount
+Indefinite-lived intangible assets:
+Trademarks | $ | 584 | — | $ | 584
+Total intangible assets, net | $ | 584 | $ | — | $ | 584
+Amortization expense for definite-lived intangible assets was $0.2 million and $0 for the years ended December 31, 2025 and 2024, respectively.
+The table below shows estimated future amortization expense for definite-lived intangible assets as of December 31, 2025 (in thousands):
+Amount
+Years Ending December 31,
+2026 | $ | 562
+2027 | 518
+2028 | 412
+2029 | 412
+2030 | 412
+Thereafter | 3,996
+Total | $ | 6,312
+NOTE 9 — DEBT
+The following table summarizes the Company’s outstanding debt as of December 31, 2025 and 2024 (in thousands):
+December 31,
+2025 | 2024
+Promissory notes | $ | — | $ | 5,000
+Convertible notes | 3,700 | —
+Total debt | $ | 3,700 | $ | 5,000
+F-19
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 9 — DEBT (cont.)
+Promissory Notes
+In July 2024, the Company issued a promissory note to Escape2 LLC (“Escape2”), an entity affiliated with the Company’s Chairman who is also a principal owner in the Company, in exchange for $2.0 million of principal in cash proceeds. The principal on the promissory note was originally due and payable to the counterparty in full on or prior to August 31, 2024. On August 31, 2024, the Company amended the promissory note and extended the maturity date to November 30, 2024. In September 2024, the Company issued an additional promissory note to Escape2 in exchange for $2.0 million of principal in cash proceeds. The promissory note issued to Escape2 in September 2024 had a maturity date of November 30, 2024.
+In September 2024 and October 2024, the Company also issued promissory notes to Kerry Wisnosky, an executive of the Company, and IIWQ Lending LLC (“IIWQ”), an entity affiliated with an executive of the Company, in exchange for $0.5 million each of principal in total cash proceeds for a total principal amount of $1.0 million. The promissory notes issued to Kerry Wisnosky and IIWQ had a maturity date of November 30, 2024. Escape 2, Kerry Wisnosky and IIWQ are related parties of the Company.
+The Company can prepay the promissory notes at their discretion at any time in whole or in part without any premium or penalty. Each promissory note accrues interest at a rate of 18.0% per annum, commencing on the date of issuance through the final repayment of the promissory note. Interest is payable quarterly in arrears and on the maturity date. All past due and delinquent payments accrue interest on the promissory notes at a rate of 110% of the stated rate otherwise in effect.
+If the principal or interest under the promissory notes are not paid when due, then the holders of the promissory notes have the right to demand repayment of the promissory notes in full, including the principal balance and all accrued but unpaid interest. The promissory notes had a stated maturity date of November 30, 2024, but were not repaid by the Company on the maturity date and therefore, the Company was in default on the promissory notes and accrued additional interest on the promissory notes at a rate of 110% of the stated rate. The promissory notes were classified as current liabilities as of December 31, 2024, since they were due past maturity and therefore, were due on demand by the promissory noteholders at that time.
+On December 12, 2025, the Company entered into settlement agreements with Escape2, Kerry Wisnosky and IIWQ to settle the promissory notes in a principal amount and accrued interest of $6.3 million that were in default and outstanding. The promissory notes were settled outside of their stated terms in accordance with the settlement agreements via the issuance of 4,609,973, 566,447 and 562,688, respectively, of Series A Preferred Units to Escape2, Kerry Wisnosky and IIWQ. The settlement of promissory notes was accounted for as a debt extinguishment. Such extinguishment resulted in a loss on extinguishment of debt of $1.8 million for the year ended December 31, 2025, which was recorded in other expense, net in the consolidated statements of operations.
+The carrying value of the promissory notes approximates its fair value as of December 31, 2024.
+Convertible Notes
+On September 17, 2025, the Company issued convertible notes with a principal amount of $3.7 million as partial consideration for the acquisition of Phase4. The convertible notes do not carry a stated interest rate and shall convert into relevant units with such conversion occurring no later than September 17, 2026 (the “Maturity Date”). In the event the Company issues and sells preferred equity securities to investors, at any time on or prior to the Maturity Date in an equity financing in which the Company is valued at or greater than $250,000,000 on a post-money basis (a “Qualified Equity Financing”), then the unpaid Principal Amount shall automatically convert into a number of units at a conversion price equal to the lowest price paid for such equity securities by the investors in the Qualified Equity Financing multiplied by 0.90. If a Qualified Equity Financing has not been consummated on or prior to the Maturity Date, then on the Maturity Date or upon a change of control prior to the Maturity Date, the entire unpaid principal amount shall automatically convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per unit. If an event of default has occurred and is continuing, then the holder of convertible notes, at its option, may cause the principal amount to convert into a number of identical Series A Preferred Units or Series A-1 Preferred Units equal to the principal amount divided by $1.3546 per unit.
+F-20
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 9 — DEBT (cont.)
+On the date of issuance, the convertible notes were accounted for as a convertible debt issued at a substantial premium, such that the face value of the convertible notes is recorded as a liability and the premium amounting to $0.4 million was recorded as additional paid-in capital.
+The carrying value of the convertible notes approximates its fair value as of December 31, 2025.
+NOTE 10 — LEASES
+The Company’s leases consist primarily of office space and equipment under operating and finance leases with non-cancelable terms generally expiring at various dates through 2034. These operating and finance leases generally have two to ten year terms.
+During June 2025, the Company modified an existing lease agreement to extend the lease term, which did not grant an additional right-of-use asset. Therefore, the modification did not qualify as a separate new lease under ASC 842, resulting in a remeasurement of both the right-of-use asset recognized at lease commencement and the right-of-use asset subsequently recognized in connection with a prior lease modification, with each treated as a separate lease component. The remeasured lease liabilities for each component were calculated using the Company’s incremental borrowing rate as of the modification date.
+Supplemental consolidated balance sheet information related to leases was as follows (in thousands):
+Classification on the | December 31,
+Consolidated Balance Sheets | 2025 | 2024
+Assets:
+Operating lease right-of-use assets, net | Operating lease right-of-use assets, net | $ | 3,337 | $ | 684
+Finance lease right-of-use assets, net | Finance lease right-of-use assets, net | 955 | —
+Total lease assets | $ | 4,292 | $ | 684
+Classification on the | December 31,
+Consolidated Balance Sheets | 2025 | 2024
+Liabilities:
+Current
+Operating lease liabilities, current | Operating lease liabilities, current | $ | 371 | $ | 258
+Finance lease liabilities, current | Finance lease liabilities, current | 493 | —
+Non-current
+Operating lease liabilities, non-current | Operating lease liabilities, non-current | 2,963 | 520
+Finance lease liabilities, non-current | Finance lease liabilities, non-current | 424 | —
+Total lease liabilities | $ | 4,251 | $ | 778
+F-21
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 10 — LEASES (cont.)
+The Company had the following lease-related costs for the years ended December 31, 2025 and 2024 (in thousands):
+Years Ended December 31,
+2025 | 2024
+Operating lease cost | $ | 557 | $ | 396
+Short-term lease cost | 74 | —
+Variable lease cost | — | —
+Finance lease cost:
+Amortization of right-of-use asset | 87 | —
+Interest on lease liabilities | 26 | —
+Total lease costs | $ | 744 | $ | 396
+Supplemental cash flow information related to leases for the years ended December 31, 2025 and 2024 was as follows (in thousands):
+Years Ended December 31,
+2025 | 2024
+Cash paid for amounts included in the measurement of lease liabilities:
+Operating cash flows used in operating leases | $ | 655 | $ | 299
+Operating cash flows used in finance leases | 26 | —
+Finance cash flows used in finance leases | 125 | —
+Right-of-use assets obtained in exchange for new operating lease liabilities | 2,530 | 521
+Right-of-use assets obtained in exchange for new finance lease liabilities | 1,042 | —
+Change in right-of-use assets due to modifications | 509 | —
+The weighted average remaining lease term and incremental borrowing rates for operating leases and finance leases were as follows:
+December 31,
+2025 | 2024
+Operating leases:
+Weighted average remaining lease term (years) | 6.8 | 8.1
+Weighted average incremental borrowing rate (%) | 15.4 | % | 13.6 | %
+Finance leases:
+Weighted average remaining lease term (years) | 1.8 | —
+Weighted average incremental borrowing rate (%) | 15.9 | % | —
+As of December 31, 2025, the Company does not have any additional operating and finance leases that have not yet commenced.
+Future minimum lease payments for all leases as of December 31, 2025 are as follows (in thousands):
+Operating Leases | Finance Leases | Total
+Years Ending December 31,
+2026 | $ | 893 | $ | 604 | $ | 1,497
+2027 | 741 | 453 | 1,194
+2028 | 764 | — | 764
+2029 | 764 | — | 764
+2030 | 663 | — | 663
+Thereafter | 2,011 | — | 2,011
+Total minimum lease payments | $ | 5,836 | $ | 1,057 | $ | 6,893
+Less: imputed interest | (2,502 | ) | (140 | ) | (2,642 | )
+Present value of lease liabilities | $ | 3,334 | $ | 917 | $ | 4,251
+F-22
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 11 — UNIT-BASED COMPENSATION
+Unit Appreciation Right Plan
+On December 9, 2022, the Company adopted the Amended and Restated Unit Appreciation Right Plan (the “UAR Plan”), pursuant to which the Company may grant unit appreciation rights (“UARs”) to directors, officers, key employees, and consultants. UARs do not have an exercise price and vest over a period of five years, with 10%, 15%, 20%, 25%, and 30% vesting on the first through fifth anniversaries of the grant date, respectively. Upon a deemed liquidation event or the transfer or sale of units by one or more members of the Company to a person or a group of related persons representing 50% or more of the then outstanding voting power of the Company’s units (a “Company Sale”), any unvested UARs will become vested immediately. When vested, the UAR entitles the holder to an amount payable in cash upon a Company Sale based on the excess, if any, of the per unit sale price of the Company on the effective date of the Company Sale over an initial threshold as set forth in the applicable UAR agreement. The Company is authorized to issue an unlimited number of UARs under the UAR Plan. UARs are classified as a liability award under ASC 718. Unit-based compensation cost for the UARs will not be recognized until the performance-based condition is probable of being satisfied, which has not occurred as of December 31, 2025. Accordingly, no unit-based compensation expense has been recorded for the years ended December 31, 2025, and 2024.
+The following table provides a summary of UAR activity under the UAR Plan:
+Number of UARs
+Outstanding as of January 1, 2024 | 552,155
+Granted | 146,000
+Forfeited or canceled | (296,100 | )
+Outstanding as of December 31, 2024 | 402,055
+Granted | 475,881
+Forfeited or canceled | (28,500 | )
+Outstanding as of December 31, 2025 | 849,436
+Valuation assumptions
+As the UARs are liability awards, the fair value of the UARs is measured at each reporting period. The fair value of the units was determined using a probability weighted expected return method including go public and remain private scenarios. The fair value of the units in the scenarios were determined by allocating the estimated enterprise value of the Company to each class of the Company’s equity and applying a discount for lack of marketability.
+The following assumptions were used to calculate the fair value of the UARs as of December 31, 2025:
+Unobservable Inputs | December 31, 2025
+Risk-free interest rate | 3.6 | %
+Expected term (years) | 0.83 – 2.00
+Expected volatility | 90 | %
+These assumptions and estimates were determined as follows:
+● | Risk-Free Interest Rate. The risk-free interest rate is based on the U.S. Treasury yield curve in effect at the grant date for maturities comparable to the expected term of the award.
+● | Expected Volatility. As there is not a trading history of Company’s equity, the expected volatility is determined based on the historical stock volatilities of comparable companies. Comparable companies consist of public companies in Company’s industry, which are similar in size, stage of life cycle, and financial leverage.
+F-23
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 11 — UNIT-BASED COMPENSATION (cont.)
+Unrecognized compensation expense related to UARs
+As of December 31, 2025, there was $0.5 million of unrecognized compensation expense related to non-vested UARs that are not considered probable of achievement.
+Profits Interest Plan
+The Company also provides equity-based awards to employees through Quantum Space Management, LLC (“Management LLC”) under the Amended and Restated Profits Interest Plan (the “PIU Plan”). Management LLC was formed to hold incentive units of the Company and issue corresponding profits interest units (“PIUs”) to employees. Each PIU corresponds to a specific incentive unit and is intended to mirror the economic rights of such underlying unit. Management LLC is authorized to issue up to 16,300,000 PIUs under the PIU Plan.
+Participants holding vested PIUs participate in distributions on a proportionate basis with the Common Unit and Preferred Unit holders; however, the PIUs do not have voting rights. Each PIU has a profits interest threshold amount stated in the award at the date of issuance. Based upon their underlying characteristics and features, the Company has determined that the shares are to be accounted for as equity-classified awards.
+The Company accounts for PIUs in accordance with ASC 718. The vesting conditions meet the definition of a service condition, as the PIUs generally vest based on continuous service over the applicable vesting period, which aligns with the specific vesting schedule included in the Award Agreement. As such, the Company recognizes compensation cost based on the grant-date fair value over the requisite service period. In the event of a Company Sale, certain awards provide for accelerated vesting. PIU grants included awards with vesting commencement dates from January 2022 to January 2026.
+The following table provides a summary of PIU activity:
+Number of PIUs | Weighted- Average Grant Date Fair Value
+Non-vested as of December 31, 2023 | 14,640,000 | $ | 0.61
+Granted | 330,041 | $ | 0.60
+Vested | (2,500,000 | ) | $ | 0.62
+Forfeited | (3,750,000 | ) | $ | 0.64
+Non-vested as of December 31, 2024 | 8,720,041 | $ | 0.60
+Granted | 612,962 | $ | 0.59
+Vested | (3,048,003 | ) | $ | 0.61
+Non-vested as of December 31, 2025 | 6,285,000 | $ | 0.60
+Valuation assumptions
+The fair value of the PIUs are measured as of the grant date. For the year ended December 31, 2025, the fair value of the units was determined using a probability weighted expected return method including go public and remain private scenarios. The fair value of the units in the scenarios were determined by allocating the estimated enterprise value of the Company to each class of the Company’s equity and applying a discount for lack of marketability. For the year ended, December 31, 2024, the fair value of the units were determined using an options pricing model backsolve method.
+F-24
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 11 — UNIT-BASED COMPENSATION (cont.)
+The following assumptions were used to calculate the fair value of the PIUs granted:
+Years Ended December 31,
+Unobservable Inputs | 2025 | 2024
+Risk-free interest rate | 3.5 | % | 4.6 | %
+Expected term (years) | 0.83 – 2.00 | 9.0
+Expected volatility | 90 | % | 80 | %
+These assumptions and estimates for the period ending December 31, 2025, were determined as follows:
+● | Risk-Free Interest Rate. The risk-free interest rate is based on the U.S. Treasury yield curve in effect at the grant date for maturities comparable to the expected term of the award.
+● | Expected Term. The change in the expected term was driven by the anticipated business combination as described further in Note 20 — Subsequent Events.
+● | Expected Volatility. As there is not a trading history of Company’s equity, the expected volatility is determined based on the historical stock volatilities of comparable companies. Comparable companies consist of public companies in Company’s industry, which are similar in size, stage of life cycle, and financial leverage.
+Unrecognized compensation expense related to PIUs
+As of December 31, 2025, there was $2.3 million of unrecognized compensation expense related to non-vested PIUs, which the Company expects to recognize over a weighted-average period of approximately 1.0 year.
+Unit-Based Compensation Expense
+The unit-based compensation expense related to PIUs was $1.7 million and $2.2 million for the years ended December 31, 2025 and 2024, respectively. Unit-based compensation expense is recorded within selling, general and administrative and research and development within the consolidated statements of operations, depending on the nature of the activities which are performed by the PIU holders. For the years ended December 31, 2025 and 2024, $1.5 million and $2.1 million, respectively, is recorded within selling, general and administrative and $0.2 million and $0.1 million, respectively, is recorded within research and development.
+NOTE 12 — INCOME TAX
+The following table sets forth the components of net loss before income taxes recognized on the consolidated statements of operations (in thousands):
+Years Ended December 31,
+2025 | 2024
+U.S. | $ | (24,911 | ) | $ | (19,219 | )
+Total | $ | (24,911 | ) | $ | (19,219 | )
+No income tax (expense) benefit was recorded for the years ended December 31, 2025, and 2024.
+F-25
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 12 — INCOME TAX (cont.)
+A reconciliation of income taxes computed at the U.S. federal statutory income tax rate of 21% to the Company’s income tax (expense) benefit was as follows (in thousands):
+Years Ended December 31,
+2025 | 2024
+U.S. federal statutory tax rate | 21.0 | % | 21.0 | %
+Domestic income not subject to income tax | (21.0 | )% | (21.0 | )%
+Effective income tax rate | — | % | — | %
+Because the Company is treated as a partnership and is not subject to entity-level income tax, no deferred tax assets or deferred tax liabilities have been recognized in the accompanying consolidated financial statements.
+The Company had no liability for uncertain tax positions and had accrued no interest or penalties with respect to unrecognized tax benefits as of December 31, 2025, and 2024.
+NOTE 13 — MEMBER UNITS AND PREFERRED UNITS
+Junior Preferred Units
+The Company issued 80,000,000 junior preferred units (the “Junior Preferred Units”) in 2022 to related parties at an original issue price of $0.10 per unit in exchange for a total cash investment of $8.0 million, net of issuance costs of $69 thousand. The Junior Preferred Units were recognized at fair market value on the issuance date.
+Series A Preferred Units
+During 2022, the Company issued 12,781,953 Series A Preferred Units (the “Series A Preferred Units”) at an original issue price of $1.33 per unit in exchange for a total cash investment of $17.0 million, net of issuance costs of $11 thousand.
+During 2023 and 2024, the Company issued 12,823,254 and 3,529,897 Series A Preferred Units at an original issue price of $1.33 per unit in exchange for cash investments of $17.0 million, net of issuance costs of $0.1 million and $4.7 million, net of issuance costs of $25 thousand from various investors.
+In connection with the issuance of certain of the Series A Preferred Units, three investors were issued a side letter right (the “Side Letter Right”) during 2023 and 2024 for no additional consideration. The Side Letter Right would be triggered if the Company did not consummate an equity financing with a post-money valuation of at least $200.0 million prior to December 31, 2024, and, if triggered, entitled the holders of such right to (1) receive additional Series A Preferred Units with a legally stated original issue price, conversion price and liquidation preference of $1.0837 per unit and (2) a reduction of the original issue price, conversion price, and liquidation preference associated with their existing Series A Preferred Units from $1.33 to $1.0837 per unit.
+As the Side Letter Right was issued for no additional consideration and did not meet the criteria for capitalization of a contract asset, the issuance date fair value of the Side Letter Right of $0.1 million was expensed upon its issuance. The expense is reflected within other expense, net within the consolidated statement of operations for the year ended December 31, 2024. The Side Letter Right is considered to be a freestanding financial instrument and is required to be classified as a liability and measured at fair value on an ongoing basis pursuant to ASC 480 since the underlying Series A Preferred Units are redeemable for cash upon the occurrence of certain events that are considered outside of the Company’s control. The change in fair value of Side Letter Right is included within other expense, net in the Company’s consolidated statement of operations.
+On various dates throughout 2022, 2023, and 2024, the Company entered into unit purchase agreements to issue Series A Preferred Units. On February 3, 2025, the Company amended its then-effective LLC Agreement (the “February 2025 Amendment”) to extend the economic protection previously afforded only to certain holders of Series A Preferred Units (the “SLR Holders”) under a pre-existing side letter arrangement to all remaining holders of Series A Preferred Units (the “non-SLR Holders”). Pursuant to the February 2025 Amendment, the Company issued additional Series A Preferred Units to the non-SLR Holders with a legally stated original issue price, conversion price and liquidation preference of $1.0837 per unit and reduced the original issue price, conversion price, and liquidation preference applicable to their existing Series A Preferred Units from $1.33 per unit to $1.0837 per unit.
+F-26
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 13 — MEMBER UNITS AND PREFERRED UNITS (cont.)
+The Company determined that the February 2025 Amendment represented a significant change to the terms of the non-SLR Holders’ Series A Preferred Units, as it simultaneously resulted in the issuance of additional Series A Preferred Units and altered the stated original issue price, conversion price, and liquidation preference. Accordingly, the Company accounted for the February 2025 Amendment as an extinguishment of the non-SLR Holders’ existing Series A Preferred Units and the issuance of new Series A Preferred Units.
+As mentioned above, the Side Letter Right was originally granted exclusively to the SLR Holders, was not a right afforded to non-SLR Holders at issuance of their Series A Preferred Units, and the February 2025 Amendment was, therefore, not applicable to the SLR Holders’ Series A Preferred Units. Accordingly, the additional Series A Preferred Units issued and corresponding amended original issue price, conversion price, and liquidation preference that resulted from the February 2025 Amendment were not considered a pro rata distribution to all holders of the Series A Preferred Units, rather, they are considered a non-pro-rata distribution that was issued exclusively to the non-SLR Holders. Hence, the Company recognized a non-cash expense of $3.9 million within other expense, net in the consolidated statement of operations for the year ended December 31, 2025, representing the excess of the fair value of the consideration transferred to the non-SLR Holders over the fair value of their Series A Preferred Units immediately before the February 2025 Amendment.
+During 2025, the Company issued 17,993,908 Series A Preferred Units at an original issue price of $1.0837 per unit in exchange for a total cash investment of $19.3 million, net of issuance costs of $0.2 million. In December 2025, the Company also issued 5,739,108 Series A Preferred Units against settlement of promissory notes. Refer to Note 9 — Debt for additional information regarding promissory notes.
+The Series A Preferred Units were recognized at fair market value on the issuance date.
+Preferred Units
+The Junior Preferred Units and the Series A Preferred Units shall be referred together as the “Preferred Units.” Preferred Units have been issued in one or more series, each of such series consisting of such number of units and to have such terms, rights, powers and preferences, and the qualifications and limitation with respect thereto, as stated or expressed in the original or amended and restated limited liability company agreement. The principle rights, privileges, and preferences of the Preferred Units are as follows:
+Distributions
+The Company shall not declare, pay, or set aside any distributions on any class of Common Units, incentive units and any other class of equity interest in the Company (collectively the “Units”) created unless the holders of the Preferred Units then outstanding first receive, or simultaneously receive, in the case of a distribution on the Company’s Common Units or any class of Units that is convertible into Common Unit, a distribution per Preferred Unit equal to the product of the distribution payable on each Unit of such class, as if it all had been converted into Common Units and the number of units of Common Units issuable upon conversion of such Preferred Unit.
+Liquidation Preference
+In the event of any liquidation, dissolution, or winding up of the Company, or a deemed liquidation event, including a merger or consolidation, or a sale or other disposition of all or substantially all of the Company’s assets, the holders shall receive distributions in an amount up to their liquidation preference. See the consolidated balance sheets for the liquidation preference amounts. The preference of distributions is first, to make payment of all debts and liabilities owing to creditors and the expenses of dissolution or liquidation; second, to establish such reserves as reasonably deemed by the board of directors necessary for any contingent or unforeseen liabilities or obligations of the Company; third to the holders of Series A Preferred Units and then to the holders of Junior Preferred Units. After payment in full of the liquidation preference amounts for the Preferred Units, any remaining amount shall be paid to the holders of Common Units and vested incentive units on a pro rata basis provided that no distributions shall be made with respect to any vested incentive units until the applicable profits interest threshold that is set by the board of directors upon each issuance of any vested incentive unit has been exceeded.
+F-27
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 13 — MEMBER UNITS AND PREFERRED UNITS (cont.)
+Voting
+On any matter presented to the equity holders of the Company for their action or consideration at any meeting of equity holders of the Company, each holder of outstanding Preferred Units shall be entitled to cast the number of votes equal to the number of whole Common Units into which the Preferred Units held by such holder are convertible. The holders of the Preferred Units shall vote together with the holders of Common Units as a single class and on an as converted to Common Units basis. The Company’s board of directors is comprised of total 5 directors with one director appointed by holders of Series A Preferred Units, three directors appointed by holders of Junior Preferred Units, and the remaining director being the Company’s Chief Executive Officer (“CEO”).
+Voluntary Conversion Feature
+Each Preferred Unit shall be convertible at the option of the holder, at any time and from time to time without the payment of additional consideration by the holder, into such number of fully paid and non-assessable Common Units as is determined by dividing the applicable original issue price by the applicable conversion price in effect at the time of conversion. The conversion price initially equals the applicable original issue price. At the time of conversion, the Company shall pay all declared but unpaid distributions on the Preferred Units converted.
+Automatic Conversion Feature
+All outstanding Preferred Units shall automatically be converted into Common Units as is determined by dividing the applicable original issue price by the conversion price upon either (a) the closing of the sale of Common Units to the public at a price of at least $10.83 per Series A Preferred Unit in a firm commitment underwritten public offering to the Company resulting in at least $50.0 million of gross proceeds to the Company and in connection with such offering the Common Units are listed for trading on an applicable exchange or marketplace, or (b) approval of the majority holders of the outstanding Preferred Units. At the time of conversion, the Company shall pay all declared but unpaid distributions on the Preferred Units converted.
+Classification
+A redeemable equity security is to be classified as temporary or mezzanine equity if it is conditionally redeemable upon the occurrence of an event that is not solely within the control of the issuer.
+The Preferred Units are redeemable for cash upon the occurrence of a deemed liquidation event. As of December 31, 2025 and 2024, a deemed liquidation event is not considered probable, and the occurrence of such an event is considered to be outside of the Company’s control. Accordingly, the Preferred Units are considered conditionally redeemable upon the occurrence of an event that is not solely within the control of the issuer and, therefore, the Company has classified the Preferred Units as mezzanine equity in the consolidated balance sheets as of December 31, 2025 and 2024.
+F-28
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 14 — WARRANTS
+On February 29, 2024, the Company issued warrants to purchase Common Units as partial consideration for the acquisition of a license to use the Quantum Space trademark. The warrants have an exercise price of $0.01 per Common Unit. The warrants shall be exercisable by the licensor in whole or in part, at any time and from time to time from the issuance date through February 28, 2029, for a number of Common Units as follows:
+● | On the issuance date and up to the one-year anniversary of the issuance date, the warrants were exercisable into 84,586 Common Units,
+● | (i) On the one-year anniversary of the issuance date, the warrants were exercisable into an additional 75,000 Common Units and (ii) on January 1, 2026, (1) if the sum of (x) the aggregate fair market value as of December 31, 2025 of all Common Units for which the warrants are then exercisable and (y) the sum of the cash consideration and the additional contingent cash consideration, is less than $0.7 million (the sum of (x) and (y) referred to hereafter as the “Total Fee”), the warrants automatically become exercisable for such number of additional Common Units the aggregate fair market value of which shall equal the difference between $0.7 million and the Total Fee or (2) if the Total Fee is equal to or more than $0.7 million, the warrants are not exercisable for any additional Common Units beyond 159,586.
+The warrants issued as partial consideration to acquire a license were determined to be consideration payable to a non-employee under ASC 718 and were recorded within equity on the consolidated balance sheets. The fair value of the warrants amounting to $0.3 million was capitalized as a part of the license agreement. Refer to Note 3 — Asset Acquisitions for additional information. The fair value of warrants was measured on the grant date using the Black-Scholes option pricing model using the following assumptions:
+February 29, 2024
+Expected volatility | 60.0 | %
+Expected dividends | 0.0 | %
+Remaining contractual term (years) | 1.84
+Risk-free rate | 4.65 | %
+Strike price | $ | 0.01
+Fair value per common unit on grant date | $ | 0.71
+Warrant exercise price | $ | 350,000
+NOTE 15 — RELATED PARTY TRANSACTIONS
+The Company has entered into recurring transactions and agreements with certain related parties, including but not limited to consulting agreements, lease agreements, and loan agreements. The impact on the consolidated statements of operations of significant related-party transactions is shown below (in thousands):
+Years Ended December 31,
+Classification | 2025 | 2024
+801 Thompson Realty, LLC | Rent expense | $ | 363 | $ | 351
+Delivery Xellence LLC | Revenue | 260 | 180
+IBX, LLC | Selling, general and administrative | 1,139 | 714
+Kerry Wisnosky | Interest expense(1) | 94 | 27
+Escape2 | Interest expense(1) | 751 | 293
+IIWQ | Interest expense(1) | 94 | 23
+The Artemis Group | Selling, general and administrative | 129 | —
+F-29
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 15 — RELATED PARTY TRANSACTIONS (cont.)
+The following table summarizes significant related-party balances at the dates indicated (in thousands):
+As of December 31,
+Classification | 2025 | 2024
+801 Thompson Realty, LLC | Operating lease right-of-use assets, net | $ | 352 | $ | 172
+Operating lease liabilities, current and non-current | 357 | 154
+Accounts payable | 361 | 5
+Delivery Xellence LLC | Accounts receivable | 42 | 104
+IBX, LLC | Accounts payable | 383 | 609
+Desbuild Construction Inc. | Property and equipment, net | 267 | —
+Accounts payable | 102 | 11
+Kerry Wisnosky | Debt(1) | — | 500
+Escape2 | Debt(1) | — | 4,000
+IIWQ | Debt(1) | — | 500
+Kerry Wisnosky | Series A preferred units(1) | 799 | —
+Escape2 | Series A preferred units(1) | 6,500 | —
+IIWQ | Series A preferred units(1) | 793 | —
+(1) | Refer to Note 9 — Debt for more information related to promissory notes issued to related parties and their settlement into Series A Preferred Units.
+801 Thompson Realty, LLC
+For the years ended December 31, 2025 and 2024 the Company incurred rent and related expenses to 801 Thompson Realty, LLC (“801 Thompson”) related to operating leases for a total of $0.4 million and $0.4 million, respectively. The lease arrangement also resulted in lease liability and operating lease right-of-use assets of $0.4 million and $0.4 million for the year ended December 31, 2025, and $0.2 million and $0.2 million for the year ended December 31, 2024. As of December 31, 2025 and 2024 there are accounts payable to 801 Thompson for a total of $0.4 million and an immaterial amount, respectively. The Company’s co-founder and Chairman, Kam Ghaffarian, is the sole owner of 801 Thompson Realty, LLC.
+Delivery Xellence LLC
+For the years ended December 31, 2025 and 2024, the Company generated revenue from contract with Delivery Xellence LLC (“Delivery Xellence”) for a total of $0.3 million and $0.2 million, respectively. As of December 31, 2025 and 2024, there are accounts receivable from Delivery Xellence for $42 thousand and $0.1 million, respectively. The Company’s co-founder and Chairman, Kam Ghaffarian, is the CEO and founder of Delivery Xellence.
+IBX, LLC
+For the years ended December 31, 2025 and 2024, the Company incurred selling, general, and administrative expense obligations to IBX, LLC (“IBX”) for a total of $1.1 million and $0.7 million, respectively. As of December 31, 2025 and 2024, there are accounts payable to IBX for a total of $0.4 million and $0.6 million, respectively. The services include, but are not limited to, fees for the provision of capital raise, proposal services, and general and administrative services in the day-to-day operation of business. The Company’s co-founder and Chairman, Kam Ghaffarian, is the CEO and founder of IBX.
+Desbuild Construction, Inc.
+During the year ended December 31, 2025, the Company retained Desbuild Construction, Inc. (“Desbuild Construction”) to provide services including, but were not limited to, demolition and design services for the build out of the Company’s leased office space, including tenant improvements totaling $0.3 million which were capitalized to leasehold improvements within Property and Equipment, Net. As of December 31, 2025, there are also accounts payable to Desbuild for a total of $0.1 million. The Company’s co-founder and Chairman’s brother, Nick Ghaffarian, is the sole owner of Desbuild Construction.
+F-30
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 15 — RELATED PARTY TRANSACTIONS (cont.)
+The Artemis Group
+For the year ended December 31, 2025, the Company incurred selling, general, and administrative expense obligations to The Artemis Group (“Artemis”) for a total of $0.1 million. The services include, but are not limited to, marketing services provided to the Company. Board Member (and CEO effective May 2026), Jim Bridenstine, was the Managing Partner of Artemis during the year ended December 31, 2025.
+NOTE 16 — COMMITMENTS AND CONTINGENCIES
+From time to time, the Company is a party to various lawsuits, claims, and other legal proceedings that arise in the ordinary course of business. The Company accounts for contingencies in accordance with ASC 450, Contingencies, determining when and how much to accrue for and disclose related to legal and other contingencies. Accordingly, the Company discloses contingencies deemed to be reasonably possible and accrues loss contingencies when, in consultation with legal advisors, it is concluded that a loss is probable and reasonably estimable. While the resolution of these legal proceedings and claims cannot be predicted with certainty, management believes the final outcome of such matters will not have a material adverse effect on the Company’s consolidated financial statements.
+NOTE 17 — FAIR VALUE MEASUREMENTS
+The following tables present information about the Company’s financial assets and liabilities that are measured at fair value on a recurring basis (in thousands):
+As of December 31, 2025
+Level 1 | Level 2 | Level 3
+Liabilities:
+Contingent consideration, current | $ | — | $ | — | $ | 2,200
+Side letter right liability | — | — | $ | —
+Total liabilities | $ | — | $ | — | $ | 2,200
+As of December 31, 2024, there are no financial assets and liabilities measured at fair value on a recurring basis. There were no transfers between levels of the fair value hierarchy during the years ended December 31, 2025 and 2024.
+Contingent Consideration
+The fair value of the contingent consideration is measured using the probability-weighted present value of the potential payment. The probability-weighted present value of the potential payment is based on significant unobservable inputs, including holdback amount, price of Series A-1 Preferred Units, risk free interest rate and probability of vesting. Accordingly, the fair value of the contingent consideration has been classified as Level 3.
+The following table provides quantitative information regarding Level 3 inputs used in the fair value measurements of contingent consideration:
+Year Ended December 31, 2025
+Novation holdback amount (in thousands) | $ | 2,000
+Price per unit of Series A-1 preferred units | $ | 1.5116
+Risk free interest rate | 4.03 | %
+Probability of vesting | 100 | %
+F-31
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 17 — FAIR VALUE MEASUREMENTS (cont.)
+The following table provides a reconciliation of the contingent consideration measured at fair value using Level 3 of the fair value hierarchy (in thousands):
+Amount
+Balance as of December 31, 2024 | $ | —
+Acquisition of Phase4 | 2,200
+Change in fair value | —
+Balance as of December 31, 2025 | $ | 2,200
+Side Letter Right Liability
+The fair value of the Side Letter Right liability is measured using the option pricing method of allocation. The option pricing method of allocation is based on significant unobservable inputs, including expected term, expected volatility, and a risk-free interest rate. Accordingly, the fair value of the Side Letter Right liability has been classified as Level 3.
+The following table provides quantitative information regarding Level 3 inputs used in the fair value measurements of Side Letter Right liability:
+Years Ended December 31,
+2025 | 2024
+Expected term | 9 years | 9 years
+Expected volatility | 80 | % | 80 | %
+Risk-free interest rate | 4.55 | % | 4.55 | %
+The following table provides a reconciliation of the Side Letter Right liability measured at fair value using Level 3 of the fair value hierarchy (in thousands):
+Amount
+Balance as of January 1, 2024 | $ | 2,370
+Issuance of side letter right | 102
+Change in fair value | 2,911
+Balance as of December 31, 2024 | 5,383
+Settlement of side letter right | (5,383 | )
+Balance as of December 31, 2025 | $ | —
+NOTE 18 — EMPLOYEE BENEFIT PLAN
+The Company has a defined contribution plan in the U.S. intended to qualify under Section 401 of the Internal Revenue Code (the “401(k) Plan”) pursuant to which, eligible employees can elect to contribute eligible compensation to the 401(k) Plan, subject to certain limitations. For the years ended December 31, 2025 and 2024, the Company elected to match 100% of employee contributions up to a maximum of 5% of eligible employee compensation. For the years ended December 31, 2025 and 2024, the Company recognized expenses related to the 401(k) Plan of $0.1 million and $0.2 million, respectively.
+F-32
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 19 — SEGMENT REPORTING
+Under the guidelines of ASC 280, Segment Reporting, which require companies to present financial information about their operating segments, products and services, geographic regions, and significant customers, the Company’s Executive Committee, which includes the CEO, Chief Operating Officer and Chief Technology Officer, serves as the chief operating decision maker (“CODM”). The CODM evaluates financial performance, allocates resources, and makes strategic decisions based on the consolidated results of the Company, rather than evaluating discrete lines of business. Accordingly, management has determined that the Company comprises a single reportable segment. In making resource allocation and assessing operational outcomes, the CODM relies on overall net loss as the primary metric both during the annual planning process and for evaluating results on a quarterly basis. The primary expenses presented to the CODM and incorporated in segment performance are related to the operating expenses; direct costs, selling, general and administrative, research and development and depreciation and amortization — as well as the non-operating expenses; interest expense, interest income, and other expense, net. The consolidated statements of operations for the years ended December 31, 2025, and 2024 present these significant segment expenses for the Company’s single operating segment. The consolidated balance sheets as of December 31, 2025, and 2024 likewise display the assets and liabilities attributable to this single segment.
+There Company does not derive revenue outside the United States and does not have any assets located outside the United States.
+NOTE 20 — SUBSEQUENT EVENTS
+The Company has evaluated subsequent events through August 12, 2026, the date on which consolidated financial statements were available to be issued:
+Warrants related to Trademark
+As referenced in Note 14 — Warrants, on February 29, 2024, the Company issued an equity classified warrant as partial consideration in exchange for a license to a trademark. In accordance with its stated terms, on January 1, 2026, the total number of Common Units that the warrant is exercisable for increased from 159,586 to 208,291. The Company does not expect a material impact to the financial statements as a result of the increase to the number of Common Units that the warrant is exercisable for.
+Issuance of Series A-1 Preferred Units
+Between January 15, 2026 and May 12, 2026, the Company issued an aggregate of 8,269,381 Series A-1 Preferred Units to various investors for aggregate cash proceeds of approximately $12.5 million.
+Settlement of Phase Four, Inc. Convertible Note and Novation Holdback Liability
+The issuance of the Series A-1 Preferred Units in January qualified as a Qualified Equity Financing. As a result, the Company converted the outstanding convertible note held by Phase Four, Inc. into 2,719,788 Series A-1 Preferred Units on January 30, 2026. Further, the Company also settled the novation holdback liability with Phase Four, Inc. through the issuance of 1,470,155 Series A-1 Preferred Units on February 23, 2026.
+Appointment of New CEO
+On May 5, 2026 the Company appointed Mr. Bridenstine as the CEO. Mr. Bridenstine served as a Board Member of the Company prior to his appointment.
+F-33
+QUANTUM SPACE, LLC
+Notes to Consolidated Financial Statements
+NOTE 20 — SUBSEQUENT EVENTS (cont.)
+Business Combination Agreement
+On June 8, 2026, Inflection Point Acquisition Corp. VI (“Inflection Point”) and the Company executed a business combination agreement (the “Business Combination Agreement”) relating to a proposed business combination (the “Business Combination”) among Inflection Point, the Company, IPFX PubCo, Inc., a Delaware corporation and wholly owned subsidiary of Inflection Point (“PubCo”), and IPFX Merger Sub, Inc., a Delaware corporation and direct, wholly owned subsidiary of PubCo.
+The Business Combination is expected to close in the fourth quarter of 2026, following the receipt of the required approvals by Inflection Point’s shareholders and Quantum Space’s equity holders and the fulfillment of other customary closing conditions.
+Following closing of the Business Combination, the combined company will be organized in an umbrella partnership C corporation (“Up-C”) structure, in which substantially all of the assets and the business of the combined company will be held by Quantum Space. The combined company’s business will continue to operate through Quantum Space and its subsidiaries. In connection with the closing, PubCo will change its name to “Quantum Space, Inc.”
+Issuance of Series B Preferred Units and Warrants
+On June 8, 2026, contemporaneous with the executed Business Combination Agreement, the Company issued 5,882,352 Series B Preferred Units and warrants to purchase 5,882,352 Common Units to certain investors for aggregate cash proceeds of approximately $60.0 million.
+7th Amended and Restated Limited Liability Company Agreement
+On June 8, 2026, the Company executed the 7th Amended and Restated Limited Liability Company Agreement which, among other updates, modified certain incentive units such that upon the consummation of the Up-C the Preferred Units, Common Units, and incentive units shall be converted into or exchanged for a number of shares of PubCo as determined by the Board.
+F-34

@@ -1835,5 +1835,74 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:08:02+08:00"
+  },
+  {
+    "cik": "1787297",
+    "company": "Remix Therapeutics, Inc.",
+    "accession": "0001193125-26-482130",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (no quarterly figures in the exhibit)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "The company expects the private financing and its existing cash to fund operations into 2028.",
+      "quote": "This financing, together with existing cash, is expected to support Remix’s operations into 2028"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the merger and financing leave the company fully funded through the key data readouts for REM-422.",
+        "quote": "With the closing of this merger and financing, we are fully funded through the key data readouts for REM-422"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the updated ARIA data shown at ENA strengthen the company's conviction in REM-422.",
+        "quote": "The updated ARIA data presented last week at ENA, including durable responses in biomarker-positive patients, further strengthen our conviction in REM-422’s potential."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects 2027 to be a pivotal year for the company.",
+        "quote": "2027 is shaping up to be a pivotal year for Remix."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of an exciting new chapter, full funding through key readouts and a pivotal 2027, and mentions no setback."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1787297-0001193125-26-482130.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm",
+    "saved_at": "2026-12-02T06:08:31+08:00"
+  },
+  {
+    "cik": "2145371",
+    "company": "Quantum Space, Inc.",
+    "accession": "0001213900-26-124660",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (no quarterly figures in the exhibit)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/2145371-0001213900-26-124660.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
+    "saved_at": "2026-12-02T06:08:31+08:00"
   }
 ]
