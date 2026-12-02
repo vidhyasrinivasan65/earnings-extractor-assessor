@@ -161,6 +161,15 @@
       "results_filings": 7,
       "new": 7,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-03T06:08:49+08:00",
+      "start": "2026-12-01",
+      "end": "2026-12-02",
+      "hits": 27,
+      "results_filings": 26,
+      "new": 26,
+      "offline": false
     }
   ],
   "filings": {
@@ -57339,7 +57348,426 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
       "first_seen": "2026-12-02T06:08:31+08:00"
+    },
+    "0001104659-26-133605": {
+      "accession": "0001104659-26-133605",
+      "file_date": "2026-12-02",
+      "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
+      "tickers": [
+        "CBRL"
+      ],
+      "cik": "1067294",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/0001104659-26-133605-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0000029644-26-000130": {
+      "accession": "0000029644-26-000130",
+      "file_date": "2026-12-02",
+      "company": "DONALDSON Co INC",
+      "tickers": [
+        "DCI"
+      ],
+      "cik": "29644",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076604": {
+      "accession": "0001628280-26-076604",
+      "file_date": "2026-12-02",
+      "company": "Macy's, Inc.",
+      "tickers": [
+        "M"
+      ],
+      "cik": "794367",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001569345-26-000046": {
+      "accession": "0001569345-26-000046",
+      "file_date": "2026-12-02",
+      "company": "Sprinklr, Inc.",
+      "tickers": [
+        "CXM"
+      ],
+      "cik": "1569345",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/0001569345-26-000046-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0000946155-26-000127": {
+      "accession": "0000946155-26-000127",
+      "file_date": "2026-12-02",
+      "company": "TIAA REAL ESTATE ACCOUNT",
+      "tickers": [],
+      "cik": "946155",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/946155/000094615526000127/0000946155-26-000127-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001493152-26-054770": {
+      "accession": "0001493152-26-054770",
+      "file_date": "2026-12-01",
+      "company": "AgEagle Aerial Systems Inc.",
+      "tickers": [
+        "UAVS"
+      ],
+      "cik": "8504",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/0001493152-26-054770-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076465": {
+      "accession": "0001628280-26-076465",
+      "file_date": "2026-12-01",
+      "company": "Asana, Inc.",
+      "tickers": [
+        "ASAN"
+      ],
+      "cik": "1477720",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001193125-26-483685": {
+      "accession": "0001193125-26-483685",
+      "file_date": "2026-12-01",
+      "company": "BOX INC",
+      "tickers": [
+        "BOX",
+        "BXCAP"
+      ],
+      "cik": "1372612",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/0001193125-26-483685-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076471": {
+      "accession": "0001628280-26-076471",
+      "file_date": "2026-12-01",
+      "company": "Cerence Inc.",
+      "tickers": [
+        "CRNC"
+      ],
+      "cik": "1768267",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/0001628280-26-076471-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001104659-26-133049": {
+      "accession": "0001104659-26-133049",
+      "file_date": "2026-12-01",
+      "company": "Citi Trends Inc",
+      "tickers": [
+        "CTRN"
+      ],
+      "cik": "1318484",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/0001104659-26-133049-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001193125-26-482831": {
+      "accession": "0001193125-26-482831",
+      "file_date": "2026-12-01",
+      "company": "COPART INC",
+      "tickers": [
+        "CPRT"
+      ],
+      "cik": "900075",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076473": {
+      "accession": "0001628280-26-076473",
+      "file_date": "2026-12-01",
+      "company": "Credo Technology Group Holding Ltd",
+      "tickers": [
+        "CRDO"
+      ],
+      "cik": "1807794",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/0001628280-26-076473-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076383": {
+      "accession": "0001628280-26-076383",
+      "file_date": "2026-12-01",
+      "company": "DAVEY TREE EXPERT CO",
+      "tickers": [],
+      "cik": "277638",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/277638/000162828026076383/0001628280-26-076383-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076476": {
+      "accession": "0001628280-26-076476",
+      "file_date": "2026-12-01",
+      "company": "Gitlab Inc.",
+      "tickers": [
+        "GTLB"
+      ],
+      "cik": "1653482",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "5.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/0001628280-26-076476-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001428336-26-000048": {
+      "accession": "0001428336-26-000048",
+      "file_date": "2026-12-01",
+      "company": "HEALTHEQUITY, INC.",
+      "tickers": [
+        "HQY"
+      ],
+      "cik": "1428336",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001104659-26-133339": {
+      "accession": "0001104659-26-133339",
+      "file_date": "2026-12-01",
+      "company": "Marvell Technology, Inc.",
+      "tickers": [
+        "MRVL"
+      ],
+      "cik": "1835632",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076462": {
+      "accession": "0001628280-26-076462",
+      "file_date": "2026-12-01",
+      "company": "MongoDB, Inc.",
+      "tickers": [
+        "MDB"
+      ],
+      "cik": "1441816",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001493152-26-054842": {
+      "accession": "0001493152-26-054842",
+      "file_date": "2026-12-01",
+      "company": "Nano Nuclear Energy Inc.",
+      "tickers": [
+        "NNE"
+      ],
+      "cik": "1923891",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054842/0001493152-26-054842-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001902733-26-000126": {
+      "accession": "0001902733-26-000126",
+      "file_date": "2026-12-01",
+      "company": "nCino, Inc.",
+      "tickers": [
+        "NCNO"
+      ],
+      "cik": "1902733",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/0001902733-26-000126-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001193125-26-483686": {
+      "accession": "0001193125-26-483686",
+      "file_date": "2026-12-01",
+      "company": "NetApp, Inc.",
+      "tickers": [
+        "NTAP"
+      ],
+      "cik": "1002047",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001660134-26-000086": {
+      "accession": "0001660134-26-000086",
+      "file_date": "2026-12-01",
+      "company": "Okta, Inc.",
+      "tickers": [
+        "OKTA"
+      ],
+      "cik": "1660134",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/0001660134-26-000086-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001327688-26-000023": {
+      "accession": "0001327688-26-000023",
+      "file_date": "2026-12-01",
+      "company": "OOMA INC",
+      "tickers": [
+        "OOMA"
+      ],
+      "cik": "1327688",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/0001327688-26-000023-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001437749-26-038555": {
+      "accession": "0001437749-26-038555",
+      "file_date": "2026-12-01",
+      "company": "RGC RESOURCES INC",
+      "tickers": [
+        "RGCO"
+      ],
+      "cik": "1069533",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001213900-26-125205": {
+      "accession": "0001213900-26-125205",
+      "file_date": "2026-12-01",
+      "company": "Stratum Holdings Corp.",
+      "tickers": [
+        "SRTM"
+      ],
+      "cik": "1879403",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026125205/0001213900-26-125205-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001193125-26-483137": {
+      "accession": "0001193125-26-483137",
+      "file_date": "2026-12-01",
+      "company": "TREX CO INC",
+      "tickers": [
+        "TREX"
+      ],
+      "cik": "1069878",
+      "form": "8-K/A",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/0001193125-26-483137-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
+    },
+    "0001628280-26-076329": {
+      "accession": "0001628280-26-076329",
+      "file_date": "2026-12-01",
+      "company": "Vestis Corp",
+      "tickers": [
+        "VSTS"
+      ],
+      "cik": "1967649",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "5.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
+      "first_seen": "2026-12-03T06:08:49+08:00"
     }
   },
-  "updated_at": "2026-12-02T06:08:31+08:00"
+  "updated_at": "2026-12-03T06:08:49+08:00"
 }

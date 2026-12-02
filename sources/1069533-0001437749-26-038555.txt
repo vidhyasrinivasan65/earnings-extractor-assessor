@@ -1,0 +1,61 @@
+Company: RGC RESOURCES INC (CIK 1069533)
+Accession: 0001437749-26-038555
+Results released: 2026-12-01
+Press release: https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/ex_1002162.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm
+Saved: 2026-12-03T06:08:49+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex_1002162.htm EXHIBIT 99.1
+Exhibit 99.1
+NEWS RELEASE
+RGC RESOURCES, INC.
+Release Date: | December 1, 2026
+Contact: | Timothy J. Mulvaney
+Vice President, Treasurer and CFO
+Telephone: | (540) 777-3997
+RGC RESOURCES, INC.
+REPORTS 2026 EARNINGS
+ROANOKE, Va. (December 1, 2026)--RGC Resources, Inc. (Nasdaq: RGCO) announced consolidated earnings of $13.7 million, or $1.32 per diluted share, for the fiscal year ended September 30, 2026, compared to $13.3 million, or $1.29 per diluted share, for the fiscal year ended September 30, 2025. The 3% earnings growth was driven by a base rate increase and system infrastructure investments, coupled with a second consecutive annual gas delivery record, all of which improved operating margins. The improved margins were partially offset by higher depreciation and property tax expense, inflation in operating expenses along with expense attributable to the LNG facility. The Mountain Valley Pipeline continued to perform well with RGC Midstream’s earnings nominally higher this year compared to the prior year.
+CEO Paul Nester stated, “We were pleased to experience modest earnings growth in a challenging environment. Operating a utility in an inflationary economy adds complexity to a year that already included a major winter storm and the closure of a significant, long-term industrial customer. For the second consecutive year, we set a record for gas delivery to our customers, doing so safely and efficiently.”
+Net loss for the quarter ended September 30, 2026, was $474,000, or $0.05 per diluted share, compared to $204,000, or $0.02 per diluted share, for the quarter ended September 30, 2025. The fourth quarter is seasonally weaker, and 2025 results included donated property that provided a non-cash gain. Absent the donated property, the current quarter would have been favorable to the equivalent prior quarter.
+RGC Resources, Inc. provides energy and related products and services to customers in Virginia through its operating subsidiaries Roanoke Gas Company and RGC Midstream, LLC.
+The statements in this release that are not historical facts constitute “forward-looking statements” made pursuant to the safe harbor provision of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties. In order to comply with the terms of the safe harbor, the Company notes that a variety of factors could cause the Company’s actual results and experience to differ materially from any expectations expressed in the Company’s forward-looking statements, regarding inflation, customer growth, ratemaking, infrastructure investment and margins. These risks and uncertainties include gas prices and supply, geopolitical considerations, expectations regarding the MVP, the effects of inflation, and the Company’s LNG facility with risks included under Item 1-A in the Company’s fiscal 2025 Form 10-K updated by the Company’s March 31, 2026 Form 10-Q. Forward-looking statements reflect the Company’s current expectations only as of the date they are made. The Company assumes no duty to update these statements should expectations change or actual results differ from current expectations except as required by applicable laws and regulations.
+Past performance is not necessarily a predictor of future results.
+Summary financial statements for the fourth quarter and fiscal year are as follows:
+RGC Resources, Inc. and Subsidiaries
+Condensed Consolidated Statements of Income
+(Unaudited)
+Three Months Ended September 30, | Twelve months ended September 30,
+2026 | 2025 | 2026 | 2025
+Operating revenues | $ | 14,957,670 | $ | 14,318,014 | $ | 107,780,540 | $ | 95,334,212
+Operating expenses | 14,933,631 | 14,795,036 | 88,749,945 | 76,886,711
+Operating income (loss) | 24,039 | (477,022 | ) | 19,030,595 | 18,447,501
+Equity in earnings of unconsolidated affiliates | 759,916 | 807,162 | 3,255,155 | 3,234,632
+Other income, net | 343,006 | 1,051,914 | 1,869,382 | 2,232,883
+Interest expense | 1,758,375 | 1,620,552 | 6,567,113 | 6,543,511
+Income (loss) before income taxes | (631,414 | ) | (238,498 | ) | 17,588,019 | 17,371,505
+Income tax expense (benefit) | (157,197 | ) | (34,159 | ) | 3,875,981 | 4,091,535
+Net income (loss) | $ | (474,217 | ) | $ | (204,339 | ) | $ | 13,712,038 | $ | 13,279,970
+Net earnings (loss) per share of common stock:
+Basic | $ | (0.05 | ) | $ | (0.02 | ) | $ | 1.34 | $ | 1.29
+Diluted | $ | (0.05 | ) | $ | (0.02 | ) | $ | 1.32 | $ | 1.29
+Cash dividends per common share | $ | 0.2175 | $ | 0.2075 | $ | 0.8700 | $ | 0.8300
+Weighted average number of common shares outstanding:
+Basic | 10,282,691 | 10,333,432 | 10,228,847 | 10,304,109
+Diluted | 10,282,691 | 10,333,432 | 10,401,554 | 10,308,686
+Condensed Consolidated Balance Sheets
+(Unaudited)
+September 30,
+Assets | 2026 | 2025
+Current assets | $ | 26,670,997 | $ | 23,319,191
+Utility property, net | 286,864,616 | 274,913,583
+Other non-current assets | 36,265,966 | 31,606,792
+Total Assets | $ | 349,801,579 | $ | 329,839,566
+Liabilities and Stockholders’ Equity
+Current liabilities | $ | 24,905,811 | $ | 22,539,724
+Long-term debt, net | 154,459,776 | 145,769,163
+Deferred credits and other non-current liabilities | 49,551,569 | 47,977,889
+Total Liabilities | 228,917,156 | 216,286,776
+Stockholders’ Equity | 120,884,423 | 113,552,790
+Total Liabilities and Stockholders’ Equity | $ | 349,801,579 | $ | 329,839,566

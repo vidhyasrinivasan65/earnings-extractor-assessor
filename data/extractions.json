@@ -1904,5 +1904,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
     "saved_at": "2026-12-02T06:08:31+08:00"
+  },
+  {
+    "cik": "1069533",
+    "company": "RGC RESOURCES INC",
+    "accession": "0001437749-26-038555",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 14.95767,
+        "unit": "USD millions",
+        "quote": "Operating revenues | $ | 14,957,670"
+      },
+      "operating_income": {
+        "value": 0.024039,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | 24,039"
+      },
+      "net_income": {
+        "value": -0.474217,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (474,217"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.05"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the company had modest earnings growth for the year in a challenging environment.",
+        "quote": "We were pleased to experience modest earnings growth in a challenging environment."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says inflation, a major winter storm and the loss of a large industrial customer made the year more complex.",
+        "quote": "Operating a utility in an inflationary economy adds complexity to a year that already included a major winter storm and the closure of a significant, long-term industrial customer."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The company says the fourth quarter is seasonally weaker and that, without last year's donated property, the quarter would have compared favourably.",
+        "quote": "The fourth quarter is seasonally weaker, and 2025 results included donated property that provided a non-cash gain. Absent the donated property, the current quarter would have been favorable to the equivalent prior quarter."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO is pleased with modest growth and a delivery record, but names inflation, a winter storm and the loss of a large customer."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1069533-0001437749-26-038555.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/ex_1002162.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm",
+    "saved_at": "2026-12-03T06:08:49+08:00"
+  },
+  {
+    "cik": "1902733",
+    "company": "nCino, Inc.",
+    "accession": "0001902733-26-000126",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 163.553,
+        "unit": "USD millions",
+        "quote": "Total revenues | 152,163 | 163,553"
+      },
+      "operating_income": {
+        "value": 20.065,
+        "unit": "USD millions",
+        "quote": "Income from operations | 11,716 | 20,065"
+      },
+      "net_income": {
+        "value": 6.267,
+        "unit": "USD millions",
+        "quote": "Net income (loss) attributable to nCino, Inc. | $ | 6,539 | $ | 6,267"
+      },
+      "diluted_eps": {
+        "value": 0.06,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.06 | $ | 0.06"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter ending 31 January 2027, nCino expects total revenues between $161.0 million and $163.0 million.",
+      "quote": "Total revenues between $161.0 million and $163.0 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the third quarter beat all of the company's financial guidance despite a harder U.S. mortgage market.",
+        "quote": "We delivered an exceptional third quarter, again outperforming all of our financial guidance, even as the U.S. mortgage market became more challenging"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says momentum outside the U.S. was especially evident this quarter.",
+        "quote": "Our results reflect successful execution against our sales plan, with continued momentum outside of the U.S. especially evident this quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "Total revenues rose 7% to $163.6 million from $152.2 million a year earlier.",
+        "quote": "Total revenues for the third quarter of fiscal 2027 were $163.6 million, a 7% increase from $152.2 million in the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "GAAP income from operations rose 71% to $20.1 million from $11.7 million a year earlier.",
+        "quote": "GAAP income from operations in the third quarter of fiscal 2027 was $20.1 million compared to $11.7 million in the third quarter of fiscal 2026, an increase of 71%."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter exceptional and says it beat all guidance, while noting a harder U.S. mortgage market."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1902733-0001902733-26-000126.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/thirdquarterfy27earningspr.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/0001902733-26-000126-index.htm",
+    "saved_at": "2026-12-03T06:08:49+08:00"
   }
 ]
