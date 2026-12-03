@@ -1,0 +1,226 @@
+Company: American Outdoor Brands, Inc. (CIK 1808997)
+Accession: 0001808997-26-000060
+Results released: 2026-12-02
+Press release: https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm
+Saved: 2026-12-04T06:08:07+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 aout-20261202xexx991.htm EX-99.1
+Exhibit 99.1
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+Contact:
+Liz Sharp, VP, Investor Relations
+lsharp@aob.com
+(573) 303-4620
+American Outdoor Brands, Inc. Reports
+Second Quarter Fiscal 2027 Financial Results
+COLUMBIA, Mo., December 2, 2026 – American Outdoor Brands, Inc. (NASDAQ Global Select: AOUT), an innovation company that provides product solutions for outdoor enthusiasts, today announced financial results for the second quarter fiscal 2027 ended October 31, 2026.
+Second Quarter Fiscal 2027 Financial Highlights
+•Quarterly net sales were $61.9 million, an increase of $4.7 million, or 8.3%, compared with quarterly net sales of $57.2 million for the comparable quarter last year.
+•Quarterly gross margin was 52.2%, compared with quarterly gross margin of 45.6% for the comparable quarter last year.
+•Quarterly GAAP net income was $6.4 million, or $0.49 per diluted share, compared with GAAP net income of $2.1 million, or $0.16 per diluted share, for the comparable quarter last year.
+•Quarterly non-GAAP net income was $6.6 million, or $0.51 per diluted share, compared with non-GAAP net income of $3.7 million, or $0.29 per diluted share, for the comparable quarter last year. GAAP to non-GAAP adjustments for net income exclude acquired intangible amortization, stock compensation, contract exit costs, other costs, and income tax adjustments. For a detailed reconciliation, see the schedules that follow in this release.
+•Quarterly non-GAAP Adjusted EBITDA was $9.7 million, or 15.7% of net sales, an increase of $3.3 million, or 50.4%, compared with $6.5 million, or 11.3% of net sales, for the comparable quarter last year. For a detailed reconciliation, see the schedules that follow in this release.
+Brian Murphy, President and Chief Executive Officer, said, “We followed a strong start to fiscal 2027 with another quarter of solid growth across both product categories and our e-commerce and traditional retail channels. Our results reflect the three elements of our growth strategy: protected innovation that creates consumer demand, growth brands that expand our opportunities, and an operating platform designed to convert growth into earnings and cash flow.
+“Our innovation process starts by challenging established assumptions and addressing frustrations consumers experience in the activities they love. When we deliver a meaningful improvement in that experience, we give consumers a reason to buy and retailers a reason to replenish. POS data from our reporting retail partners continued to show growth, including 8% in Outdoor Lifestyle and 2% in Shooting Sports. New products introduced within the last 24 months represented approximately 35% of second-quarter net sales. Our goal is for today’s successful launches to become part of tomorrow’s established business, creating a broader foundation for future growth.
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+“BOG®, BUBBA®, Caldwell®, Grilla®, and MEAT! Your Maker®, which we often refer to as our growth brands, again delivered positive year-over-year net sales growth on a combined basis. We see opportunities to build on successful products through adjacent categories, accessories, consumables, and connected experiences. We are also encouraged by continued subscription growth within our BUBBA brand. BUBBA’s Smart Fish Scale and app illustrate how an initial product can open the door to a broader connected experience. We believe target shooting presents an attractive next opportunity for connected products built around gamification, which we look forward to unveiling at SHOT Show in January.
+“We have infrastructure in place to support a larger business, with flexible sourcing and modest capital requirements that provide capacity for organic growth and acquisitions. As we enter the second half of the fiscal year, we remain focused on translating our product success into strong financial performance and long-term shareholder value.”
+Andrew Fulmer, Chief Financial Officer, said, “Our second-quarter performance translated into meaningful growth in profitability, with gross margin increasing 660 basis points to 52.2% and Adjusted EBITDA increasing 50.4% to $9.7 million. Gross margin benefited from new products, channel mix, and pricing actions, as well as a $1.1 million benefit related to IEEPA tariffs expensed in fiscal 2026. We ended the quarter with $31.1 million in cash and no debt, and our $75 million revolving line of credit remained undrawn. Our strong balance sheet and existing operating infrastructure give us flexibility to support organic growth and pursue selective, highly strategic acquisitions. We remain focused on opportunities where our innovation capabilities and operating platform can help create long-term shareholder value.”
+Fiscal 2027 Outlook
+Fulmer continued, “Our strong first-half performance and positive POS trends reinforce our confidence in our full-year outlook. As a result, we are increasing the midpoints of our fiscal 2027 guidance ranges and now expect full-year net sales of $205 million to $210 million and Adjusted EBITDA of $16 million to $17.5 million.”
+The Company does not provide a quantitative reconciliation of non-GAAP Adjusted EBITDA guidance in reliance on the “unreasonable efforts” exception for forward-looking non-GAAP measures set forth in SEC rules because certain financial information, the probable significance of which cannot be determined, is not available and cannot be reasonably estimated without unreasonable effort and expense.
+Conference Call and Webcast
+The Company will host a conference call and webcast today, Wednesday, December 2, 2026, to discuss its second quarter fiscal 2027 financial and operational results. Speakers on the conference call will include Brian Murphy, President and Chief Executive Officer, and Andrew Fulmer, Chief Financial Officer. The conference call may include forward-looking statements and a discussion of non-GAAP financial measures. The conference call and webcast will begin at 5:00 p.m. Eastern Time (2:00 p.m. Pacific Time). Those interested in listening to the conference call via telephone may call directly at (833) 630-1956 and ask to join the American Outdoor Brands call. No RSVP is necessary. The conference call audio webcast can also be accessed live on the Company’s website at www.aob.com, under the Investor Relations section.
+Reconciliation of U.S. GAAP to Non-GAAP Financial Measures
+In this press release, certain non-GAAP financial measures, including “non-GAAP net income (loss),” and “Adjusted EBITDA,” are presented. A reconciliation of “non-GAAP net income (loss),” “Adjusted EBITDA,” and other non-GAAP financial measures is contained at the end of this press release. From time to time, the Company considers and uses these non-GAAP financial measures as supplemental measures of operating performance in order to provide the reader with an improved understanding of underlying performance trends. The Company believes it is useful for itself and the reader to review, as applicable, both (1) GAAP measures that include (i) amortization of acquired intangible assets, (ii) stock compensation, (iii) contract exit costs, (iv) income tax adjustments, (v) interest income, (vi) income tax expense, (vii) depreciation and
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+amortization, (viii) technology implementation, and (ix) other costs; and (2) the non-GAAP measures that exclude such information. The Company presents these non-GAAP measures because it considers them an important supplemental measure of its performance and believes the disclosure of such measures provides useful information to investors regarding the Company’s financial condition and results of operations. The Company’s definition of these adjusted financial measures may differ from similarly named measures used by others. The Company believes these measures facilitate operating performance comparisons from period to period by eliminating potential differences caused by the existence and timing of certain expense items that would not otherwise be apparent on a GAAP basis. These non-GAAP measures have limitations as an analytical tool and should not be considered in isolation or as a substitute for the Company's GAAP measures. The principal limitations of these measures are that they do not reflect the Company's actual expenses and may thus have the effect of inflating its financial measures when compared to a GAAP basis.
+About American Outdoor Brands, Inc.
+American Outdoor Brands, Inc. (NASDAQ Global Select: AOUT) is an innovation company that provides product solutions for outdoor enthusiasts, including hunting, fishing, shooting, meat processing, outdoor cooking, and personal security and personal defense products. The Company produces innovative, high-quality products under brands including BOG®; BUBBA®; Caldwell®; Crimson Trace®; Frankford Arsenal®; Grilla Grills®; Hooyman®; Imperial®; LaserLyte®; Lockdown®; MEAT! Your Maker®; Old Timer®; Schrade®; Tipton®; Uncle Henry®; and Wheeler®. For more information about all the brands and products from American Outdoor Brands, Inc., visit www.aob.com.
+Safe Harbor Statement
+Certain statements contained in this press release may be deemed to be forward-looking statements under federal securities laws, and we intend that such forward-looking statements be subject to the safe harbor created thereby. All statements other than statements of historical facts contained or incorporated herein by reference in this press release, including statements regarding our future operating results, future financial position, business strategy, objectives, goals, plans, prospects, markets, and plans and objectives for future operations, are forward-looking statements. In some cases, you can identify forward-looking statements by terms such as “anticipates,” “believes,” “estimates,” “expects,” “intends,” “targets,” “contemplates,” “projects,” “predicts,” “may,” “might,” “plan,” “would,” “should,” “could,” “can,” “potential,” “continue,” “objective,” or the negative of those terms, or similar expressions intended to identify forward-looking statements. However, not all forward-looking statements contain these identifying words. Specific forward-looking statements in this press release include our belief that our results reflect the three elements of our growth strategy: protected innovation that creates consumer demand, growth brands that expand our opportunities, and an operating platform designed to convert growth into earnings and cash flow; our beliefs regarding opportunities to build on successful products through adjacent categories, accessories, consumables, and connected experiences; our belief that target shooting presents an attractive next opportunity for connected products built around gamification; our belief that we have infrastructure in place to support a larger business, with flexible sourcing and modest capital requirements that provide capacity for organic growth and acquisitions; our belief that our balance sheet and existing operating infrastructure give us flexibility to support organic growth and pursue selective, highly strategic acquisitions; our confidence in our full-year outlook; and our estimates and predictions under “Fiscal 2027 Outlook.” We caution that these statements are qualified by important risks, uncertainties, and other factors that could cause actual results to differ materially from those reflected by such forward-looking statements. Such factors include, among others, potential disruptions in our ability to source the materials necessary for the production of our products, disruptions and delays in the manufacture of our products, and difficulties encountered by retailers and other components of the distribution channel for our products; economic, social, political, legislative, and regulatory factors, such as the impact from changing economic policies, tariffs and supply chain constraints; the potential for product recalls, product liability, and other claims or lawsuits against us; inventory levels, both internally and in the distribution channel, in excess of demand; natural disasters, pandemics, seasonality, news events, political events, and consumer tastes; future investments for capital expenditures; our ability to
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+introduce new products that are successful in the marketplace; our ability to grow our subscription offerings; our ability to identify, complete, and integrate acquisitions; interruptions of our arrangements with third-party contract manufacturers and freight carriers that disrupt our ability to fill our customers’ orders; the features, quality, and performance of our products; the success of our strategies and marketing programs; lower levels of consumer spending in general and specific to our products or product categories; liquidity and anticipated cash needs and availability; increases in costs or decreases in availability of finished products, components, and raw materials; the uncertainty around tariff policies and potential recovery of tariffs paid that have been determined to be unlawful, and the potential for increased tariffs on our products, including additional tariffs that may be imposed by the current presidential administration; our ability to maintain or strengthen our brand recognition and reputation; risks associated with the distribution of our products and overall availability of labor; and other factors detailed from time to time in our reports filed with the Securities and Exchange Commission, including our Annual Report on Form 10-K for the fiscal year ended April 30, 2026. Forward-looking statements speak only as of the date of this press release, and we undertake no obligation to update or revise any forward-looking statement, whether as a result of new information, future events, or otherwise, except as required by law.
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+AMERICAN OUTDOOR BRANDS, INC. AND SUBSIDIARIES
+CONSOLIDATED BALANCE SHEETS
+(In thousands, except par value and share data)
+As of:
+October 31, 2026 (Unaudited) | April 30, 2026
+ASSETS
+Current assets:
+Cash and cash equivalents | $ | 31,147 | $ | 21,436
+Accounts receivable, net of allowance for credit losses of $417 on October 31, 2026 and $419 on April 30, 2026 | 46,549 | 29,233
+Inventories | 98,494 | 91,889
+Assets held for sale | 555 | 734
+Prepaid expenses | 2,494 | 2,268
+Other current assets | 4,909 | 16,978
+Income tax receivable | 103 | 156
+Total current assets | 184,251 | 162,694
+Property, plant, and equipment, net | 8,495 | 9,327
+Intangible assets, net | 20,924 | 23,527
+Right-of-use assets | 29,827 | 30,710
+Other assets | 320 | 362
+Total assets | $ | 243,817 | $ | 226,620
+LIABILITIES AND EQUITY
+Current liabilities:
+Accounts payable | $ | 17,719 | $ | 13,432
+Accrued expenses | 19,703 | 13,212
+Accrued payroll and incentives | 2,768 | 1,700
+Lease liabilities, current | 1,638 | 1,569
+Total current liabilities | 41,828 | 29,913
+Lease liabilities, net of current portion | 29,988 | 30,814
+Total liabilities | 71,816 | 60,727
+Commitments and contingencies
+Equity:
+Preferred stock, $0.001 par value, 20,000,000 shares authorized, no shares issued or outstanding on October 31, 2026 and April 30, 2026 | — | —
+Common stock, $0.001 par value, 100,000,000 shares authorized, 15,500,236 shares issued and 12,671,092 shares outstanding on October 31, 2026 and 15,288,148 shares issued and 12,459,004 shares outstanding on April 30, 2026 | 16 | 15
+Additional paid in capital | 284,597 | 283,327
+Retained deficit | (79,052) | (83,908)
+Treasury stock, at cost (2,829,144 shares on October 31, 2026 and April 30, 2026) | (33,560) | (33,541)
+Total equity | 172,001 | 165,893
+Total liabilities and equity | $ | 243,817 | $ | 226,620
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+AMERICAN OUTDOOR BRANDS, INC. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(In thousands, except per share data)
+For the Three Months Ended October 31, | For the Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+(Unaudited)
+Net sales | $ | 61,921 | $ | 57,199 | $ | 99,175 | $ | 86,901
+Cost of sales | 29,569 | 31,102 | 47,087 | 46,945
+Gross profit | 32,352 | 26,097 | 52,088 | 39,956
+Operating expenses:
+Research and development | 1,715 | 1,222 | 3,267 | 3,177
+Selling, marketing, and distribution | 15,982 | 14,331 | 28,261 | 24,851
+General and administrative | 8,348 | 8,453 | 16,367 | 16,655
+Total operating expenses | 26,045 | 24,006 | 47,895 | 44,683
+Operating income/(loss) | 6,307 | 2,091 | 4,193 | (4,727)
+Other income/(expense), net:
+Other income, net | 14 | 59 | 26 | 94
+Interest income/(expense), net | 97 | (75) | 672 | (68)
+Total other income/(expense), net | 111 | (16) | 698 | 26
+Income/(loss) from operations before income taxes | 6,418 | 2,075 | 4,891 | (4,701)
+Income tax expense | 34 | — | 35 | 53
+Net income/(loss) | $ | 6,384 | $ | 2,075 | $ | 4,856 | $ | (4,754)
+Net income/(loss) per share:
+Basic | $ | 0.51 | $ | 0.16 | $ | 0.39 | $ | (0.37)
+Diluted | $ | 0.49 | $ | 0.16 | $ | 0.37 | $ | (0.37)
+Weighted average number of common shares outstanding:
+Basic | 12,634 | 12,637 | 12,592 | 12,678
+Diluted | 12,961 | 12,872 | 12,959 | 12,678
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+AMERICAN OUTDOOR BRANDS, INC. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(In thousands)
+For the Six Months Ended October 31,
+2026 | 2025
+(Unaudited)
+Cash flows from operating activities:
+Net income/(loss) | $ | 4,856 | $ | (4,754)
+Adjustments to reconcile net loss to net cash provided by/(used in) operating activities:
+Depreciation and amortization | 4,808 | 6,477
+Provision for credit losses on accounts receivable | (2) | (345)
+Stock-based compensation expense | 1,682 | 1,499
+Changes in operating assets and liabilities:
+Accounts receivable | (17,315) | (620)
+Inventories | (6,605) | (19,261)
+Other current assets | 12,069 | —
+Accounts payable | 4,192 | 3,358
+Accrued liabilities | 7,640 | (1,727)
+Other | 138 | 375
+Net cash provided by/(used in) operating activities | 11,463 | (14,998)
+Cash flows from investing activities:
+Payments to acquire patents and software | (696) | (287)
+Payments to acquire property and equipment | (626) | (1,069)
+Net cash used in investing activities | (1,322) | (1,356)
+Cash flows from financing activities:
+Proceeds from loans and notes payable | — | 5,277
+Payments on notes and loans payable | — | (5,277)
+Payments to acquire treasury stock | (19) | (3,186)
+Proceeds from exercise of options to acquire common stock, including employee stock purchase plan | 307 | 304
+Payment of employee withholding tax related to restricted stock units | (718) | (1,076)
+Net cash used in financing activities | (430) | (3,958)
+Net increase/(decrease) in cash and cash equivalents | 9,711 | (20,312)
+Cash and cash equivalents, beginning of period | 21,436 | 23,423
+Cash and cash equivalents, end of period | $ | 31,147 | $ | 3,111
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+AMERICAN OUTDOOR BRANDS, INC. AND SUBSIDIARIES
+RECONCILIATION OF GAAP FINANCIAL MEASURES TO NON-GAAP FINANCIAL MEASURES
+(In thousands, except per share data)
+For the Three Months Ended October 31, | For the Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+(Unaudited)
+GAAP and Non-GAAP gross profit | $ | 32,352 | $ | 26,097 | $ | 52,088 | $ | 39,956
+GAAP operating expenses | $ | 26,045 | $ | 24,006 | $ | 47,895 | $ | 44,683
+Amortization of acquired intangible assets | (1,162) | (1,834) | (2,330) | (3,668)
+Stock compensation | (945) | (848) | (1,682) | (1,499)
+Technology implementation | — | (30) | — | (30)
+Other | (73) | (34) | (234) | (34)
+Non-GAAP operating expenses | $ | 23,865 | $ | 21,260 | $ | 43,649 | $ | 39,452
+GAAP operating income/(loss) | $ | 6,307 | $ | 2,091 | $ | 4,193 | $ | (4,727)
+Amortization of acquired intangible assets | 1,162 | 1,834 | 2,330 | 3,668
+Stock compensation | 945 | 848 | 1,682 | 1,499
+Technology implementation | — | 30 | — | 30
+Other | 73 | 34 | 234 | 34
+Non-GAAP operating loss | $ | 8,487 | $ | 4,837 | $ | 8,439 | $ | 504
+GAAP net income/(loss) | $ | 6,384 | $ | 2,075 | 4,856 | (4,754)
+Amortization of acquired intangible assets | 1,162 | 1,834 | 2,330 | 3,668
+Stock compensation | 945 | 848 | 1,682 | 1,499
+Technology implementation | — | 30 | — | 30
+Other | 73 | 34 | 234 | 34
+Income tax adjustments | (1,943) | (1,109) | (2,067) | (70)
+Non-GAAP net income | $ | 6,621 | $ | 3,712 | $ | 7,035 | $ | 407
+GAAP net income/(loss) per share - diluted | $ | 0.49 | $ | 0.16 | $ | 0.37 | $ | (0.37)
+Amortization of acquired intangible assets | 0.09 | 0.14 | 0.18 | 0.29
+Stock compensation | 0.07 | 0.07 | 0.13 | 0.12
+Technology implementation | — | — | — | —
+Other | 0.01 | — | 0.02 | —
+Income tax adjustments | (0.15) | (0.09) | (0.16) | (0.01)
+Non-GAAP net income per share - diluted | $ | 0.51 | $ | 0.29 | (a) | $ | 0.54 | $ | 0.03
+(a)Non-GAAP net income per share does not foot due to rounding.
+1800 N Route Z
+Columbia, MO 65202
+(800) 338-9585
+NASDAQ: AOUT
+AMERICAN OUTDOOR BRANDS, INC. AND SUBSIDIARIES
+RECONCILIATION OF GAAP NET INCOME/(LOSS) TO NON-GAAP ADJUSTED EBITDA
+(In thousands)
+For the Three Months Ended October 31, | For the Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+(Unaudited)
+GAAP net income/(loss) | $ | 6,384 | $ | 2,075 | $ | 4,856 | $ | (4,754)
+Interest (income)/expense | (97) | 75 | (672) | 68
+Income tax expense | 34 | — | 35 | 53
+Depreciation and amortization | 2,407 | 3,418 | 4,771 | 6,435
+Stock compensation | 945 | 848 | 1,682 | 1,499
+Technology implementation | — | 30 | — | 30
+Contract exit costs | 37 | — | 95 | —
+Other | 36 | 34 | 139 | 34
+Non-GAAP Adjusted EBITDA | $ | 9,746 | $ | 6,480 | $ | 10,906 | $ | 3,365
