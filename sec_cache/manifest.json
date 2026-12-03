@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T04:58:38+08:00",
+  "fetched_at": "2026-12-04T05:09:42+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -9,129 +9,136 @@
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 17,
-  "answered": 17,
+  "requests": 18,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-03",
       "ok": true,
-      "detail": "HTTP 200, 23 KB in 111 ms"
+      "detail": "HTTP 200, 29 KB in 65 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 326 ms"
+      "detail": "HTTP 200, 148 KB in 35 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 153 ms"
+      "detail": "HTTP 200, 156 KB in 50 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 61 ms"
+      "detail": "HTTP 200, 153 KB in 28 ms"
     },
     {
-      "name": "DESTINATION XL GROUP, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/index.json",
+      "name": "Netskope Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 1590 ms"
+      "detail": "HTTP 200, 1 KB in 122 ms"
     },
     {
-      "name": "DESTINATION XL GROUP, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/dxlg-ex99_1.htm",
+      "name": "Netskope Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 699 KB in 1883 ms"
+      "detail": "HTTP 200, 1,050 KB in 56 ms"
     },
     {
-      "name": "CALERES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000172/index.json",
+      "name": "American Outdoor Brands, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 1136 ms"
+      "detail": "HTTP 200, 1 KB in 70 ms"
     },
     {
-      "name": "CALERES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000172/cal-ex99d1.htm",
+      "name": "American Outdoor Brands, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,142 KB in 2305 ms"
+      "detail": "HTTP 200, 10 KB in 172 ms"
+    },
+    {
+      "name": "American Outdoor Brands, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
+      "ok": true,
+      "detail": "HTTP 200, 262 KB in 122 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 244 ms"
+      "detail": "HTTP 200, 3,175 KB in 54 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 238 ms"
+      "detail": "HTTP 200, 4,447 KB in 53 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 220 ms"
+      "detail": "HTTP 200, 2,745 KB in 34 ms"
     },
     {
-      "name": "DESTINATION XL GROUP, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000813298.json",
+      "name": "Netskope Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002063196.json",
       "ok": true,
-      "detail": "HTTP 200, 2,353 KB in 378 ms"
+      "detail": "HTTP 200, 357 KB in 21 ms"
     },
     {
-      "name": "CALERES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014707.json",
+      "name": "American Outdoor Brands, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808997.json",
       "ok": true,
-      "detail": "HTTP 200, 3,506 KB in 231 ms"
+      "detail": "HTTP 200, 1,154 KB in 1293 ms"
     },
     {
       "name": "Titan Machinery Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001409171.json",
       "ok": true,
-      "detail": "HTTP 200, 3,035 KB in 577 ms"
+      "detail": "HTTP 200, 3,035 KB in 378 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 718 ms"
+      "detail": "HTTP 200, 5,121 KB in 27 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 60 ms"
+      "detail": "HTTP 200, 1 KB in 191 ms"
     },
     {
       "name": "RGC RESOURCES INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069533.json",
       "ok": true,
-      "detail": "HTTP 200, 2,928 KB in 754 ms"
+      "detail": "HTTP 200, 2,928 KB in 52 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000014707.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000813298.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001069533.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001409171.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001808997.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0002063196.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_14707_000001470726000172_cal-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_14707_000001470726000172_index.json",
-    "www.sec.gov_Archives_edgar_data_813298_000119312526485982_dxlg-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_813298_000119312526485982_index.json"
+    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_0001808997-26-000060-index.htm",
+    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_aout-20261202xexx991.htm",
+    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_index.json",
+    "www.sec.gov_Archives_edgar_data_2063196_000119312526485197_index.json",
+    "www.sec.gov_Archives_edgar_data_2063196_000119312526485197_ntsk-ex99_1.htm"
   ]
 }
