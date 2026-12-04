@@ -179,6 +179,15 @@
       "results_filings": 42,
       "new": 37,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-05T06:08:24+08:00",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "hits": 39,
+      "results_filings": 34,
+      "new": 10,
+      "offline": false
     }
   ],
   "filings": {
@@ -58380,7 +58389,170 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1524025/000162828026076730/0001628280-26-076730-index.htm",
       "first_seen": "2026-12-04T06:08:07+08:00"
+    },
+    "0001213900-26-126483": {
+      "accession": "0001213900-26-126483",
+      "file_date": "2026-12-03",
+      "company": "CITIUS ONCOLOGY, INC.",
+      "tickers": [
+        "CTOR"
+      ],
+      "cik": "1851484",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001213900-26-126487": {
+      "accession": "0001213900-26-126487",
+      "file_date": "2026-12-03",
+      "company": "Citius Pharmaceuticals, Inc.",
+      "tickers": [
+        "CTXR"
+      ],
+      "cik": "1506251",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001628280-26-077124": {
+      "accession": "0001628280-26-077124",
+      "file_date": "2026-12-03",
+      "company": "COOPER COMPANIES, INC.",
+      "tickers": [
+        "COO"
+      ],
+      "cik": "711404",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001528396-26-000080": {
+      "accession": "0001528396-26-000080",
+      "file_date": "2026-12-03",
+      "company": "Guidewire Software, Inc.",
+      "tickers": [
+        "GWRE"
+      ],
+      "cik": "1528396",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001437749-26-038838": {
+      "accession": "0001437749-26-038838",
+      "file_date": "2026-12-03",
+      "company": "IDT CORP",
+      "tickers": [
+        "IDT"
+      ],
+      "cik": "1005731",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001628280-26-077098": {
+      "accession": "0001628280-26-077098",
+      "file_date": "2026-12-03",
+      "company": "Samsara Inc.",
+      "tickers": [
+        "IOT"
+      ],
+      "cik": "1642896",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001583708-26-000062": {
+      "accession": "0001583708-26-000062",
+      "file_date": "2026-12-03",
+      "company": "SentinelOne, Inc.",
+      "tickers": [
+        "S"
+      ],
+      "cik": "1583708",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001104659-26-134332": {
+      "accession": "0001104659-26-134332",
+      "file_date": "2026-12-03",
+      "company": "TECHPRECISION CORP",
+      "tickers": [
+        "TPCS"
+      ],
+      "cik": "1328792",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/0001104659-26-134332-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001734722-26-000053": {
+      "accession": "0001734722-26-000053",
+      "file_date": "2026-12-03",
+      "company": "UiPath, Inc.",
+      "tickers": [
+        "PATH"
+      ],
+      "cik": "1734722",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/0001734722-26-000053-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001171843-26-007891": {
+      "accession": "0001171843-26-007891",
+      "file_date": "2026-12-03",
+      "company": "Zumiez Inc",
+      "tickers": [
+        "ZUMZ"
+      ],
+      "cik": "1318008",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
+      "first_seen": "2026-12-05T06:08:24+08:00"
     }
   },
-  "updated_at": "2026-12-04T06:08:07+08:00"
+  "updated_at": "2026-12-05T06:08:24+08:00"
 }

@@ -2165,5 +2165,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
     "saved_at": "2026-12-04T06:08:07+08:00"
+  },
+  {
+    "cik": "1583708",
+    "company": "SentinelOne, Inc.",
+    "accession": "0001583708-26-000062",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 314.676,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 314,676"
+      },
+      "operating_income": {
+        "value": -41.259,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (41,259)"
+      },
+      "net_income": {
+        "value": -40.753,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (40,753)"
+      },
+      "diluted_eps": {
+        "value": -0.12,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to Class A and Class B common stockholders, basic and diluted | $ | (0.12)"
+      }
+    },
+    "guidance": {
+      "text": "SentinelOne expects revenue of $326 million for the fourth quarter of fiscal 2027 and $1.209 billion for fiscal 2027.",
+      "quote": "Revenue | $326 million | $1.209 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the third quarter brought record third-quarter net new ARR and record profitability.",
+        "quote": "Q3 was another solid quarter for SentinelOne, with record third-quarter net new ARR and record profitability"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CFO says results beat guidance on all metrics, with 22% revenue growth and 21% ARR growth.",
+        "quote": "Our third-quarter results exceeded guidance across all top- and bottom-line metrics, with 22% revenue growth, 21% ARR growth, and a record 14% non-GAAP operating margin"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its revenue and operating income outlook for the fiscal year.",
+        "quote": "we are raising our revenue and operating income outlook for the fiscal year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of a solid quarter, record profitability, results above guidance and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1583708-0001583708-26-000062.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
+    "saved_at": "2026-12-05T06:08:24+08:00"
+  },
+  {
+    "cik": "711404",
+    "company": "COOPER COMPANIES, INC.",
+    "accession": "0001628280-26-077124",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1074.6,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,074.6"
+      },
+      "operating_income": {
+        "value": 184.0,
+        "unit": "USD millions",
+        "quote": "Operating income | 184.0"
+      },
+      "net_income": {
+        "value": 110.9,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 110.9"
+      },
+      "diluted_eps": {
+        "value": 0.58,
+        "unit": "USD per share",
+        "quote": "Earnings per share - diluted | $ | 0.58"
+      }
+    },
+    "guidance": {
+      "text": "Cooper expects total revenue of $1.027 to $1.037 billion for the first quarter of fiscal 2027, organic growth of 3% to 4%.",
+      "quote": "Fiscal first quarter 2027 total revenue of $1.027 - $1.037 billion (organic growth of 3% to 4%)"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The Executive Chair says fiscal 2026 ended on a positive note across the businesses.",
+        "quote": "We finished fiscal 2026 on a positive note across our businesses"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The Executive Chair says the Board's top priority is to bring on the right CEO.",
+        "quote": "Our number one priority as a Board is to bring on the right CEO."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The Executive Chair says the company is focused on commercial excellence, operational efficiency and faster product innovation.",
+        "quote": "we remain focused on driving long-term performance through commercial excellence, greater operational efficiency, and accelerated product innovation."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The Executive Chair calls the year's end positive but puts the search for a new CEO first, alongside a focus on efficiency."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/711404-0001628280-26-077124.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
+    "saved_at": "2026-12-05T06:08:24+08:00"
   }
 ]
