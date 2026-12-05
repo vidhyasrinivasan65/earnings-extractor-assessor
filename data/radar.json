@@ -188,6 +188,15 @@
       "results_filings": 34,
       "new": 10,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-06T06:08:32+08:00",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "hits": 4,
+      "results_filings": 2,
+      "new": 2,
+      "offline": false
     }
   ],
   "filings": {
@@ -58552,7 +58561,37 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
       "first_seen": "2026-12-05T06:08:24+08:00"
+    },
+    "0001868878-26-000043": {
+      "accession": "0001868878-26-000043",
+      "file_date": "2026-12-04",
+      "company": "GOLUB CAPITAL DIRECT LENDING CORP",
+      "tickers": [],
+      "cik": "1868878",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1868878/000186887826000043/0001868878-26-000043-index.htm",
+      "first_seen": "2026-12-06T06:08:32+08:00"
+    },
+    "0001193125-26-487939": {
+      "accession": "0001193125-26-487939",
+      "file_date": "2026-12-04",
+      "company": "SABINE ROYALTY TRUST",
+      "tickers": [
+        "SBR"
+      ],
+      "cik": "710752",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
+      "first_seen": "2026-12-06T06:08:32+08:00"
     }
   },
-  "updated_at": "2026-12-05T06:08:24+08:00"
+  "updated_at": "2026-12-06T06:08:32+08:00"
 }
