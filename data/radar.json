@@ -215,6 +215,15 @@
       "results_filings": 0,
       "new": 0,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-09T06:08:10+08:00",
+      "start": "2026-12-06",
+      "end": "2026-12-08",
+      "hits": 5,
+      "results_filings": 5,
+      "new": 5,
+      "offline": false
     }
   ],
   "filings": {
@@ -58609,7 +58618,91 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
       "first_seen": "2026-12-06T06:08:32+08:00"
+    },
+    "0001104659-26-135008": {
+      "accession": "0001104659-26-135008",
+      "file_date": "2026-12-07",
+      "company": "BKV Corp",
+      "tickers": [
+        "BKV"
+      ],
+      "cik": "1838406",
+      "form": "8-K",
+      "items": [
+        "1.01",
+        "2.02",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/0001104659-26-135008-index.htm",
+      "first_seen": "2026-12-09T06:08:10+08:00"
+    },
+    "0001628280-26-077706": {
+      "accession": "0001628280-26-077706",
+      "file_date": "2026-12-07",
+      "company": "Oil-Dri Corp of America",
+      "tickers": [
+        "ODC"
+      ],
+      "cik": "74046",
+      "form": "8-K",
+      "items": [
+        "2.02"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm",
+      "first_seen": "2026-12-09T06:08:10+08:00"
+    },
+    "0001171843-26-007941": {
+      "accession": "0001171843-26-007941",
+      "file_date": "2026-12-07",
+      "company": "STAR GROUP, L.P.",
+      "tickers": [
+        "SGU"
+      ],
+      "cik": "1002590",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
+      "first_seen": "2026-12-09T06:08:10+08:00"
+    },
+    "0000794170-26-000118": {
+      "accession": "0000794170-26-000118",
+      "file_date": "2026-12-07",
+      "company": "Toll Brothers, Inc.",
+      "tickers": [
+        "TOL"
+      ],
+      "cik": "794170",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
+      "first_seen": "2026-12-09T06:08:10+08:00"
+    },
+    "0001628280-26-077670": {
+      "accession": "0001628280-26-077670",
+      "file_date": "2026-12-07",
+      "company": "VIRCO MFG CORPORATION",
+      "tickers": [
+        "VIRC"
+      ],
+      "cik": "751365",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
+      "first_seen": "2026-12-09T06:08:10+08:00"
     }
   },
-  "updated_at": "2026-12-08T06:07:55+08:00"
+  "updated_at": "2026-12-09T06:08:10+08:00"
 }
