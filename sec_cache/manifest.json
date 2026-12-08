@@ -1,76 +1,118 @@
 {
-  "fetched_at": "2026-12-07T10:51:53+08:00",
+  "fetched_at": "2026-12-08T15:05:15+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-05",
-    "end": "2026-12-06",
+    "start": "2026-12-06",
+    "end": "2026-12-08",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 11,
-  "answered": 10,
+  "requests": 18,
+  "answered": 17,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-06",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-08",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 163 ms"
+      "detail": "HTTP 200, 4 KB in 32 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 299 ms"
+      "detail": "HTTP 200, 148 KB in 26 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 91 ms"
+      "detail": "HTTP 200, 156 KB in 23 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 120 ms"
+      "detail": "HTTP 200, 153 KB in 17 ms"
+    },
+    {
+      "name": "BKV Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 3 KB in 127 ms"
+    },
+    {
+      "name": "BKV Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 19 KB in 72 ms"
+    },
+    {
+      "name": "Toll Brothers, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 53 ms"
+    },
+    {
+      "name": "Toll Brothers, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
+      "ok": true,
+      "detail": "HTTP 200, 10 KB in 52 ms"
+    },
+    {
+      "name": "Toll Brothers, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+      "ok": true,
+      "detail": "HTTP 200, 465 KB in 77 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 216 ms"
+      "detail": "HTTP 200, 3,175 KB in 50 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 134 ms"
+      "detail": "HTTP 200, 4,447 KB in 29 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 171 ms"
+      "detail": "HTTP 200, 2,745 KB in 24 ms"
+    },
+    {
+      "name": "BKV Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
+      "ok": true,
+      "detail": "HTTP 200, 709 KB in 62 ms"
+    },
+    {
+      "name": "Toll Brothers, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,693 KB in 25 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 675 ms"
+      "detail": "HTTP 200, 5,121 KB in 87 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 238 ms"
+      "detail": "HTTP 200, 1 KB in 167 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 785 ms"
+      "detail": "HTTP 200, 3,727 KB in 81 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -82,13 +124,20 @@
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json"
+    "efts.sec.gov_search-index_from0.json",
+    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_index.json",
+    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_tm2630122d2_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_0000794170-26-000118-index.htm",
+    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_index.json",
+    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_tol-10312026x8kexh991.htm"
   ]
 }
