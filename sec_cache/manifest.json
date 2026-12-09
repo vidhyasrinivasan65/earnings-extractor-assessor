@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-08T15:16:08+08:00",
+  "fetched_at": "2026-12-09T13:39:59+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-06",
-    "end": "2026-12-08",
+    "start": "2026-12-08",
+    "end": "2026-12-09",
     "first_run": false,
     "note": null
   },
@@ -14,130 +14,130 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-08",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-09",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 114 ms"
+      "detail": "HTTP 200, 21 KB in 193 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 131 ms"
+      "detail": "HTTP 200, 148 KB in 123 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 80 ms"
+      "detail": "HTTP 200, 156 KB in 78 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 134 ms"
+      "detail": "HTTP 200, 153 KB in 115 ms"
     },
     {
-      "name": "BKV Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/index.json",
+      "name": "Navan, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 229 ms"
+      "detail": "HTTP 200, 1 KB in 81 ms"
     },
     {
-      "name": "BKV Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
+      "name": "Navan, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
       "ok": true,
-      "detail": "HTTP 200, 19 KB in 229 ms"
+      "detail": "HTTP 200, 344 KB in 145 ms"
     },
     {
-      "name": "Toll Brothers, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/index.json",
+      "name": "G III APPAREL GROUP LTD /DE/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 95 ms"
+      "detail": "HTTP 200, 1 KB in 111 ms"
     },
     {
-      "name": "Toll Brothers, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
+      "name": "G III APPAREL GROUP LTD /DE/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/giii-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 110 ms"
-    },
-    {
-      "name": "Toll Brothers, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
-      "ok": true,
-      "detail": "HTTP 200, 465 KB in 167 ms"
+      "detail": "HTTP 200, 524 KB in 128 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 187 ms"
+      "detail": "HTTP 200, 3,175 KB in 136 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 122 ms"
+      "detail": "HTTP 200, 4,447 KB in 213 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 111 ms"
+      "detail": "HTTP 200, 2,745 KB in 115 ms"
     },
     {
-      "name": "BKV Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
+      "name": "Navan, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 92 ms"
+      "detail": "HTTP 200, 353 KB in 258 ms"
     },
     {
-      "name": "Toll Brothers, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
+      "name": "G III APPAREL GROUP LTD /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821002.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 200 ms"
+      "detail": "HTTP 200, 2,829 KB in 120 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 121 ms"
+      "detail": "HTTP 200, 5,121 KB in 155 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 68 ms"
+      "detail": "HTTP 200, 1 KB in 160 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 143 ms"
+      "detail": "HTTP 200, 3,727 KB in 168 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000710752.json",
       "ok": false,
       "detail": "HTTP 404 from data.sec.gov: the address was not found"
+    },
+    {
+      "name": "Toll Brothers, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,693 KB in 146 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000821002.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001639723.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_index.json",
-    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_tm2630122d2_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_0000794170-26-000118-index.htm",
-    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_index.json",
-    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_tol-10312026x8kexh991.htm"
+    "www.sec.gov_Archives_edgar_data_1639723_000162828026077939_exhibit991-q327earningspre.htm",
+    "www.sec.gov_Archives_edgar_data_1639723_000162828026077939_index.json",
+    "www.sec.gov_Archives_edgar_data_821002_000110465926135408_giii-ex99d1.htm",
+    "www.sec.gov_Archives_edgar_data_821002_000110465926135408_index.json"
   ]
 }
