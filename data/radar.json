@@ -224,6 +224,15 @@
       "results_filings": 5,
       "new": 5,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-10T06:07:28+08:00",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "hits": 31,
+      "results_filings": 28,
+      "new": 28,
+      "offline": false
     }
   ],
   "filings": {
@@ -58702,7 +58711,469 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
       "first_seen": "2026-12-09T06:08:10+08:00"
+    },
+    "0001817358-26-000160": {
+      "accession": "0001817358-26-000160",
+      "file_date": "2026-12-08",
+      "company": "Academy Sports & Outdoors, Inc.",
+      "tickers": [
+        "ASO"
+      ],
+      "cik": "1817358",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/0001817358-26-000160-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001104659-26-135575": {
+      "accession": "0001104659-26-135575",
+      "file_date": "2026-12-08",
+      "company": "AeroVironment Inc",
+      "tickers": [
+        "AVAV"
+      ],
+      "cik": "1368622",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001171843-26-007951": {
+      "accession": "0001171843-26-007951",
+      "file_date": "2026-12-08",
+      "company": "AUTOZONE INC",
+      "tickers": [
+        "AZO"
+      ],
+      "cik": "866787",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001634117-26-000124": {
+      "accession": "0001634117-26-000124",
+      "file_date": "2026-12-08",
+      "company": "Barnes & Noble Education, Inc.",
+      "tickers": [
+        "BNED"
+      ],
+      "cik": "1634117",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/0001634117-26-000124-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0000746598-26-000060": {
+      "accession": "0000746598-26-000060",
+      "file_date": "2026-12-08",
+      "company": "BRADY CORP",
+      "tickers": [
+        "BRC"
+      ],
+      "cik": "746598",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "8.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001676238-26-000047": {
+      "accession": "0001676238-26-000047",
+      "file_date": "2026-12-08",
+      "company": "Braze, Inc.",
+      "tickers": [
+        "BRZE"
+      ],
+      "cik": "1676238",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/0001676238-26-000047-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001140361-26-047409": {
+      "accession": "0001140361-26-047409",
+      "file_date": "2026-12-08",
+      "company": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+      "tickers": [
+        "BR"
+      ],
+      "cik": "1383312",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0000726958-26-000093": {
+      "accession": "0000726958-26-000093",
+      "file_date": "2026-12-08",
+      "company": "CASEYS GENERAL STORES INC",
+      "tickers": [
+        "CASY"
+      ],
+      "cik": "726958",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001319947-26-000054": {
+      "accession": "0001319947-26-000054",
+      "file_date": "2026-12-08",
+      "company": "Designer Brands Inc.",
+      "tickers": [
+        "DBI"
+      ],
+      "cik": "1319947",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000054/0001319947-26-000054-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001477932-26-007457": {
+      "accession": "0001477932-26-007457",
+      "file_date": "2026-12-08",
+      "company": "Edible Garden AG Inc",
+      "tickers": [
+        "EDBL",
+        "EDBLW"
+      ],
+      "cik": "1809750",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1809750/000147793226007457/0001477932-26-007457-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001193125-26-490458": {
+      "accession": "0001193125-26-490458",
+      "file_date": "2026-12-08",
+      "company": "Fidelity Core Real Estate Fund",
+      "tickers": [],
+      "cik": "1953520",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1953520/000119312526490458/0001193125-26-490458-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001104659-26-135408": {
+      "accession": "0001104659-26-135408",
+      "file_date": "2026-12-08",
+      "company": "G III APPAREL GROUP LTD /DE/",
+      "tickers": [
+        "GIII"
+      ],
+      "cik": "821002",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/0001104659-26-135408-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001326380-26-000074": {
+      "accession": "0001326380-26-000074",
+      "file_date": "2026-12-08",
+      "company": "GameStop Corp.",
+      "tickers": [
+        "GME"
+      ],
+      "cik": "1326380",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001193125-26-491016": {
+      "accession": "0001193125-26-491016",
+      "file_date": "2026-12-08",
+      "company": "Gloo Holdings, Inc.",
+      "tickers": [
+        "GLOO"
+      ],
+      "cik": "2069785",
+      "form": "8-K",
+      "items": [
+        "1.01",
+        "2.02",
+        "2.03",
+        "3.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/0001193125-26-491016-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001628280-26-077832": {
+      "accession": "0001628280-26-077832",
+      "file_date": "2026-12-08",
+      "company": "JOHN WILEY & SONS, INC.",
+      "tickers": [
+        "WLY",
+        "WLYB"
+      ],
+      "cik": "107140",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/0001628280-26-077832-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0000056679-26-000042": {
+      "accession": "0000056679-26-000042",
+      "file_date": "2026-12-08",
+      "company": "KORN FERRY",
+      "tickers": [
+        "KFY"
+      ],
+      "cik": "56679",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/0000056679-26-000042-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001397187-26-000149": {
+      "accession": "0001397187-26-000149",
+      "file_date": "2026-12-08",
+      "company": "lululemon athletica inc.",
+      "tickers": [
+        "LULU"
+      ],
+      "cik": "1397187",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001493152-26-055865": {
+      "accession": "0001493152-26-055865",
+      "file_date": "2026-12-08",
+      "company": "Mama's Creations, Inc.",
+      "tickers": [
+        "MAMA"
+      ],
+      "cik": "1520358",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "5.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/0001493152-26-055865-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001628280-26-077939": {
+      "accession": "0001628280-26-077939",
+      "file_date": "2026-12-08",
+      "company": "Navan, Inc.",
+      "tickers": [
+        "NAVN"
+      ],
+      "cik": "1639723",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001140361-26-047283": {
+      "accession": "0001140361-26-047283",
+      "file_date": "2026-12-08",
+      "company": "Ollie's Bargain Outlet Holdings, Inc.",
+      "tickers": [
+        "OLLI"
+      ],
+      "cik": "1639300",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001193125-26-491021": {
+      "accession": "0001193125-26-491021",
+      "file_date": "2026-12-08",
+      "company": "Petco Health & Wellness Company, Inc.",
+      "tickers": [
+        "WOOF"
+      ],
+      "cik": "1826470",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/0001193125-26-491021-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001628280-26-077803": {
+      "accession": "0001628280-26-077803",
+      "file_date": "2026-12-08",
+      "company": "SailPoint, Inc.",
+      "tickers": [
+        "SAIL"
+      ],
+      "cik": "2030781",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/0001628280-26-077803-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001628280-26-077802": {
+      "accession": "0001628280-26-077802",
+      "file_date": "2026-12-08",
+      "company": "Sunbelt Rentals Holdings, Inc.",
+      "tickers": [
+        "SUNB"
+      ],
+      "cik": "2083785",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/0001628280-26-077802-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001193125-26-491035": {
+      "accession": "0001193125-26-491035",
+      "file_date": "2026-12-08",
+      "company": "SYNOPSYS INC",
+      "tickers": [
+        "SNPS"
+      ],
+      "cik": "883241",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0000730263-26-000038": {
+      "accession": "0000730263-26-000038",
+      "file_date": "2026-12-08",
+      "company": "THOR INDUSTRIES INC",
+      "tickers": [
+        "THO"
+      ],
+      "cik": "730263",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001020859-26-000037": {
+      "accession": "0001020859-26-000037",
+      "file_date": "2026-12-08",
+      "company": "UNITED NATURAL FOODS INC",
+      "tickers": [
+        "UNFI"
+      ],
+      "cik": "1020859",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/0001020859-26-000037-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001437749-26-039143": {
+      "accession": "0001437749-26-039143",
+      "file_date": "2026-12-08",
+      "company": "VERU INC.",
+      "tickers": [
+        "VERU"
+      ],
+      "cik": "863894",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/0001437749-26-039143-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
+    },
+    "0001628280-26-077810": {
+      "accession": "0001628280-26-077810",
+      "file_date": "2026-12-08",
+      "company": "Yext, Inc.",
+      "tickers": [
+        "YEXT"
+      ],
+      "cik": "1614178",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/0001628280-26-077810-index.htm",
+      "first_seen": "2026-12-10T06:07:28+08:00"
     }
   },
-  "updated_at": "2026-12-09T06:08:10+08:00"
+  "updated_at": "2026-12-10T06:07:28+08:00"
 }

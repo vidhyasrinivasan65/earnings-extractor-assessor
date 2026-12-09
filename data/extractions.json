@@ -2451,5 +2451,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
     "saved_at": "2026-12-09T06:08:10+08:00"
+  },
+  {
+    "cik": "1639723",
+    "company": "Navan, Inc.",
+    "accession": "0001628280-26-077939",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 273.474,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 273,474"
+      },
+      "operating_income": {
+        "value": 1.966,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 1,966"
+      },
+      "net_income": {
+        "value": -9.494,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (9,494)"
+      },
+      "diluted_eps": {
+        "value": -0.04,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share | $ | (0.04)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Navan expects total revenue of $237 to $239 million, or 34% growth at the midpoint.",
+      "quote": "Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says revenue grew 40% in the quarter.",
+        "quote": "Q3 demonstrated the strength of our model, with 40% revenue growth, a 19% non-GAAP operating margin and GAAP operating profitability for the first time in Navan’s history"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says Navan was profitable at the GAAP operating level for the first time.",
+        "quote": "GAAP operating profitability for the first time in Navan’s history"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO expects revenue growth in the mid-30s per cent in fiscal 2028, with further non-GAAP margin expansion.",
+        "quote": "our preliminary expectation for mid-30s% revenue growth in FY28, alongside further non-GAAP operating margin expansion"
+      },
+      {
+        "id": "M4",
+        "topic": "revenue",
+        "claim": "The CEO says new signed GBV in SLG reached a record $4.4 billion over twelve months and PLG revenue roughly doubled.",
+        "quote": "New signed GBV in SLG reached a record $4.4 billion over the last twelve months, and PLG revenue approximately doubled again."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it \"a really, really good quarter\" and the CFO points to faster growth, a first GAAP operating profit and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1639723-0001628280-26-077939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+    "saved_at": "2026-12-10T06:07:28+08:00"
+  },
+  {
+    "cik": "821002",
+    "company": "G III APPAREL GROUP LTD /DE/",
+    "accession": "0001104659-26-135408",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 932.585,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 932,585"
+      },
+      "operating_income": {
+        "value": 74.826,
+        "unit": "USD millions",
+        "quote": "Operating profit | 74,826"
+      },
+      "net_income": {
+        "value": 39.944,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 39,944"
+      },
+      "diluted_eps": {
+        "value": 0.92,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.92"
+      }
+    },
+    "guidance": {
+      "text": "G-III expects net sales of about $2.85 billion for fiscal 2027, including about $160 million from Marc Jacobs.",
+      "quote": "Net sales for fiscal 2027 are expected to be approximately $2.85 billion, including approximately $160 million in sales from Marc Jacobs."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says third-quarter earnings were strong and beat guidance, excluding the impact of Marc Jacobs.",
+        "quote": "We delivered strong third-quarter earnings, exceeding our guidance excluding the impact of Marc Jacobs."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says sales were in line with expectations, helped by the go-forward portfolio.",
+        "quote": "Sales were in line with our expectations, supported by momentum across our go-forward portfolio"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO describes a more cautious fourth-quarter outlook because of softer demand for cold-weather products and a dynamic consumer environment.",
+        "quote": "reflect a more cautious outlook for the fourth quarter, primarily due to softer demand for cold-weather products and the ongoing dynamic consumer environment in both the U.S. and Europe"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the quarter strong and is confident about the long term, but describes a more cautious fourth quarter."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/821002-0001104659-26-135408.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/giii-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/0001104659-26-135408-index.htm",
+    "saved_at": "2026-12-10T06:07:28+08:00"
   }
 ]
