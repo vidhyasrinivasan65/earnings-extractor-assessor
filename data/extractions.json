@@ -2583,5 +2583,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/giii-ex99d1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/0001104659-26-135408-index.htm",
     "saved_at": "2026-12-10T06:07:28+08:00"
+  },
+  {
+    "cik": "75288",
+    "company": "OXFORD INDUSTRIES INC",
+    "accession": "0000075288-26-000106",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.79,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 293,790"
+      },
+      "operating_income": {
+        "value": -31.063,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | $ | (31,063)"
+      },
+      "net_income": {
+        "value": -24.192,
+        "unit": "USD millions",
+        "quote": "Net earnings (loss) | $ | (24,192)"
+      },
+      "diluted_eps": {
+        "value": -1.61,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (1.61)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2026, Oxford expects net sales of $340 million to $360 million, against $374 million a year earlier.",
+      "quote": "For the fourth quarter of fiscal 2026, the Company expects net sales to be between $340 million and $360 million compared to net sales of $374 million in the fourth quarter of fiscal 2025."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says comparable sales were weaker than expected because consumers were selective in a competitive, promotional market.",
+        "quote": "For the third quarter, comparable sales overall were weaker than anticipated as consumers remained highly selective in a competitive and promotional environment, although Tommy Bahama continued to outperform our other brands."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says the shift towards wholesale and heavier markdowns weighed on gross margin, leaving adjusted loss per share slightly below guidance.",
+        "quote": "the resulting shift in sales mix, together with greater-than-anticipated markdown pressure, weighed on gross margin and resulted in an adjusted loss per share slightly below our guidance range."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company is lowering its full-year net sales and adjusted EPS guidance.",
+        "quote": "we do not expect the remaining selling periods to fully offset the shortfall experienced to date, and we are lowering our full-year net sales and adjusted earnings per share guidance."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO says Project Catalyst is meant to cut costs and improve profitability, with no material benefit expected in fiscal 2026.",
+        "quote": "Although we do not expect material profitability benefits in fiscal 2026, we expect Project Catalyst to deliver meaningful profitability improvement over the course of the program."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO says sales were weaker than anticipated, the holiday start was softer than planned, and full-year guidance is being lowered."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/75288-0000075288-26-000106.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
+    "saved_at": "2026-12-11T06:09:25+08:00"
+  },
+  {
+    "cik": "1766502",
+    "company": "Chewy, Inc.",
+    "accession": "0001628280-26-078019",
+    "release_date": "2026-12-09",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 3375.1,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 3,375.1"
+      },
+      "operating_income": {
+        "value": 108.6,
+        "unit": "USD millions",
+        "quote": "Income from operations | 108.6"
+      },
+      "net_income": {
+        "value": 77.4,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 77.4"
+      },
+      "diluted_eps": {
+        "value": 0.19,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.19"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says net sales grew 8.3% and the Adjusted EBITDA margin was 6.8%, both above the top of the company's guidance.",
+        "quote": "Chewy delivered strong third-quarter results, with net sales growth of 8.3% and an Adjusted EBITDA margin of 6.8%, both above the high end of our guidance"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says organic net sales rose 6.4% year over year, also above the top of organic sales guidance.",
+        "quote": "Q3 organic net sales increased 6.4% year over year, also above the high end of our organic sales guidance."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says outperformance in the core business and new initiatives shows several ways to keep momentum and gain share.",
+        "quote": "Our broad-based outperformance across both core business and new growth initiatives demonstrate the multiple levers we have at our disposal to sustain momentum and expand share across categories."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the results strong and says sales and margin beat the top of guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1766502-0001628280-26-078019.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/0001628280-26-078019-index.htm",
+    "saved_at": "2026-12-11T06:09:25+08:00"
   }
 ]
