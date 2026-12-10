@@ -6766,5 +6766,176 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-11T06:37:50+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-11-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 7,
+      "total": 8,
+      "failures": [
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 8,
+      "checked": 8,
+      "rechecks": 6,
+      "confirmed": 4,
+      "mismatch": 0,
+      "cannot_check": 28
+    },
+    "companies": [
+      {
+        "cik": "315189",
+        "company": "DEERE & CO",
+        "accession": "0001104659-26-131741",
+        "period_label": "quarter ended 1 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "711404",
+        "company": "COOPER COMPANIES, INC.",
+        "accession": "0001628280-26-077124",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "quarter ended 30 September 2026 (monthly distribution, no quarterly figures)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "794170",
+        "company": "Toll Brothers, Inc.",
+        "accession": "0000794170-26-000118",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1639723",
+        "company": "Navan, Inc.",
+        "accession": "0001628280-26-077939",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "821002",
+        "company": "G III APPAREL GROUP LTD /DE/",
+        "accession": "0001104659-26-135408",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "75288",
+        "company": "OXFORD INDUSTRIES INC",
+        "accession": "0000075288-26-000106",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1766502",
+        "company": "Chewy, Inc.",
+        "accession": "0001628280-26-078019",
+        "period_label": "quarter ended 1 November 2026",
+        "recheck": false,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 8 extractions: 4 figures confirmed, 0 mismatches, 28 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-11T06:09:25+08:00",
+      "watch_brief": "briefs/2026-12-11-watch.md",
+      "brief_says": 22,
+      "saved_for_run": 22,
+      "match": true
+    },
+    "offline": false
   }
 ]
