@@ -2712,5 +2712,106 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/0001628280-26-078019-index.htm",
     "saved_at": "2026-12-11T06:09:25+08:00"
+  },
+  {
+    "cik": "1836833",
+    "company": "Planet Labs PBC",
+    "accession": "0001193125-26-493171",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 107.07,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 107,070 | $ | 81,254"
+      },
+      "operating_income": {
+        "value": -22.121,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (22,121 | ) | (18,340 | )"
+      },
+      "net_income": {
+        "value": -16.827,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (16,827 | ) | $ | (59,185 | )"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share attributable to common stockholders | $ | (0.05 | )"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter ending 31 January 2027, Planet expects revenue of approximately $113 million to $118 million.",
+      "quote": "For the fourth quarter of fiscal year 2027, ending January 31, 2027, Planet expects revenue to be in the range of approximately $113 million to $118 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter revenue was $107 million, 32% higher than a year earlier.",
+        "quote": "Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says strong revenue is translating into significant operating leverage.",
+        "quote": "Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says momentum continued into November with a €450 million contract expansion, the largest deal in Planet's history.",
+        "quote": "our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter outstanding and the CFO speaks of robust performance and exceptional execution."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1836833-0001193125-26-493171.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/0001193125-26-493171-index.htm",
+    "saved_at": "2026-12-12T06:09:16+08:00"
+  },
+  {
+    "cik": "909832",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "accession": "0000909832-26-000181",
+    "release_date": "2026-12-10",
+    "period_end": "2026-11-22",
+    "period_label": "quarter ended 22 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 75767,
+        "unit": "USD millions",
+        "quote": "Total revenue | 75,767 | 67,307"
+      },
+      "operating_income": {
+        "value": 2920,
+        "unit": "USD millions",
+        "quote": "Operating income | 2,920 | 2,463"
+      },
+      "net_income": {
+        "value": 2514,
+        "unit": "USD millions",
+        "quote": "NET INCOME | $ | 2,514 | $ | 2,001"
+      },
+      "diluted_eps": {
+        "value": 5.66,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 5.66 | $ | 4.50"
+      }
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/909832-0000909832-26-000181.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
+    "saved_at": "2026-12-12T06:09:16+08:00"
   }
 ]

@@ -242,6 +242,15 @@
       "results_filings": 22,
       "new": 22,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-12T06:09:16+08:00",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "hits": 20,
+      "results_filings": 19,
+      "new": 19,
+      "offline": false
     }
   ],
   "filings": {
@@ -59540,7 +59549,319 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/0000812011-26-000180-index.htm",
       "first_seen": "2026-12-11T06:09:25+08:00"
+    },
+    "0001104659-26-136370": {
+      "accession": "0001104659-26-136370",
+      "file_date": "2026-12-11",
+      "company": "RH",
+      "tickers": [
+        "RH"
+      ],
+      "cik": "1528849",
+      "form": "8-K/A",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/0001104659-26-136370-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0002124080-26-000003": {
+      "accession": "0002124080-26-000003",
+      "file_date": "2026-12-10",
+      "company": "Aspen Neuroscience, Inc.",
+      "tickers": [
+        "ASPE"
+      ],
+      "cik": "2124080",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/0002124080-26-000003-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001628280-26-078279": {
+      "accession": "0001628280-26-078279",
+      "file_date": "2026-12-10",
+      "company": "CIENA CORP",
+      "tickers": [
+        "CIEN"
+      ],
+      "cik": "936395",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0000023197-26-000134": {
+      "accession": "0000023197-26-000134",
+      "file_date": "2026-12-10",
+      "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
+      "tickers": [
+        "CMTL"
+      ],
+      "cik": "23197",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0000909832-26-000181": {
+      "accession": "0000909832-26-000181",
+      "file_date": "2026-12-10",
+      "company": "COSTCO WHOLESALE CORP /NEW",
+      "tickers": [
+        "COST"
+      ],
+      "cik": "909832",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001171843-26-007985": {
+      "accession": "0001171843-26-007985",
+      "file_date": "2026-12-10",
+      "company": "HOOKER FURNISHINGS Corp",
+      "tickers": [
+        "HOFT"
+      ],
+      "cik": "1077688",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/0001171843-26-007985-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001193125-26-493181": {
+      "accession": "0001193125-26-493181",
+      "file_date": "2026-12-10",
+      "company": "LAKELAND INDUSTRIES INC",
+      "tickers": [
+        "LAKE"
+      ],
+      "cik": "798081",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/0001193125-26-493181-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0000058361-26-000083": {
+      "accession": "0000058361-26-000083",
+      "file_date": "2026-12-10",
+      "company": "LEE ENTERPRISES, Inc",
+      "tickers": [
+        "LEE"
+      ],
+      "cik": "58361",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "5.08",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001437749-26-039322": {
+      "accession": "0001437749-26-039322",
+      "file_date": "2026-12-10",
+      "company": "LIVE VENTURES Inc",
+      "tickers": [
+        "LIVE"
+      ],
+      "cik": "1045742",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/0001437749-26-039322-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001628280-26-078277": {
+      "accession": "0001628280-26-078277",
+      "file_date": "2026-12-10",
+      "company": "Lovesac Co",
+      "tickers": [
+        "LOVE"
+      ],
+      "cik": "1701758",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1701758/000162828026078277/0001628280-26-078277-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0000807863-26-000048": {
+      "accession": "0000807863-26-000048",
+      "file_date": "2026-12-10",
+      "company": "MITEK SYSTEMS INC",
+      "tickers": [
+        "MITK"
+      ],
+      "cik": "807863",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001193125-26-493171": {
+      "accession": "0001193125-26-493171",
+      "file_date": "2026-12-10",
+      "company": "Planet Labs PBC",
+      "tickers": [
+        "PL"
+      ],
+      "cik": "1836833",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/0001193125-26-493171-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001193125-26-492688": {
+      "accession": "0001193125-26-492688",
+      "file_date": "2026-12-10",
+      "company": "POWERCOMPUTE, INC.",
+      "tickers": [
+        "PWCM"
+      ],
+      "cik": "1640384",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/0001193125-26-492688-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001171843-26-007993": {
+      "accession": "0001171843-26-007993",
+      "file_date": "2026-12-10",
+      "company": "Quanex Building Products CORP",
+      "tickers": [
+        "NX"
+      ],
+      "cik": "1423221",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1423221/000117184326007993/0001171843-26-007993-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001468327-26-000107": {
+      "accession": "0001468327-26-000107",
+      "file_date": "2026-12-10",
+      "company": "Rent the Runway, Inc.",
+      "tickers": [
+        "RENT"
+      ],
+      "cik": "1468327",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/0001468327-26-000107-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001104659-26-136259": {
+      "accession": "0001104659-26-136259",
+      "file_date": "2026-12-10",
+      "company": "RH",
+      "tickers": [
+        "RH"
+      ],
+      "cik": "1528849",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/0001104659-26-136259-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001628280-26-078398": {
+      "accession": "0001628280-26-078398",
+      "file_date": "2026-12-10",
+      "company": "Stitch Fix, Inc.",
+      "tickers": [
+        "SFIX"
+      ],
+      "cik": "1576942",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/0001628280-26-078398-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001437749-26-039288": {
+      "accession": "0001437749-26-039288",
+      "file_date": "2026-12-10",
+      "company": "URANIUM ENERGY CORP",
+      "tickers": [
+        "UEC"
+      ],
+      "cik": "1334933",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
+    },
+    "0001628280-26-078294": {
+      "accession": "0001628280-26-078294",
+      "file_date": "2026-12-10",
+      "company": "Vera Bradley, Inc.",
+      "tickers": [
+        "VRA"
+      ],
+      "cik": "1495320",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/0001628280-26-078294-index.htm",
+      "first_seen": "2026-12-12T06:09:16+08:00"
     }
   },
-  "updated_at": "2026-12-11T06:09:25+08:00"
+  "updated_at": "2026-12-12T06:09:16+08:00"
 }
