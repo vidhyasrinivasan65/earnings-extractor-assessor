@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-10T17:56:22+08:00",
+  "fetched_at": "2026-12-11T18:53:27+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-09",
-    "end": "2026-12-10",
+    "start": "2026-12-10",
+    "end": "2026-12-11",
     "first_run": false,
     "note": null
   },
@@ -14,105 +14,99 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 272 ms"
+      "detail": "HTTP 200, 13 KB in 43 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 107 ms"
+      "detail": "HTTP 200, 148 KB in 32 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 136 ms"
+      "detail": "HTTP 200, 156 KB in 22 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 76 ms"
+      "detail": "HTTP 200, 153 KB in 17 ms"
     },
     {
-      "name": "OXFORD INDUSTRIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/index.json",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 85 ms"
+      "detail": "HTTP 200, 1 KB in 61 ms"
     },
     {
-      "name": "OXFORD INDUSTRIES INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 172 ms"
+      "detail": "HTTP 200, 307 KB in 56 ms"
     },
     {
-      "name": "OXFORD INDUSTRIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+      "name": "MITEK SYSTEMS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/index.json",
       "ok": true,
-      "detail": "HTTP 200, 553 KB in 198 ms"
+      "detail": "HTTP 200, 1 KB in 42 ms"
     },
     {
-      "name": "Chewy, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/index.json",
+      "name": "MITEK SYSTEMS INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 43 ms"
+      "detail": "HTTP 200, 10 KB in 27 ms"
     },
     {
-      "name": "Chewy, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm",
+      "name": "MITEK SYSTEMS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/mitk-20260930xexx991xq426e.htm",
       "ok": true,
-      "detail": "HTTP 200, 315 KB in 221 ms"
+      "detail": "HTTP 200, 593 KB in 44 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 131 ms"
+      "detail": "HTTP 200, 3,175 KB in 30 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 169 ms"
+      "detail": "HTTP 200, 4,447 KB in 23 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 110 ms"
+      "detail": "HTTP 200, 2,745 KB in 24 ms"
     },
     {
-      "name": "OXFORD INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075288.json",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023197.json",
       "ok": true,
-      "detail": "HTTP 200, 2,651 KB in 236 ms"
+      "detail": "HTTP 200, 3,875 KB in 30 ms"
     },
     {
-      "name": "Chewy, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001766502.json",
+      "name": "MITEK SYSTEMS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000807863.json",
       "ok": true,
-      "detail": "HTTP 200, 1,165 KB in 99 ms"
+      "detail": "HTTP 200, 3,237 KB in 43 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 381 ms"
-    },
-    {
-      "name": "Quantum Space, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
-      "ok": true,
-      "detail": "HTTP 200, 1 KB in 66 ms"
+      "detail": "HTTP 200, 5,121 KB in 34 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 341 ms"
+      "detail": "HTTP 200, 3,811 KB in 446 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,41 +118,47 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 119 ms"
+      "detail": "HTTP 200, 3,693 KB in 562 ms"
     },
     {
       "name": "Navan, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
       "ok": true,
-      "detail": "HTTP 200, 353 KB in 139 ms"
+      "detail": "HTTP 200, 414 KB in 28 ms"
     },
     {
       "name": "G III APPAREL GROUP LTD /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821002.json",
       "ok": true,
-      "detail": "HTTP 200, 2,829 KB in 110 ms"
+      "detail": "HTTP 200, 2,882 KB in 32 ms"
+    },
+    {
+      "name": "OXFORD INDUSTRIES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075288.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,689 KB in 920 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000023197.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000075288.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000807863.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000821002.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001639723.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001766502.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1766502_000162828026078019_chwyq32026exhibit991.htm",
-    "www.sec.gov_Archives_edgar_data_1766502_000162828026078019_index.json",
-    "www.sec.gov_Archives_edgar_data_75288_000007528826000106_0000075288-26-000106-index.htm",
-    "www.sec.gov_Archives_edgar_data_75288_000007528826000106_index.json",
-    "www.sec.gov_Archives_edgar_data_75288_000007528826000106_oxm-12092026xexx991.htm"
+    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_fy27q1ex991earningsrelease.htm",
+    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_index.json",
+    "www.sec.gov_Archives_edgar_data_807863_000080786326000048_0000807863-26-000048-index.htm",
+    "www.sec.gov_Archives_edgar_data_807863_000080786326000048_index.json",
+    "www.sec.gov_Archives_edgar_data_807863_000080786326000048_mitk-20260930xexx991xq426e.htm"
   ]
 }
