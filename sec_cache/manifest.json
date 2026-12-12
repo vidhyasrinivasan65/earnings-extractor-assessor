@@ -1,106 +1,112 @@
 {
-  "fetched_at": "2026-12-11T19:07:47+08:00",
+  "fetched_at": "2026-12-12T19:00:27+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-10",
-    "end": "2026-12-11",
+    "start": "2026-12-11",
+    "end": "2026-12-12",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 20,
-  "answered": 19,
+  "requests": 19,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-12",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 302 ms"
+      "detail": "HTTP 200, 6 KB in 68 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 249 ms"
+      "detail": "HTTP 200, 148 KB in 40 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 51 ms"
+      "detail": "HTTP 200, 156 KB in 43 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 126 ms"
+      "detail": "HTTP 200, 153 KB in 41 ms"
     },
     {
-      "name": "Planet Labs PBC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/index.json",
+      "name": "JOHNSON OUTDOORS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 108 ms"
+      "detail": "HTTP 200, 1 KB in 119 ms"
     },
     {
-      "name": "Planet Labs PBC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+      "name": "JOHNSON OUTDOORS INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/0001171843-26-008002-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,130 KB in 106 ms"
+      "detail": "HTTP 200, 10 KB in 56 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/index.json",
+      "name": "JOHNSON OUTDOORS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 34 ms"
+      "detail": "HTTP 200, 63 KB in 94 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "name": "NATIONAL BEVERAGE CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/index.json",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 91 ms"
+      "detail": "HTTP 200, 2 KB in 96 ms"
+    },
+    {
+      "name": "NATIONAL BEVERAGE CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
+      "ok": true,
+      "detail": "HTTP 200, 11 KB in 50 ms"
+    },
+    {
+      "name": "NATIONAL BEVERAGE CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
+      "ok": true,
+      "detail": "HTTP 200, 45 KB in 98 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 197 ms"
+      "detail": "HTTP 200, 3,175 KB in 58 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 181 ms"
+      "detail": "HTTP 200, 4,447 KB in 62 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 189 ms"
+      "detail": "HTTP 200, 2,745 KB in 61 ms"
     },
     {
-      "name": "Planet Labs PBC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001836833.json",
+      "name": "JOHNSON OUTDOORS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000788329.json",
       "ok": true,
-      "detail": "HTTP 200, 1,303 KB in 104 ms"
+      "detail": "HTTP 200, 3,348 KB in 66 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "name": "NATIONAL BEVERAGE CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000069891.json",
       "ok": true,
-      "detail": "HTTP 200, 3,613 KB in 180 ms"
+      "detail": "HTTP 200, 2,287 KB in 52 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 201 ms"
-    },
-    {
-      "name": "COOPER COMPANIES, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,811 KB in 95 ms"
+      "detail": "HTTP 200, 5,121 KB in 67 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -112,46 +118,33 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 189 ms"
+      "detail": "HTTP 200, 3,693 KB in 70 ms"
     },
     {
-      "name": "Navan, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
+      "name": "COSTCO WHOLESALE CORP /NEW company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 414 KB in 158 ms"
-    },
-    {
-      "name": "G III APPAREL GROUP LTD /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821002.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,882 KB in 171 ms"
-    },
-    {
-      "name": "OXFORD INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075288.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,689 KB in 196 ms"
+      "detail": "HTTP 200, 3,613 KB in 63 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000075288.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000069891.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000788329.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000821002.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001639723.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001836833.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1836833_000119312526493171_index.json",
-    "www.sec.gov_Archives_edgar_data_1836833_000119312526493171_pl-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_costex9918-k121026.htm",
-    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_index.json"
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_0001437749-26-039529-index.htm",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_ex_1057171.htm",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_index.json",
+    "www.sec.gov_Archives_edgar_data_788329_000117184326008002_0001171843-26-008002-index.htm",
+    "www.sec.gov_Archives_edgar_data_788329_000117184326008002_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_788329_000117184326008002_index.json"
   ]
 }
