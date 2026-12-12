@@ -2813,5 +2813,127 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
     "saved_at": "2026-12-12T06:09:16+08:00"
+  },
+  {
+    "cik": "788329",
+    "company": "JOHNSON OUTDOORS INC",
+    "accession": "0001171843-26-008002",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-02",
+    "period_label": "quarter ended 2 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 103.869,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 103,869"
+      },
+      "operating_income": {
+        "value": -19.696,
+        "unit": "USD millions",
+        "quote": "Operating (loss) profit: | (19,696"
+      },
+      "net_income": {
+        "value": -12.733,
+        "unit": "USD millions",
+        "quote": "Net (loss) income | $ | (12,733"
+      },
+      "diluted_eps": {
+        "value": -1.24,
+        "unit": "USD per share",
+        "quote": "Net (loss) income per common share - Diluted | $ | (1.24"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 brought 6 percent sales growth, wider gross margins for the full year and better profitability.",
+        "quote": "Fiscal year 2026 was a year of solid progress as we delivered 6 percent sales growth, expanded gross margins for the full year, and improved profitability"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says fourth-quarter results were softer and the market remains changeable.",
+        "quote": "While fourth quarter results were softer and the marketplace remains dynamic, we remain focused on executing our strategic priorities."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says tariff refunds helped the year, and pricing and cost actions offset higher material costs.",
+        "quote": "Our fiscal 2026 results benefited from continued demand for our products as well as tariff refunds, while disciplined pricing and cost actions helped offset higher material costs"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the company will focus on working capital efficiency, cost discipline and prudent investment for growth.",
+        "quote": "As we look ahead, we will remain focused on improving working capital efficiency, maintaining cost discipline and investing prudently in our long-term growth priorities."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management calls the year solid progress but says the fourth quarter was softer and the market remains dynamic."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/788329-0001171843-26-008002.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/0001171843-26-008002-index.htm",
+    "saved_at": "2026-12-13T06:09:26+08:00"
+  },
+  {
+    "cik": "69891",
+    "company": "NATIONAL BEVERAGE CORP",
+    "accession": "0001437749-26-039529",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 310.879,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 310,879"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 33.585,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 33,585"
+      },
+      "diluted_eps": {
+        "value": 0.36,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | .36"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "A spokesperson says net sales grew on higher volumes of Power+ brands and branded soft drinks, and on higher average selling prices.",
+        "quote": "Our second quarter net sales benefited from volume growth in both Power+ brands and branded carbonated soft drinks, complemented by continued increases in average selling prices"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "A spokesperson says higher packaging costs, mainly aluminium, cut gross margin by more than 760 basis points.",
+        "quote": "Higher packaging costs, primarily aluminum, negatively impacted gross margin by more than 760 basis points."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "A spokesperson says lower aluminium futures prices and price adjustments set up better margins in the coming quarters.",
+        "quote": "Recent aluminum futures price declines, coupled with ongoing selling price adjustments, provide a framework for improved margins in the coming quarters."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The spokesperson is encouraged by sales growth and expects better margins, while noting that higher packaging costs hurt gross margin."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/69891-0001437749-26-039529.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
+    "saved_at": "2026-12-13T06:09:26+08:00"
   }
 ]

@@ -1,0 +1,72 @@
+Company: JOHNSON OUTDOORS INC (CIK 788329)
+Accession: 0001171843-26-008002
+Results released: 2026-12-11
+Press release: https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/0001171843-26-008002-index.htm
+Saved: 2026-12-13T06:09:26+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 exh_991.htm PRESS RELEASE
+EXHIBIT 99.1
+Johnson Outdoors Reports Results for Fiscal Year 2026
+RACINE, Wis., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Johnson Outdoors Inc. (Nasdaq:JOUT), a leading global innovator of outdoor recreation equipment and technology, today announced operating results for the fiscal year ending October 2, 2026.
+“Fiscal year 2026 was a year of solid progress as we delivered 6 percent sales growth, expanded gross margins for the full year, and improved profitability,” said Helen Johnson-Leipold, Chairman and Chief Executive Officer. “These results reflect the positive impact of our continued investments in product innovation, e-commerce capabilities, and operational efficiencies, as well as the strength of our market-leading brands. While fourth quarter results were softer and the marketplace remains dynamic, we remain focused on executing our strategic priorities. We are confident that these investments and initiatives are the right drivers for long-term success.”
+FISCAL 2026 RESULTS
+Total Company fiscal 2026 net sales were $629.0 million, an increase of 6 percent, versus fiscal 2025 net sales of $592.4 million.
+In Fishing, sales increased 7 percent due to a stronger competitive position in the trolling motor market as well as pricing actions
+Diving sales increased 4 percent primarily due to modest growth across certain geographic regions and favorable foreign currency translation within the period
+Camping & Watercraft Recreation sales remained flat due to overall marketplace weakness for this segment’s product
+Total Company operating income was $6.1 million in fiscal 2026, which compared favorably to an operating loss of $16.2 million in the prior fiscal year. Gross margin increased to 39.3 percent in fiscal 2026, compared to 35.1 percent in the prior year. The year-over-year improvement in gross margin was primarily due to $15.6 million of IEEPA tariff refunds, pricing actions taken by the Company, improved overhead absorption and cost savings initiatives which offset the impact of higher raw material costs incurred in fiscal 2026. Operating expenses increased $16.9 million versus the prior year. The primary drivers for the increase in expense were higher sales volume driven expenses, higher variable compensation, and increased spending on advertising and professional services.
+Profit before income taxes was $14.2 million in fiscal 2026, compared to loss before taxes of $9.3 million in fiscal 2025. The improvement was due to the factors mentioned above. Net income for the fiscal 2026 improved to $8.3 million, or $0.79 per diluted share, versus net loss of $34.3 million, or $(3.35) per diluted share, in the fiscal 2025. The effective tax rate was 41.5 percent compared to the previous fiscal year’s rate of (269.6) percent, which reflected a $25.9 million non-cash reserve on U.S. deferred tax assets.
+FOURTH QUARTER RESULTS
+Total Company net sales in the fiscal fourth quarter were $103.9 million, a decrease of $31.9 million from the prior fiscal year fourth quarter’s sales. The decline is a reflection of the comparison to a strong prior-year fourth quarter as well as the pacing of new product introductions. Gross margin declined from the prior year quarter primarily due to increases in raw material and freight costs. Operating expenses decreased by $3.4 million, mainly due to lower sales volume-related costs. Operating loss of $19.7 million in the current year fourth quarter declined from a loss of $8.2 million in the prior-year fourth quarter. Loss before income taxes was $18.0 million in the current year quarter, compared to a loss of $5.0 million in the prior-year fourth quarter. Net loss for the fourth quarter was $12.7 million compared to a loss of $29.1 million in fiscal 2025.
+OTHER FINANCIAL INFORMATION
+The Company reported cash and investments of $127.2 million as of October 2, 2026, a $49.2 million decrease from the prior year, with no debt on its balance sheet. Depreciation and amortization were $19.8 million compared to $20.6 million in fiscal 2025. Capital spending totaled $23.7 million in fiscal 2026 compared with $16.0 million in fiscal 2025. In December 2026, the Company’s Board of Directors approved a quarterly cash dividend to shareholders of record as of January 14, 2027, which will be payable on January 28, 2027.
+“Our fiscal 2026 results benefited from continued demand for our products as well as tariff refunds, while disciplined pricing and cost actions helped offset higher material costs,” said Asad Rahman, Chief Financial Officer. “We strategically increased inventory to support higher sales volumes, which when combined with higher input costs, increased our working capital investment during the year. As we look ahead, we will remain focused on improving working capital efficiency, maintaining cost discipline and investing prudently in our long-term growth priorities. Our debt-free balance sheet and financial flexibility position us well to execute on these priorities.”
+WEBCAST
+The Company will host a conference call and audio webcast at 11:00 a.m. Eastern Time on Friday, December 11, 2026. A live listen-only webcast of the conference call may be accessed at Johnson Outdoors’ home page here. A replay of the call will be available for 30 days on the Internet.
+About Johnson Outdoors Inc.
+JOHNSON OUTDOORS is a leading global innovator of outdoor recreation equipment and technologies that inspire more people to experience the awe of the great outdoors. The company designs, manufactures and markets a portfolio of winning, consumer-preferred brands across four categories: Watercraft Recreation, Fishing, Diving and Camping. Johnson Outdoors' iconic brands include: Old Town® canoes and kayaks; Carlisle® paddles; Minn Kota® trolling motors, fish finders, shallow water anchors and battery chargers; Cannon® downriggers; Humminbird® marine electronics and charts; SCUBAPRO® dive equipment; and Jetboil® outdoor cooking systems.
+Visit Johnson Outdoors at http://www.johnsonoutdoors.com
+Safe Harbor Statement
+Certain matters discussed in this press release are “forward-looking statements,” intended to qualify for the safe harbors from liability established by the Private Securities Litigation Reform Act of 1995. Statements other than statements of historical fact are considered forward-looking statements. These statements may be identified by the use of forward-looking words or phrases such as "anticipate,'' "believe,'' "confident," "could,'' "expect,'' "intend,'' "may,'' "planned,'' "potential,'' "should,'' "will,'' "would'' or the negative of those terms or other words of similar meaning. Such forward-looking statements are subject to certain risks and uncertainties, which could cause actual results or outcomes to differ materially from those currently anticipated. Factors that could affect actual results or outcomes include the matters described under the caption “Risk Factors” in Item 1A of the Company’s Form 10-K filed with the Securities and Exchange Commission on December 12, 2025, and the following: changes in economic conditions, consumer confidence levels and discretionary spending patterns in key markets; uncertainties stemming from political instability (and its impact on the economies in jurisdictions where the Company has operations), uncertainties stemming from changes in U.S. trade policies, tariffs, and the reaction of other countries to such changes; the global outbreaks of disease, such as the COVID-19 pandemic, which has affected, and may continue to affect, market and economic conditions, along with wide-ranging impacts on employees, customers and various aspects of our operations; the Company’s success in implementing its strategic plan, including its targeted sales growth platforms, innovation focus and its increasing digital presence; litigation costs related to actions of and disputes with third parties, including competitors; the Company’s continued success in its working capital management and cost-structure reductions; the Company’s success in integrating strategic acquisitions; the risk of future write-downs of goodwill or other long-lived assets; the ability of the Company’s customers to meet payment obligations; the impact of actions of the Company’s competitors with respect to product development or enhancement or the introduction of new products into the Company’s markets; movements in foreign currencies, interest rates or commodity costs; fluctuations in the prices of raw materials or the availability of raw materials or components used by the Company; any disruptions in the Company’s supply chain as a result of material fluctuations in the Company’s order volumes and requirements for raw materials and other components, or the demand for those same raw materials and components by third parties, necessary to manufacture and produce the Company’s products including related to shortages in procuring necessary raw materials and components to manufacture and produce such products; the success of the Company’s suppliers and customers and the impact of any consolidation in the industries of the Company’s suppliers and customers; the ability of the Company to deploy its capital successfully; unanticipated outcomes related to outsourcing certain manufacturing processes; unanticipated outcomes related to litigation matters; and adverse weather conditions. Shareholders, potential investors and other readers are urged to consider these factors in evaluating the forward-looking statements and are cautioned not to place undue reliance on such forward-looking statements. The forward-looking statements included herein are only made as of the date of this filing. The Company assumes no obligation, and disclaims any obligation, to update such forward-looking statements to reflect subsequent events or circumstances.
+JOHNSON OUTDOORS INC.
+(thousands, except per share amounts)
+THREE MONTHS ENDED | TWELVE MONTHS ENDED
+Operating results | October 2, 2026 | October 3, 2025 | October 2, 2026 | October 3, 2025
+Net sales | $ | 103,869 | $ | 135,762 | $ | 629,015 | $ | 592,415
+Cost of sales | 69,671 | 86,645 | 381,784 | 384,322
+Gross profit | 34,198 | 49,117 | 247,231 | 208,093
+Operating expenses | 53,894 | 57,300 | 241,147 | 224,284
+Operating (loss) profit: | (19,696 | ) | (8,183 | ) | 6,084 | (16,191 | )
+Interest income, net | (1,085 | ) | (1,138 | ) | (4,081 | ) | (3,559 | )
+Other (income) expense, net | (619 | ) | (2,035 | ) | (4,065 | ) | (3,353 | )
+(Loss) profit before income taxes | (17,992 | ) | (5,010 | ) | 14,230 | (9,279 | )
+Income tax (benefit) expense | (5,259 | ) | 24,040 | 5,906 | 25,015
+Net (loss) income | $ | (12,733 | ) | $ | (29,050 | ) | $ | 8,324 | $ | (34,294 | )
+Weighted average common shares outstanding - Dilutive | 10,321 | 10,277 | 10,304 | 10,264
+Net (loss) income per common share - Diluted | $ | (1.24 | ) | $ | (2.83 | ) | $ | 0.79 | $ | (3.35 | )
+Segment Results
+Net sales:
+Fishing | $ | 70,612 | $ | 101,120 | $ | 491,992 | $ | 459,162
+Camping & Watercraft Recreation | 13,058 | 11,860 | 58,144 | 58,071
+Diving | 20,189 | 22,753 | 78,791 | 75,458
+Other / Eliminations | 10 | 29 | 88 | (276 | )
+Total | $ | 103,869 | $ | 135,762 | $ | 629,015 | $ | 592,415
+Operating (loss) profit:
+Fishing | $ | (10,376 | ) | $ | 3,809 | $ | 42,213 | $ | 19,570
+Camping & Watercraft Recreation | (335 | ) | (1,268 | ) | 451 | 918
+Diving | (168 | ) | 1,411 | 2,546 | 1,667
+Other / Eliminations | (8,817 | ) | (12,135 | ) | (39,126 | ) | (38,346 | )
+Total | $ | (19,696 | ) | $ | (8,183 | ) | $ | 6,084 | $ | (16,191 | )
+Balance Sheet Information (End of Period)
+Cash, cash equivalents, and short term investments | $ | 127,244 | $ | 176,399
+Accounts receivable, net | 48,754 | 50,454
+Inventories, net | 226,308 | 170,726
+Total current assets | 415,731 | 408,788
+Total assets | 616,040 | 604,103
+Total current liabilities | 119,999 | 104,640
+Total liabilities | 202,594 | 185,684
+Shareholders’ equity | 413,446 | 418,419
+Johnson Outdoors Inc.
+Asad Rahman Chief Financial Officer 262-631-6600 | Andres Baptista Chief Marketing Officer 262-631-6600
