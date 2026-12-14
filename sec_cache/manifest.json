@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T17:29:11+08:00",
+  "fetched_at": "2026-12-14T17:40:42+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,49 +16,49 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 67 ms"
+      "detail": "HTTP 200, 1 KB in 124 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 39 ms"
+      "detail": "HTTP 200, 148 KB in 131 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 44 ms"
+      "detail": "HTTP 200, 156 KB in 88 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 45 ms"
+      "detail": "HTTP 200, 153 KB in 58 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 66 ms"
+      "detail": "HTTP 200, 3,175 KB in 100 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 67 ms"
+      "detail": "HTTP 200, 4,447 KB in 101 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 62 ms"
+      "detail": "HTTP 200, 2,745 KB in 122 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 74 ms"
+      "detail": "HTTP 200, 5,121 KB in 104 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -70,13 +70,13 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 62 ms"
+      "detail": "HTTP 200, 3,693 KB in 130 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,613 KB in 112 ms"
+      "detail": "HTTP 200, 3,613 KB in 105 ms"
     }
   ],
   "files": [
