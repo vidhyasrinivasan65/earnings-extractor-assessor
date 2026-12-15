@@ -1,0 +1,86 @@
+Company: Energy Services of America CORP (CIK 1357971)
+Accession: 0001104659-26-136967
+Results released: 2026-12-14
+Press release: https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/0001104659-26-136967-index.htm
+Saved: 2026-12-16T06:09:20+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 tm2631863d1_ex99-1.htm EXHIBIT 99.1
+Exhibit 99.1
+Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results
+Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog
+HUNTINGTON, W.Va., December 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the "Company" or "Energy Services") (Nasdaq: ESOA), today announced its results for its fourth quarter and fiscal year ended September 30, 2026.
+Fiscal 2026 Highlights (1)
+· Revenue of $461.4 million, a 12.3% increase
+· Gross profit of $51.2 million compared to $38.8 million
+· Net income of $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share
+· Adjusted EBITDA of $29.2 million compared with $17.2 million
+· Backlog of $286.9 million compared to $259.7 million as of September 30, 2025
+· Increased quarterly dividend rate by 33% to $0.04 per share
+· Acquired FAMCO, Inc. on October 23, 2026, subsequent to fiscal year-end
+Fourth Quarter Summary(1)
+· Revenue of $124.1 million versus $130.1 million
+· Gross profit of $12.6 million versus $16.5 million
+· Net income of $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share
+· Adjusted EBITDA of $7.5 million compared with $11.3 million
+(1) | All comparisons are versus the comparable prior year period, unless otherwise stated.
+"Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA," said Doug Reynolds, President of Energy Services. "Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business.”
+“We are optimistic about the outlook for the business in Fiscal 2027. Strong demand within the water and wastewater business line should continue as municipalities and private utility companies replace and upgrade their pipe systems and our recent acquisition of FAMCO strengthens our water and sewer infrastructure presence in our core markets. Demand for our Electrical, Mechanical and General business line continues to gain traction through increased construction and service opportunities. Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,” Mr. Reynolds concluded.
+Fourth Quarter Fiscal 2026 Financial Results
+Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%. The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines.
+Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter. Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025. The decrease in gross margin was primarily attributable to lower profitability on certain projects within the Gas & Petroleum Transmission and Gas & Water Distribution business lines, as well as changes in the overall mix of projects performed during the quarter.
+Selling and administrative expenses were $8.9 million, compared to $9.0 million in the prior-year quarter.
+Net income was $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share, in the fourth quarter of fiscal 2025.
+Fiscal 2026 Financial Results
+Total revenue for the year was $461.4 million, compared with $411.0 million in fiscal 2025. Growth was led by increased activity in the Underground Infrastructure and Industrial business lines.
+Gross profit in fiscal 2026 was $51.2 million, compared to $38.8 million in the prior year. Gross margin was 11.1% of revenues, compared to 9.4% of revenues in fiscal 2025. The increase is related to improved profitability in the Gas & Water Distribution and Electrical, Mechanical, & General business lines.
+Selling and administrative expenses in fiscal 2026 were $36.9 million, compared to $34.6 million in the prior year.
+Net income was $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share, in fiscal 2025.
+Backlog as of September 30, 2026 was $286.9 million, compared to $286.6 million as of June 30, 2026 and $259.7 million as of September 30, 2025.
+The following table presents the Company's consolidated results of operations for the three and twelve months ended September 30, 2026 and 2025 (unaudited):
+Three Months Ended | Three Months Ended | Twelve Months Ended | Twelve Months Ended
+September 30, | September 30, | September 30, | September 30,
+2026 | 2025 | 2026 | 2025
+Revenue | $ | 124,096,377 | $ | 130,074,523 | $ | 461,387,947 | $ | 411,001,373
+Cost of revenues | 111,479,534 | 113,622,850 | 410,227,751 | 372,225,660
+Gross profit | 12,616,843 | 16,451,673 | 51,160,196 | 38,775,713
+Selling and administrative expenses | 8,915,752 | 8,957,987 | 36,856,009 | 34,560,240
+Income from operations | 3,701,091 | 7,493,686 | 14,304,187 | 4,215,473
+Other income (expense)
+Interest income | 40,993 | - | 40,993 | -
+Other nonoperating expense | (66,914 | ) | (117,436 | ) | (382,182 | ) | (224,843 | )
+Interest expense | (649,405 | ) | (1,068,614 | ) | (2,748,005 | ) | (3,209,300 | )
+Gain on sale of equipment | 484,096 | 33,020 | 577,942 | 83,552
+Total other income (expense) | (191,230 | ) | (1,153,030 | ) | (2,511,252 | ) | (3,350,591 | )
+Income before income taxes | 3,509,861 | 6,340,656 | 11,792,935 | 864,882
+Income tax expense (benefit) | 1,669,038 | 2,097,892 | 3,744,424 | 485,174
+Net income | $ | 1,840,823 | $ | 4,242,764 | $ | 8,048,511 | $ | 379,708
+Weighted average shares outstanding-basic | 18,625,631 | 16,612,876 | 17,869,603 | 16,643,495
+Weighted average shares-diluted | 18,658,684 | 16,649,675 | 17,907,071 | 16,686,283
+Earnings per share-basic | $ | 0.10 | $ | 0.26 | $ | 0.45 | $ | 0.02
+Earnings per share-diluted | $ | 0.10 | $ | 0.25 | $ | 0.45 | $ | 0.02
+The following table reconciles GAAP net income to Adjusted EBITDA for each period presented (unaudited):
+Three Months Ended | Three Months Ended | Twelve Months Ended | Twelve Months Ended
+September 30, | September 30, | September 30, | September 30,
+2026 | 2025 | 2026 | 2025
+Net income | $ | 1,840,823 | $ | 4,242,764 | $ | 8,048,511 | $ | 379,708
+Add: Income tax expense | 1,669,038 | 2,097,892 | 3,744,424 | 485,174
+Add: Interest expense, net of interest income | 608,412 | 1,068,614 | 2,707,012 | 3,209,300
+Add: Non-operating expense | 66,914 | 117,436 | 382,182 | 224,843
+Less: gain on sale of equipment | (484,096 | ) | (33,020 | ) | (577,942 | ) | (83,552 | )
+Add: Depreciation and intangible asset amortization expense | 3,756,764 | 3,854,213 | 14,868,924 | 13,026,917
+Adjusted EBITDA | $ | 7,457,855 | $ | 11,347,899 | $ | 29,173,111 | $ | 17,242,390
+Use of Non-GAAP Financial Measures
+In addition to financial measures prepared in accordance with U.S. generally accepted accounting principles ("GAAP"), this press release includes Adjusted EBITDA, a non-GAAP financial measure. The Company defines Adjusted EBITDA as net income adjusted to add back income tax expense, interest expense net of interest income, depreciation and amortization, and nonoperating expenses, and to exclude gains on the sale of equipment.
+Management uses Adjusted EBITDA as a supplemental measure to evaluate operating performance, assess trends in profitability, and compare operating results across reporting periods. Management believes Adjusted EBITDA provides investors with additional information regarding the Company's underlying operating performance by excluding certain items that may vary between periods or are not considered indicative of ongoing operations.
+Adjusted EBITDA is not calculated in accordance with GAAP and should not be considered a substitute for net income, operating income, cash flows from operating activities, or other financial measures prepared in accordance with GAAP. Adjusted EBITDA does not reflect all expenses and cash requirements associated with operating the Company's business, including working capital needs and capital expenditures. Additionally, the Company's calculation of Adjusted EBITDA may not be comparable to similarly titled measures reported by other companies.
+A reconciliation of Adjusted EBITDA to net income, the most directly comparable GAAP financial measure, is presented in the accompanying financial tables.
+About Energy Services
+Energy Services of America Corporation (NASDAQ: ESOA), headquartered in Huntington, WV, is a contractor and service company that operates primarily in the mid-Atlantic and Central regions of the United States and provides services to customers in the natural gas, petroleum, water distribution, automotive, chemical, and power industries. Energy Services employs 1,600+ employees on a regular basis. The Company's core values are safety, quality, and production.
+This release contains forward-looking statements within the meaning of applicable securities laws, including statements about fiscal 2027 demand, prospective projects, expected activity, acquisitions and future results. These statements are based on current expectations and involve risks and uncertainties that could cause actual results to differ materially, including project execution and estimates, labor and materials availability, customer spending, weather, competition, regulatory developments, acquisition integration and other risks described in the Company's filings with the Securities and Exchange Commission. Forward-looking statements speak only as of the date made, and the Company undertakes no obligation to update them except as required by law.
+Contact
+Steven Hooser or John Beisler
+Three Part Advisors
+shooser@threepa.com; jbeisler@threepa.com
+(214) 872-2710

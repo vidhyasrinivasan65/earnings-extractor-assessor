@@ -2935,5 +2935,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
     "saved_at": "2026-12-13T06:09:26+08:00"
+  },
+  {
+    "cik": "1357971",
+    "company": "Energy Services of America CORP",
+    "accession": "0001104659-26-136967",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 124.096377,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 124,096,377"
+      },
+      "operating_income": {
+        "value": 3.701091,
+        "unit": "USD millions",
+        "quote": "Income from operations | 3,701,091"
+      },
+      "net_income": {
+        "value": 1.840823,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 1,840,823"
+      },
+      "diluted_eps": {
+        "value": 0.1,
+        "unit": "USD per share",
+        "quote": "Earnings per share-diluted | $ | 0.10"
+      }
+    },
+    "guidance": {
+      "text": "The company is optimistic about fiscal 2027 and expects increased activity in Gas Transmission over the coming year; it gives no figures.",
+      "quote": "We are optimistic about the outlook for the business in Fiscal 2027."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The President says fiscal 2026 brought double-digit revenue growth and much better net income and Adjusted EBITDA.",
+        "quote": "Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "Year-end backlog rose 10% on the end of fiscal 2025, which management links to continued demand.",
+        "quote": "Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management is optimistic about fiscal 2027 and expects more activity in Gas Transmission.",
+        "quote": "Further, we expect to see increased activity in Gas Transmission over the coming year"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The President speaks of a year of progress and is optimistic about fiscal 2027; the comments are about the full year, not the weaker fourth quarter."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1357971-0001104659-26-136967.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/0001104659-26-136967-index.htm",
+    "saved_at": "2026-12-16T06:09:20+08:00"
+  },
+  {
+    "cik": "1579157",
+    "company": "VINCE HOLDING CORP.",
+    "accession": "0001193125-26-496716",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 98.153,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 98,153"
+      },
+      "operating_income": {
+        "value": 5.948,
+        "unit": "USD millions",
+        "quote": "Income from operations | 5,948"
+      },
+      "net_income": {
+        "value": 4.026,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 4,026"
+      },
+      "diluted_eps": {
+        "value": 0.3,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 0.30"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2026, the company expects Vince Business net sales to rise about 3% to 6% on the prior year period, excluding OVO.",
+      "quote": "Net sales to increase approximately 3% to 6% compared to the prior year period."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Vince had a fourth straight quarter of double-digit direct-to-consumer comparable sales growth, with wholesale growth and profit above outlook.",
+        "quote": "Vince, the foundation of our platform, continued to deliver, with the fourth consecutive quarter of double-digit direct-to-consumer comparable sales growth, healthy wholesale growth and profitability which outpaced our outlook."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says OVO sales are in line with expectations.",
+        "quote": "OVO sales are in line with our expectations, supported by early marketing investments and exciting collaborations"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees a path for OVO to more than $100 million in revenue by fiscal 2030.",
+        "quote": "with a continued path to more than $100 million in revenue by fiscal 2030"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it an important quarter, speaks of strong progress and says Vince is operating from a position of real strength."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1579157-0001193125-26-496716.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/vnce-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/0001193125-26-496716-index.htm",
+    "saved_at": "2026-12-16T06:09:20+08:00"
   }
 ]

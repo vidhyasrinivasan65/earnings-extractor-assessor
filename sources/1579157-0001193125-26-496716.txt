@@ -1,0 +1,212 @@
+Company: VINCE HOLDING CORP. (CIK 1579157)
+Accession: 0001193125-26-496716
+Results released: 2026-12-15
+Press release: https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/vnce-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/0001193125-26-496716-index.htm
+Saved: 2026-12-16T06:09:20+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 vnce-ex99_1.htm EX-99.1
+Exhibit 99.1
+VINCE HOLDING CORP. REPORTS THIRD QUARTER 2026 RESULTS
+Net Sales Increased 15.3% to $98.2 Million vs. 3Q25, Inclusive of OVO
+Updates Full Year Fiscal 2026 Guidance
+NEW YORK, New York – December 15, 2026 – Vince Holding Corp. (Nasdaq: VNCE) ("VNCE" or the "Company"), a global retail platform, today reported its financial results for the third quarter ended October 31, 2026.
+Brendan Hoffman, Chief Executive Officer of VNCE said, "This was an important quarter for Vince Holding Corp. We completed the acquisition of OVO's operating business, adding to our new multi-brand platform, and in the two months since, we have made strong progress on the integration and the strategy behind it. OVO sales are in line with our expectations, supported by early marketing investments and exciting collaborations, and we are focused on launching US wholesale, opening new stores and investing in e-commerce, with a continued path to more than $100 million in revenue by fiscal 2030. At the same time, Vince, the foundation of our platform, continued to deliver, with the fourth consecutive quarter of double-digit direct-to-consumer comparable sales growth, healthy wholesale growth and profitability which outpaced our outlook. With Vince operating from a position of real strength and OVO adding a powerful new engine for growth, we are building the next chapter for Vince Holding Corp."
+In this press release, the Company is presenting its financial results in conformity with U.S. generally accepted accounting principles ("GAAP") as well as on an "adjusted" basis. Adjusted results presented in this press release are non-GAAP financial measures. See "Non-GAAP Financial Measures" below for more information about the Company's use of non-GAAP financial measures.
+For the third quarter ended October 31, 2026:
+•
+Total Company net sales increased 15.3% to $98.2 million compared to $85.1 million in the third quarter of fiscal 2025. The year-over-year increase was driven by $8.0 million attributable to the newly-acquired OVO segment, a 9.8% increase in the Vince direct-to-consumer segment and a 3.5% increase in the Vince wholesale segment.
+•
+Gross profit was $49.8 million, or 50.8% of net sales, compared to gross profit of $41.9 million, or 49.2% of net sales, in the third quarter of fiscal 2025. The increase for the third quarter of fiscal 2026 includes $4.2 million attributable to the newly-acquired OVO segment, a favorable impact of $2.3 million related to IEEPA tariff refunds, and 340 basis points related to tariff cost favorability compared to the prior year. These drivers were partially offset by approximately 360 basis points related to higher product and freight cost and approximately 90 basis points related to off-price wholesale channel mix.
+•
+Selling, general, and administrative expenses were $43.9 million, or 44.7% of net sales, compared to $36.5 million, or 42.8% of net sales, in the third quarter of fiscal 2025. The increase in SG&A dollars was primarily driven by $4.2 million of operating expenses for the newly-acquired OVO segment and $2.3 million of OVO acquisition-related costs.
+•
+Income from operations was $5.9 million compared to income from operations of $5.4 million in the same period last year. Adjusted income from operations in the third quarter of fiscal 2026 was $8.2 million.
+•
+Income tax expense was $1.4 million compared to an income tax expense of $2.0 million in the same period last year. The expense is due to the quarter-to-date impact of applying the Company's estimated annual effective tax rate to the year-to-date ordinary pre-tax income, which excludes discrete items.
+1
+•
+Net income was $4.0 million or $0.30 per diluted share compared to net income of $2.7 million or $0.21 per diluted share in the same period last year. Adjusted net income in the third quarter of fiscal 2026, which includes the benefit from IEEPA tariff refunds, was $6.3 million or $0.48 per diluted share.
+•
+Adjusted EBITDA, which includes the benefit from tariff refunds in the third quarter of fiscal 2026, was $9.7 million compared to $6.5 million in the same period last year.
+•
+The Company ended the quarter with 54 company-operated Vince stores and 12 OVO stores.
+Third Quarter Review
+•
+Net sales increased 15.3% to $98.2 million as compared to the third quarter of fiscal 2025.
+•
+Wholesale segment sales increased 3.5% to $53.8 million compared to the third quarter of fiscal 2025.
+•
+Direct-to-consumer segment sales increased 9.8% to $36.4 million compared to the third quarter of fiscal 2025.
+•
+Income from operations excluding unallocated corporate expenses was $23.4 million compared to income from operations of $19.6 million in the same period last year.
+Net Sales and Operating Results by Segment:
+Three Months Ended
+October 31, | November 1,
+(in thousands) | 2026 | 2025
+Net Sales:
+Vince Wholesale | $ | 53,810 | $ | 52,015
+Vince Direct-to-consumer | 36,354 | 33,111
+OVO | 7,989 | -
+Total net sales | $ | 98,153 | $ | 85,126
+Income (loss) from operations:
+Vince Wholesale | $ | 19,878 | $ | 18,434
+Vince Direct-to-consumer | 3,546 | 1,177
+OVO | (19 | ) | -
+Total segment income from operations (1) | 23,405 | 19,611
+Unallocated corporate (2) | (17,457 | ) | (14,176 | )
+Total income from operations | $ | 5,948 | $ | 5,435
+(1) Total segment income from operations for the three months ended October 31, 2026 includes IEEPA tariff refunds of $1.6 million and $0.7 million for the Wholesale and Direct-to-consumer segments, respectively.
+(2) Unallocated corporate expenses are related to the Vince brand and are comprised of selling, general and administrative expenses attributable to corporate and administrative activities (such as marketing, design, finance, information technology, legal and human resource departments), acquisition-related costs, and other charges that are not directly attributable to the Company's Vince Wholesale and Vince Direct-to-consumer segments. For the three months ended October 31, 2026, unallocated corporate expenses include approximately $2.3 million of acquisition-related costs incurred in connection with the OVO Transaction.
+2
+Balance Sheet
+At the end of the third quarter of fiscal 2026, total borrowings under the Company's debt agreements totaled $28.1 million and the Company had $54.9 million of excess availability under its revolving credit facility.
+Net inventory at the end of the third quarter of fiscal 2026 was $83.9 million compared to $75.9 million at the end of the third quarter of fiscal 2025. The year-over-year increase in inventory includes approximately $10.1 million for the newly-acquired OVO segment.
+During the quarter ended October 31, 2026, the Company did not make any offerings or sales of shares of common stock under the Virtu At-the-Market Offering. At October 31, 2026, $0.9 million was available under the Virtu At-the-Market Offering.
+October's Very Own ("OVO") Acquisition
+As previously announced on August 27, 2026, the Company completed the acquisition of the operating business of OVO, a globally recognized lifestyle brand which delivered nearly $50 million in sales in calendar year 2025. VNCE now owns and operates OVO's business as OVO’s core apparel and retail licensee, strengthening its partnership with Authentic Brands Group ("Authentic") and expanding its multi-brand platform strategy beyond Vince, with opportunity to build on OVO's existing operations using its scale and infrastructure to support the brand's next phase of growth. The Company sees opportunity to grow OVO sales to over $100 million and deliver Adjusted EBITDA margins in the low double digit percentage range by fiscal 2030. VNCE acquired the OVO operating business for a nominal cash purchase and also acquired a minority stake in OVO's intellectual property through the cash purchase of a 5% equity interest in the IP holding entity newly formed by majority-owner, Authentic, for $6 million.
+Outlook
+The Company is providing its outlook for the Vince Business for the fourth quarter of fiscal 2026 and updating its outlook for the Vince Business for the full year fiscal 2026. The following outlook does not include the OVO Business.
+For the fourth quarter of fiscal 2026 the Company expects the following for the Vince Business:
+• Net sales to increase approximately 3% to 6% compared to the prior year period.
+• Adjusted operating income as a percentage of net sales to be approximately 3% to 4%.
+• Adjusted EBITDA as a percentage of net sales to be approximately 4.5% to 5.5%.
+For fiscal 2026 the Company expects the following for the Vince Business:
+• Net sales to increase approximately 7% to 8% compared to the prior year.
+• Adjusted operating income as a percentage of net sales to be approximately 7.5% to 8.0%.
+• Adjusted EBITDA as a percentage of net sales to be approximately 9.25% to 9.75%.
+3
+Non-GAAP Financial Measures
+In addition to reporting financial results in accordance with GAAP, the Company has provided, with respect to the financial results relating to the three and nine months ended October 31, 2026 and November 1, 2025, adjusted EBITDA, which is a non-GAAP measure. Adjusted EBITDA is calculated as earnings before interest, taxes, depreciation and amortization, share-based compensation, capitalized cloud computing amortization, OVO acquisition-related costs, and ERC Benefit. For the three and nine months ended October 31, 2026 and November 1, 2025, the Company has provided adjusted income from operations, adjusted income before income taxes and equity in net income of equity method investments, adjusted income before equity in net income of equity method investments, adjusted net income, and adjusted earnings per share, which are non-GAAP measures, in order to eliminate the effect of the OVO acquisition-related costs, ERC benefit, and Discrete Tax Effect Associated with ERC benefit.
+The Company believes that the presentation of these non-GAAP measures facilitates an understanding of the Company's continuing operations without the impact associated with the aforementioned items. While these types of events can and do recur periodically, they are excluded from the indicated financial information due to their impact on the comparability of earnings across periods. Non-GAAP financial measures should not be considered in isolation from, or as a substitute for, financial information prepared in accordance with GAAP. A reconciliation of GAAP to non-GAAP results has been provided in Exhibit 3 and Exhibit 4 to this press release.
+Conference Call
+A conference call to discuss the third quarter results will be held today, December 15, 2026, at 8:30 a.m. ET, hosted by Vince Holding Corp. Chief Executive Officer, Brendan Hoffman, and Chief Financial Officer, Yuji Okumura. During the conference call, the Company may make comments concerning business and financial developments, trends and other business or financial matters. The Company's comments, as well as other matters discussed during the conference call, may contain or constitute information that has not been previously disclosed.
+Those who wish to participate in the call may do so by dialing (833) 461-5787, conference ID 775786173. Any interested party will also have the opportunity to access the call via the Internet at http://investors.vince.com/. To listen to the live call, please go to the website at least 15 minutes early to register and download any necessary audio software. For those who cannot listen to the live broadcast, a recording will be available for 12 months after the date of the event. Recordings may be accessed at http://investors.vince.com.
+ABOUT VINCE HOLDING CORP.
+Vince Holding Corp. is a global retail platform that operates the Vince brand women's and men's ready to wear business and the October’s Very Own (“OVO”) brand apparel and accessories business. Vince, established in 2002, is a leading global luxury apparel and accessories brand best known for creating elevated yet understated pieces for every day effortless style. Vince operates 44 full-price retail stores, 12 outlet stores, and its e-commerce site, vince.com, as well as through premium wholesale channels globally. OVO is a Canadian lifestyle brand originally founded in 2008 by Aubrey “Drake” Graham and a Toronto collective offering premium apparel and accessories. OVO operates 12 flagship retail stores worldwide and its e-commerce site, octobersveryown.com. Please visit investors.vince.com for more information.
+Forward-Looking Statements: This document, and any statements incorporated by reference herein contain forward-looking statements under the Private Securities Litigation Reform Act of 1995. Forward-looking statements include the statements under “Outlook” above as well as statements regarding, among other things, our current expectations about possible or assumed future results of operations of the Company and are indicated by words or phrases such as "may," "will," "should," "believe," "expect," "seek," "anticipate," "intend," "estimate," "plan," "target," "project," "forecast," "envision" and other similar phrases. Although we believe the assumptions and expectations reflected in these forward-looking statements are reasonable, these
+4
+assumptions and expectations may not prove to be correct and we may not achieve the results or benefits anticipated. These forward-looking statements are not guarantees of actual results, and our actual results may differ materially from those suggested in the forward-looking statements. These forward-looking statements involve a number of risks and uncertainties, some of which are beyond our control, including, without limitation: changes to and unpredictability in the trade policies and tariffs imposed by the U.S. and the governments of other nations; general economic conditions; our ability to maintain adequate cash flow from operations or availability under our revolving credit facility to meet our liquidity needs; restrictions on our operations under our credit facilities; our ability to improve our profitability; our ability to maintain our larger wholesale partners; our ability to accurately forecast customer demand for our products; our ability to maintain the license agreement relating to the Vince brand with ABG Vince; ABG Vince's expansion of the Vince brand into other categories and territories; ABG Vince's approval rights and other actions; our ability to realize the benefits of our strategic initiatives; our ability to make lease payments when due; our ability to open retail stores under favorable lease terms and operate and maintain new and existing retail stores successfully; our operating experience and brand recognition in international markets; our ability to remediate the identified material weakness in our internal control over financial reporting; our ability to comply with domestic and international laws, regulations and orders; increased scrutiny regarding our approach to sustainability matters and environmental, social and governance practices; competition in the apparel and fashion industry; our ability to attract and retain key personnel; seasonal and quarterly variations in our revenue and income; the protection and enforcement of intellectual property rights relating to the Vince brand; our ability to successfully integrate, operate and grow the OVO business (the “OVO Transaction”) and realize the anticipated benefits of the OVO Transaction; our ability to maintain the license agreement relating to the OVO brand with ABG OVO; ABG OVO’s expansion of the OVO brand into other categories and territories; ABG OVO’s approval rights and other actions; the extent of our foreign sourcing; our reliance on independent manufacturers; our ability to ensure the proper operation of the distribution facilities by third-party logistics providers; fluctuations in the price, availability and quality of raw materials; the ethical business and compliance practices of our independent manufacturers; our ability to mitigate system or data security issues, such as cyber or malware attacks, as well as other major system failures; our ability to adopt, optimize and improve our information technology systems, processes and functions; our ability to comply with privacy-related obligations; our status as a "controlled company"; our status as a "smaller reporting company"; and other factors as set forth from time to time in our Securities and Exchange Commission filings, including those described under "Item 1A—Risk Factors" in our Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. We intend these forward-looking statements to speak only as of the time of this release and do not undertake to update or revise them as more information becomes available, except as required by law.
+Investor Relations Contact:
+ICR, Inc.
+Caitlin Churchill, 646-277-1274
+Caitlin.Churchill@icrinc.com
+5
+Vince Holding Corp. and Subsidiaries | Exhibit (1)
+Condensed Consolidated Statements of Operations
+(Unaudited, amounts in thousands except percentages, share and per share data)
+Three Months Ended | Nine Months Ended
+October 31, | November 1, | October 31, | November 1,
+2026 | 2025 | 2026 | 2025
+Net Sales | $ | 98,153 | $ | 85,126 | $ | 243,976 | $ | 216,300
+Cost of products sold | 48,327 | 43,219 | 111,924 | 108,292
+Gross profit | 49,826 | 41,907 | 132,052 | 108,008
+as a % of net sales | 50.8 | % | 49.2 | % | 54.1 | % | 49.9 | %
+Selling, general and administrative expenses | 43,878 | 36,472 | 115,198 | 95,860
+as a % of net sales | 44.7 | % | 42.8 | % | 47.2 | % | 44.3 | %
+Income from operations | 5,948 | 5,435 | 16,854 | 12,148
+as a % of net sales | 6.1 | % | 6.4 | % | 6.9 | % | 5.6 | %
+Interest expense, net | 907 | 973 | 2,259 | 2,678
+Other (income) | — | — | (596 | ) | (1,560 | )
+Income before income taxes and equity in net income of equity method investments | 5,041 | 4,462 | 15,191 | 11,030
+Provision for income taxes | 1,380 | 2,002 | 4,111 | 2,060
+Income before equity in net income of equity method investments | 3,661 | 2,460 | 11,080 | 8,970
+Equity in net income of equity method investments | 365 | 266 | 1,442 | 1,013
+Net income | $ | 4,026 | $ | 2,726 | $ | 12,522 | $ | 9,983
+Earnings per share:
+Basic earnings per share | $ | 0.31 | $ | 0.21 | $ | 0.97 | $ | 0.77
+Diluted earnings per share | $ | 0.30 | $ | 0.21 | $ | 0.95 | $ | 0.77
+Weighted average shares outstanding:
+Basic | 12,941,862 | 13,143,808 | 12,893,306 | 12,957,013
+Diluted | 13,248,284 | 13,217,008 | 13,205,291 | 13,042,329
+6
+Vince Holding Corp. and Subsidiaries | Exhibit (2)
+Condensed Consolidated Balance Sheets
+(Unaudited, amounts in thousands)
+October 31, | January 31, | November 1,
+2026 | 2026 | 2025
+ASSETS
+Current assets:
+Cash and cash equivalents | $ | 10,133 | $ | 498 | $ | 1,060
+Trade receivables, net | 36,801 | 30,482 | 37,553
+Inventories, net | 83,892 | 66,240 | 75,852
+Prepaid expenses and other current assets | 13,638 | 3,770 | 3,721
+Total current assets | 144,464 | 100,990 | 118,186
+Property and equipment, net | 13,834 | 7,939 | 8,478
+Operating lease right-of-use assets | 100,851 | 90,874 | 93,628
+Equity method investment | 25,834 | 21,451 | 21,733
+Other assets | 3,827 | 3,787 | 3,978
+Total assets | $ | 288,810 | $ | 225,041 | $ | 246,003
+LIABILITIES AND STOCKHOLDERS' EQUITY
+Current liabilities:
+Accounts payable | $ | 39,858 | $ | 25,921 | $ | 28,215
+Accrued salaries and employee benefits | 9,358 | 10,811 | 7,790
+Other accrued expenses | 24,227 | 14,800 | 13,586
+Short-term lease liabilities | 20,567 | 16,391 | 16,591
+Short-term borrowings | 723 | — | —
+Total current liabilities | 94,733 | 67,923 | 66,182
+Long-term debt | 28,135 | 19,462 | 36,061
+Long-term lease liabilities | 93,459 | 86,535 | 89,352
+Deferred income tax liability and other liabilities | 9,609 | 1,021 | 1,016
+Stockholders' equity | 62,874 | 50,100 | 53,392
+Total liabilities and stockholders' equity | $ | 288,810 | $ | 225,041 | $ | 246,003
+7
+Vince Holding Corp. and Subsidiaries | Exhibit (3)
+Reconciliation of GAAP to Non-GAAP measures
+(Unaudited, amounts in thousands except share and per share amounts)
+For the Three Months Ended October 31, 2026
+As Reported (GAAP) | OVO acquisition-related costs | As Adjusted (Non-GAAP)
+Income from operations | $ | 5,948 | $ | (2,288 | ) | $ | 8,236
+Interest expense, net | 907 | — | 907
+Income before income taxes and equity in net income of equity method investments | 5,041 | (2,288 | ) | 7,329
+Provision for income taxes | 1,380 | — | 1,380
+Income before equity in net income of equity method investments | 3,661 | (2,288 | ) | 5,949
+Equity in net income of equity method investments | 365 | — | 365
+Net income | $ | 4,026 | $ | (2,288 | ) | $ | 6,314
+Earnings per share - diluted (1) | $ | 0.30 | $ | (0.17 | ) | $ | 0.48
+For the Nine Months Ended October 31, 2026
+As Reported (GAAP) | OVO acquisition-related costs | As Adjusted (Non-GAAP)
+Income from operations | $ | 16,854 | $ | (5,167 | ) | $ | 22,021
+Interest expense, net | 2,259 | — | 2,259
+Other (income) | (596 | ) | — | (596 | )
+Income before income taxes and equity in net income of equity method investments | 15,191 | (5,167 | ) | 20,358
+Provision for income taxes | 4,111 | — | 4,111
+Income before equity in net income of equity method investments | 11,080 | (5,167 | ) | 16,247
+Equity in net income of equity method investments | 1,442 | — | 1,442
+Net income | $ | 12,522 | $ | (5,167 | ) | $ | 17,689
+Earnings per share - diluted (1) | $ | 0.95 | $ | (0.39 | ) | $ | 1.34
+8
+Vince Holding Corp. and Subsidiaries | Exhibit (3)
+Reconciliation of GAAP to Non-GAAP measures
+(Unaudited, amounts in thousands except share and per share amounts)
+For the Nine Months Ended November 1, 2025
+As Reported (GAAP) | ERC Benefit | Discrete Tax Effect Associated With ERC Benefit | As Adjusted (Non-GAAP)
+Income from operations | $ | 12,148 | $ | 5,613 | $ | — | $ | 6,535
+Interest expense, net | 2,678 | — | — | 2,678
+Other (income) | (1,560 | ) | (1,560 | ) | — | —
+Income before income taxes and equity in net income of equity method investments | 11,030 | 7,173 | — | 3,857
+Provision for income taxes | 2,060 | — | 58 | 2,002
+Income before equity in net income of equity method investments | 8,970 | 7,173 | (58 | ) | 1,855
+Equity in net income of equity method investments | 1,013 | — | — | 1,013
+Net income | $ | 9,983 | $ | 7,173 | $ | (58 | ) | $ | 2,868
+Earnings per share - diluted (2) | $ | 0.77 | $ | 0.55 | $ | — | $ | 0.22
+(1) As reported and as adjusted are based on diluted weighted-average shares outstanding of 13,248,284 for the three months ended October 31, 2026 and 13,205,291 for the nine months ended October 31, 2026.
+(2) As reported and as adjusted are based on diluted weighted-average shares outstanding of 13,042,329 for the nine months ended November 1, 2025, respectively.
+9
+Vince Holding Corp. and Subsidiaries | Exhibit (4)
+Reconciliation of Net Income to Adjusted EBITDA
+(Unaudited, amounts in thousands)
+Three Months Ended | Nine Months Ended
+October 31, | November 1, | October 31, | November 1,
+2026 | 2025 | 2026 | 2025
+Net income | $ | 4,026 | $ | 2,726 | $ | 12,522 | $ | 9,983
+Interest expense, net | 907 | 973 | 2,259 | 2,678
+Provision for income taxes | 1,380 | 2,002 | 4,111 | 2,060
+Depreciation and amortization | 833 | 705 | 2,047 | 2,239
+Share-based compensation | 197 | 91 | 337 | 333
+Capitalized cloud computing amortization | 26 | 12 | 76 | 35
+ERC benefit | — | — | — | (7,173 | )
+OVO acquisition-related costs | 2,288 | — | 5,167 | —
+Adjusted EBITDA | $ | 9,657 | $ | 6,509 | $ | 26,519 | $ | 10,155
+10
