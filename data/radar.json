@@ -287,6 +287,15 @@
       "results_filings": 15,
       "new": 15,
       "offline": false
+    },
+    {
+      "run_at": "2026-12-17T06:09:19+08:00",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "hits": 10,
+      "results_filings": 9,
+      "new": 7,
+      "offline": false
     }
   ],
   "filings": {
@@ -60255,7 +60264,128 @@
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/0001213900-26-129094-index.htm",
       "first_seen": "2026-12-16T06:09:20+08:00"
+    },
+    "0001482541-26-000098": {
+      "accession": "0001482541-26-000098",
+      "file_date": "2026-12-15",
+      "company": "BNB Standard Corp",
+      "tickers": [
+        "BNC",
+        "BNCWW",
+        "BNCWZ"
+      ],
+      "cik": "1482541",
+      "form": "8-K",
+      "items": [
+        "2.02"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
+    },
+    "0001171843-26-008070": {
+      "accession": "0001171843-26-008070",
+      "file_date": "2026-12-15",
+      "company": "Edesa Biotech, Inc.",
+      "tickers": [
+        "EDSA"
+      ],
+      "cik": "1540159",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
+    },
+    "0001193125-26-497524": {
+      "accession": "0001193125-26-497524",
+      "file_date": "2026-12-15",
+      "company": "Genasys Inc.",
+      "tickers": [
+        "GNSS"
+      ],
+      "cik": "924383",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
+    },
+    "0000046619-26-000023": {
+      "accession": "0000046619-26-000023",
+      "file_date": "2026-12-15",
+      "company": "HEICO CORP",
+      "tickers": [
+        "HEI",
+        "HEI-A"
+      ],
+      "cik": "46619",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
+    },
+    "0001628280-26-079107": {
+      "accession": "0001628280-26-079107",
+      "file_date": "2026-12-15",
+      "company": "NewtekOne, Inc.",
+      "tickers": [
+        "NEWT",
+        "NEWTG",
+        "NEWTH",
+        "NEWTI",
+        "NEWTO",
+        "NEWTP"
+      ],
+      "cik": "1587987",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
+    },
+    "0000072331-26-000085": {
+      "accession": "0000072331-26-000085",
+      "file_date": "2026-12-15",
+      "company": "NORDSON CORP",
+      "tickers": [
+        "NDSN"
+      ],
+      "cik": "72331",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "7.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
+    },
+    "0001193125-26-497549": {
+      "accession": "0001193125-26-497549",
+      "file_date": "2026-12-15",
+      "company": "WORTHINGTON ENTERPRISES, INC.",
+      "tickers": [
+        "WOR"
+      ],
+      "cik": "108516",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+      "first_seen": "2026-12-17T06:09:19+08:00"
     }
   },
-  "updated_at": "2026-12-16T06:09:20+08:00"
+  "updated_at": "2026-12-17T06:09:19+08:00"
 }

@@ -3061,5 +3061,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/vnce-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/0001193125-26-496716-index.htm",
     "saved_at": "2026-12-16T06:09:20+08:00"
+  },
+  {
+    "cik": "72331",
+    "company": "NORDSON CORP",
+    "accession": "0000072331-26-000085",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 848.124,
+        "unit": "USD millions",
+        "quote": "Sales | $ | 848,124"
+      },
+      "operating_income": {
+        "value": 241.473,
+        "unit": "USD millions",
+        "quote": "Operating profit | 241,473"
+      },
+      "net_income": {
+        "value": 180.464,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 180,464"
+      },
+      "diluted_eps": {
+        "value": 3.22,
+        "unit": "USD per share",
+        "quote": "Diluted earnings | $ | 3.22"
+      }
+    },
+    "guidance": {
+      "text": "Nordson expects fiscal 2027 sales of $3,245 to $3,365 million.",
+      "quote": "we expect to deliver sales in the range of $3,245 to $3,365 million in fiscal 2027"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says all three segments had record quarterly sales, and sales and adjusted earnings were at the high end of the latest guidance.",
+        "quote": "Our team delivered a strong finish to fiscal 2026, with record quarterly sales in each of our three segments and sales and adjusted earnings at the high end of our latest guidance ranges."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says fiscal 2026 brought record sales while keeping what he calls best-in-class EBITDA margins.",
+        "quote": "Fiscal 2026 was another strong year for Nordson, with record sales while maintaining our best-in-class EBITDA margins."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management says it enters fiscal 2027 with about $815 million of backlog, up 36% on the prior year end, excluding Contrinex.",
+        "quote": "we enter fiscal 2027 with approximately $815 million in backlog, up 36% from the prior year end, excluding backlog associated with the newly acquired Contrinex business"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO notes a dynamic macroeconomic and geopolitical environment but expects another year of strong, profitable growth.",
+        "quote": "While the macroeconomic and geopolitical environment can be dynamic as we look forward, our teams continue to stay close to our customers and execute with discipline."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the finish to the year strong, cites records and expects another year of strong, profitable growth, with only a brief note of a dynamic environment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/72331-0000072331-26-000085.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
+    "saved_at": "2026-12-17T06:09:19+08:00"
+  },
+  {
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "accession": "0001193125-26-497549",
+    "release_date": "2026-12-15",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.061,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 381,061"
+      },
+      "operating_income": {
+        "value": 20.38,
+        "unit": "USD millions",
+        "quote": "Operating income | 20,380"
+      },
+      "net_income": {
+        "value": 42.563,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to controlling interest | $ | 42,563"
+      },
+      "diluted_eps": {
+        "value": 0.87,
+        "unit": "USD per share",
+        "quote": "EPS – diluted | 0.87"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter brought double-digit organic growth and higher earnings, with adjusted EBITDA up 33%.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO credits sales growth in both segments, stronger Trade & Specialty Solutions earnings and higher contributions from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across end markets, including liquid cooling for data centres.",
+        "quote": "We are encouraged by the progress we're making in several of them, including the growing market for liquid cooling solutions in data centers."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered once again, cites double-digit organic growth and sees attractive growth opportunities, with no headwind named."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/108516-0001193125-26-497549.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+    "saved_at": "2026-12-17T06:09:19+08:00"
   }
 ]
