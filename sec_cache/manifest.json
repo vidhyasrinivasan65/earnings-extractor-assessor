@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T08:24:26+08:00",
+  "fetched_at": "2026-12-19T08:52:14+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 164 ms"
+      "detail": "HTTP 200, 32 KB in 93 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 145 ms"
+      "detail": "HTTP 200, 148 KB in 38 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 134 ms"
+      "detail": "HTTP 200, 156 KB in 15 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 131 ms"
+      "detail": "HTTP 200, 153 KB in 15 ms"
     },
     {
       "name": "Good Times Restaurants Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 201 ms"
+      "detail": "HTTP 200, 2 KB in 81 ms"
     },
     {
       "name": "Good Times Restaurants Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 164 KB in 261 ms"
+      "detail": "HTTP 200, 164 KB in 72 ms"
     },
     {
       "name": "NIKE, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 133 ms"
+      "detail": "HTTP 200, 2 KB in 75 ms"
     },
     {
       "name": "NIKE, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
       "ok": true,
-      "detail": "HTTP 200, 412 KB in 183 ms"
+      "detail": "HTTP 200, 412 KB in 142 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 262 ms"
+      "detail": "HTTP 200, 3,175 KB in 53 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 231 ms"
+      "detail": "HTTP 200, 4,447 KB in 52 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 253 ms"
+      "detail": "HTTP 200, 2,745 KB in 18 ms"
     },
     {
       "name": "Good Times Restaurants Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000825324.json",
       "ok": true,
-      "detail": "HTTP 200, 2,542 KB in 320 ms"
+      "detail": "HTTP 200, 2,542 KB in 227 ms"
     },
     {
       "name": "NIKE, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
       "ok": true,
-      "detail": "HTTP 200, 2,979 KB in 205 ms"
+      "detail": "HTTP 200, 2,979 KB in 51 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 220 ms"
+      "detail": "HTTP 200, 5,218 KB in 56 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,766 KB in 205 ms"
+      "detail": "HTTP 200, 3,766 KB in 55 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 231 ms"
+      "detail": "HTTP 200, 3,644 KB in 62 ms"
     },
     {
       "name": "NORDSON CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
       "ok": true,
-      "detail": "HTTP 200, 3,300 KB in 322 ms"
+      "detail": "HTTP 200, 3,300 KB in 212 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 204 ms"
+      "detail": "HTTP 200, 3,975 KB in 51 ms"
     }
   ],
   "files": [
