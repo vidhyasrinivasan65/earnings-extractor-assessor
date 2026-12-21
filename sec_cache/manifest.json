@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:22:07+08:00",
+  "fetched_at": "2026-12-21T08:41:31+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-20",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 126 ms"
+      "detail": "HTTP 200, 32 KB in 250 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 104 ms"
+      "detail": "HTTP 200, 148 KB in 140 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 68 ms"
+      "detail": "HTTP 200, 156 KB in 79 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 61 ms"
+      "detail": "HTTP 200, 153 KB in 113 ms"
     },
     {
       "name": "FUELCELL ENERGY INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 131 ms"
+      "detail": "HTTP 200, 4 KB in 141 ms"
     },
     {
       "name": "FUELCELL ENERGY INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 431 KB in 111 ms"
+      "detail": "HTTP 200, 431 KB in 1120 ms"
     },
     {
       "name": "Accenture plc filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 574 ms"
+      "detail": "HTTP 200, 2 KB in 116 ms"
     },
     {
       "name": "Accenture plc filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 84 ms"
+      "detail": "HTTP 200, 11 KB in 257 ms"
     },
     {
       "name": "Accenture plc press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
       "ok": true,
-      "detail": "HTTP 200, 366 KB in 594 ms"
+      "detail": "HTTP 200, 366 KB in 259 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 99 ms"
+      "detail": "HTTP 200, 3,175 KB in 116 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 142 ms"
+      "detail": "HTTP 200, 4,447 KB in 204 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 128 ms"
+      "detail": "HTTP 200, 2,745 KB in 111 ms"
     },
     {
       "name": "FUELCELL ENERGY INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json",
       "ok": true,
-      "detail": "HTTP 200, 3,124 KB in 531 ms"
+      "detail": "HTTP 200, 3,124 KB in 280 ms"
     },
     {
       "name": "Accenture plc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
       "ok": true,
-      "detail": "HTTP 200, 4,444 KB in 144 ms"
+      "detail": "HTTP 200, 4,444 KB in 133 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 346 ms"
+      "detail": "HTTP 200, 5,218 KB in 155 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 145 ms"
+      "detail": "HTTP 200, 3,644 KB in 225 ms"
     },
     {
       "name": "NORDSON CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
       "ok": true,
-      "detail": "HTTP 200, 3,300 KB in 734 ms"
+      "detail": "HTTP 200, 3,300 KB in 125 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 110 ms"
+      "detail": "HTTP 200, 3,975 KB in 197 ms"
     }
   ],
   "files": [
