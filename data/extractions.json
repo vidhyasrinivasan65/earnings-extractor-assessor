@@ -3190,5 +3190,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
     "saved_at": "2026-12-17T06:09:19+08:00"
+  },
+  {
+    "cik": "1000230",
+    "company": "OPTICAL CABLE CORP",
+    "accession": "0001437749-26-040490",
+    "release_date": "2026-12-21",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 27.135,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 27,135"
+      },
+      "operating_income": {
+        "value": 3.362,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 3,362"
+      },
+      "net_income": {
+        "value": 3.087,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 3,087"
+      },
+      "diluted_eps": {
+        "value": 0.35,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share: Basic and diluted | $ | 0.35"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says net sales grew 23.3% for the year and 36.8% in the fourth quarter, on demand at home and abroad.",
+        "quote": "Net sales increased 23.3% for the year and 36.8% in the fourth quarter, reflecting robust domestic and international demand in our enterprise, data center, and various other specialty target market sectors."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says gross profit grew faster than net sales because of manufacturing operating leverage.",
+        "quote": "Our strong manufacturing operating leverage created disproportionate increases in gross profit as net sales grew. Gross profit increased 44.7% for the year and 68.4% in the fourth quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says SG&A expenses fell as a share of net sales in the fourth quarter, to 26.7% from 30.4%.",
+        "quote": "SG&A expenses as a percentage of net sales decreased to 26.7% in fourth quarter of fiscal year 2026, compared to 30.4% in the same period last year"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO believes there are significant opportunities for further growth as fiscal year 2027 begins.",
+        "quote": "As we begin fiscal year 2027, we believe there are significant opportunities for further growth ahead"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a record year with strong financial results, and is excited to build on the momentum."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1000230-0001437749-26-040490.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm",
+    "saved_at": "2026-12-23T06:09:21+08:00"
+  },
+  {
+    "cik": "886128",
+    "company": "FUELCELL ENERGY INC",
+    "accession": "0001104659-26-138076",
+    "release_date": "2026-12-17",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 52.691,
+        "unit": "USD millions",
+        "quote": "Total revenues | 52,691"
+      },
+      "operating_income": {
+        "value": -51.095,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (51,095)"
+      },
+      "net_income": {
+        "value": -48.435,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to FuelCell Energy, Inc. | (48,435)"
+      },
+      "diluted_eps": {
+        "value": -0.62,
+        "unit": "USD per share",
+        "quote": "Loss per share basic and diluted: Net loss per share attributable to common stockholders | $ | (0.62)"
+      }
+    },
+    "guidance": {
+      "text": "For the first quarter of fiscal 2027, the company expects revenue of $20 million to $24 million and Adjusted EBITDA (a non-GAAP measure) of $(24) million to $(21) million.",
+      "quote": "For the first quarter of fiscal 2027, FuelCell Energy expects revenue in the range of $20 million to $24 million and Adjusted EBITDA in the range of $(24) million to $(21) million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CFO says current product costs and production volumes continued to weigh on gross margins.",
+        "quote": "Our fiscal 2026 results reflect the continued impact of current product costs and production volumes on gross margins."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The company says fourth quarter revenue fell 4%, mainly on lower generation, service and advanced technologies revenue, partly offset by product revenue.",
+        "quote": "Fourth quarter revenue of $52.7 million decreased 4% from the comparable prior year quarter, primarily due to lower generation revenue from lower operating output and lower service and advanced technologies contract revenue"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the year ended with more than $4 billion of committed and awarded capacity backlog.",
+        "quote": "entered into our first capacity reservation agreement with a data center operator, and ended the year with more than $4 billion of committed and awarded capacity backlog"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects first quarter revenue to be lower than both a year earlier and the previous quarter.",
+        "quote": "The Company expects revenue to be lower in the first quarter on a year-over-year and sequential basis due to the lapping of significant project deliveries for South Korea in 2026"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites meaningful progress but says there is more work to do, and the CFO points to the impact of product costs on gross margins."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/886128-0001104659-26-138076.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm",
+    "saved_at": "2026-12-23T06:09:21+08:00"
   }
 ]

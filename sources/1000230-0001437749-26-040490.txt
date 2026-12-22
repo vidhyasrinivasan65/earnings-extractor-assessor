@@ -1,0 +1,112 @@
+Company: OPTICAL CABLE CORP (CIK 1000230)
+Accession: 0001437749-26-040490
+Results released: 2026-12-21
+Press release: https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm
+Saved: 2026-12-23T06:09:21+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex_1060514.htm EXHIBIT 99.1
+Exhibit 99.1
+OPTICAL CABLE CORPORATION 5290 Concourse Drive Roanoke, VA 24019 (Nasdaq GM: OCC) www.occfiber.com
+AT THE COMPANY:
+Neil Wilkin | Tracy Smith
+Chairman, President & CEO | Executive Vice President & CFO
+(540) 265-0690 | (540) 265-0690
+investorrelations@occfiber.com | investorrelations@occfiber.com
+AT JOELE FRANK, WILKINSON BRIMMER KATCHER:
+Aaron Palash | Caroline Felix
+(212) 355-4449 ext. 8603 | (212) 355-4449 ext. 8980
+occ-jfwbk@joelefrank.com | occ-jfwbk@joelefrank.com
+FOR IMMEDIATE RELEASE
+OPTICAL CABLE CORPORATION REPORTS
+FOURTH QUARTER AND FISCAL YEAR 2026 FINANCIAL RESULTS
+OCC Achieved Highest Annual and Quarterly Net Sales in its History
+Net Sales Increased 23.3% and Gross Profit Increased 44.7% in Fiscal 2026
+Roanoke, Va., December 17, 2026 — Optical Cable Corporation (Nasdaq GM: OCC) (“OCC®” or the “Company”) today announced financial results for its fourth quarter and fiscal year 2026 ended October 31, 2026.
+Fiscal Year 2026 Financial Results
+During fiscal year 2026, OCC recorded the highest annual net sales in the Company’s history.
+Consolidated net sales for fiscal year 2026 were $90.1 million, an increase of 23.3% compared to $73.0 million for fiscal year 2025. OCC achieved net sales growth in enterprise, data center, and various other specialty markets during fiscal 2026, compared to last year.
+Net sales to customers in the United States increased 19.6% and net sales to customers outside of the United States increased 37.4% in fiscal year 2026, compared to last year.
+Gross profit increased 44.7% to $32.7 million in fiscal year 2026, compared to $22.6 million in fiscal year 2025, due to increased volumes and the resulting positive impact of the Company’s manufacturing operating leverage as gross profit disproportionately increased at a higher rate than the 23.3% increase in net sales.
+Optical Cable Corp. – Fourth Quarter 2026 Earnings Release
+Page 2 of 6
+Gross profit margin, or gross profit as a percentage of net sales, increased to 36.3% during fiscal year 2026, compared to 30.9% in fiscal year 2025.
+SG&A expenses were $26.0 million during fiscal year 2026, compared to $23.0 million during fiscal year 2025, primarily due to increases in employee costs, contracted sales personnel-related costs, and shipping costs as net sales increased. SG&A expenses as a percentage of net sales decreased to 28.9% in fiscal year 2026, compared to 31.4% in fiscal year 2025, as a result of the Company’s SG&A expense operating leverage.
+OCC recorded net income of $5.6 million, or $0.63 per share, during fiscal year 2026, compared to a net loss of $1.5 million, or $0.18 per share, during fiscal year 2025.
+Fourth Quarter 2026 Financial Results
+During the fourth quarter of fiscal year 2026, OCC recorded the highest quarterly net sales in the Company’s history.
+Consolidated net sales for the fourth quarter of fiscal year 2026 were $27.1 million, an increase of 36.8% compared to $19.8 million for the same period in the prior year, driven by sales increases in the Company’s enterprise, data center, and various other specialty markets.
+Net sales to customers in the United States increased 32.2% and net sales to customers outside of the United States increased 56.0% in the fourth quarter of fiscal year 2026, compared to the same period last year.
+Gross profit increased 68.4% to $10.6 million in the fourth quarter of fiscal year 2026, compared to $6.3 million for the same period in fiscal year 2025, with the Company’s manufacturing operating leverage positively impacting gross profit.
+Gross profit margin increased to 39.2% in the fourth quarter of fiscal year 2026, compared to 31.9% for the same period in fiscal year 2025.
+SG&A expenses increased to $7.3 million in the fourth quarter of fiscal year 2026, compared to $6.0 million during the same period in fiscal year 2025, primarily as a result of increases in employee and contracted sales personnel-related costs. SG&A expenses as a percentage of net sales decreased to 26.7% in fourth quarter of fiscal year 2026, compared to 30.4% in the same period last year, as a result of the Company’s SG&A expense operating leverage.
+For the fourth quarter of fiscal year 2026, OCC recorded net income of $3.1 million, or $0.35 per share, compared to net income of $49,000, or $0.01 per basic and diluted share, during the same period of fiscal year 2025.
+Optical Cable Corp. – Fourth Quarter 2026 Earnings Release
+Page 3 of 6
+Management's Comments
+Neil Wilkin, President and Chief Executive Officer of OCC, said, “Fiscal year 2026 was a record year for OCC, and we are proud to have achieved the highest annual and quarterly net sales in our Company’s history. Net sales increased 23.3% for the year and 36.8% in the fourth quarter, reflecting robust domestic and international demand in our enterprise, data center, and various other specialty target market sectors. Our strong manufacturing operating leverage created disproportionate increases in gross profit as net sales grew. Gross profit increased 44.7% for the year and 68.4% in the fourth quarter.”
+“Our strong financial results reflect the strength of our team and the successful execution of our growth strategies across our diverse range of targeted market sectors. Over the course of the year, we capitalized on our established presence, competitive positioning, and deep market knowledge to drive growth and value creation. We are encouraged by the successes of this past year and excited to build on our momentum. As we begin fiscal year 2027, we believe there are significant opportunities for further growth ahead, and we remain focused on capturing growth, delivering exceptional service to our customers and end-users, and driving sustainable value creation for our shareholders,” Mr. Wilkin added.
+Conference Call Information
+As previously announced, OCC will host a conference call today, December 17, 2026, at 11:00 a.m. Eastern Time. Individuals wishing to participate in the conference call should call (833) 316-1983 in the U.S. or (785) 838-9310 internationally, Conference ID: OCCQ426. For interested individuals unable to join the call, a replay will be available through Thursday, December 24, 2026, by dialing (800) 688-7036 or (402) 220-1346. The call will also be broadcast live over the internet and can be accessed by visiting the investor relations section of the Company’s website at www.occfiber.com.
+Company Information
+Optical Cable Corporation (“OCC®”) is a leading manufacturer of a broad range of fiber optic and copper data communication cabling and connectivity solutions primarily for the enterprise, data center and various harsh environment and specialty markets, offering integrated suites of high-quality products which operate as a system solution or seamlessly integrate with other components.
+OCC® is internationally recognized for pioneering innovative fiber optic and copper communications technologies, including fiber optic cable designs for the most demanding environments and applications, copper connectivity designs to meet the highest data communication industry standards, as well as a broad product offering built on the evolution of these fundamental technologies.
+OCC uses its expertise to deliver cabling and connectivity products and integrated solutions that are best suited to the performance requirements of end-user applications. And OCC’s product solutions offerings cover a broad range of applications—from commercial, enterprise network, data center, residential, and campus installations to customized products for specialty applications and harsh environments, including military, industrial, mining, petrochemical, renewable energy, broadcast and wireless carrier applications.
+Optical Cable Corp. – Fourth Quarter 2026 Earnings Release
+Page 4 of 6
+Founded in 1983, OCC is headquartered in Roanoke, Virginia with offices, manufacturing and warehouse facilities located in Roanoke, Virginia, near Asheville, North Carolina and near Dallas, Texas. OCC’s facilities are ISO 9001:2015 registered and its Dallas facility is also MIL-STD-790G certified.
+Optical Cable Corporation™, OCC®, Procyon®, Superior Modular Products™, SMP Data Communications™, Applied Optical Systems™, and associated logos are trademarks of Optical Cable Corporation.
+Further information about OCC® is available at www.occfiber.com.
+FORWARD-LOOKING INFORMATION
+This news release by Optical Cable Corporation and its subsidiaries (collectively, the “Company” or “OCC”) may contain certain forward-looking information within the meaning of the federal securities laws. The forward-looking information may include, among other information, (i) statements concerning our outlook for the future, (ii) statements of belief, anticipation or expectation, (iii) future plans, strategies or anticipated events, and (iv) similar information and statements concerning matters that are not historical facts. Such forward-looking information is subject to known and unknown variables, uncertainties, contingencies and risks that may cause actual events or results to differ materially from our expectations, and such known and unknown variables, uncertainties, contingencies and risks may also adversely affect Optical Cable Corporation and its subsidiaries, the Company’s future results of operations and future financial condition, and/or the future equity value of the Company. A partial list of such variables, uncertainties, contingencies and risks that could cause or contribute to such differences from our expectations or that could otherwise adversely affect Optical Cable Corporation and its subsidiaries is set forth in Optical Cable Corporation’s quarterly and annual reports filed with the Securities and Exchange Commission (“SEC”) under the heading “Forward-Looking Information.” OCC’s quarterly and annual reports are available to the public on the SEC’s website at www.sec.gov. In providing forward-looking information, the Company expressly disclaims any obligation to update this information, whether as a result of new information, future events or otherwise except as required by applicable laws and regulations.
+(Financial Tables Follow)
+Optical Cable Corp. – Fourth Quarter 2026 Earnings Release
+Page 5 of 6
+OPTICAL CABLE CORPORATION
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(thousands, except per share data)
+(unaudited)
+Three Months Ended | Year Ended
+Oct 31, | Oct 31,
+2026 | 2025 | 2026 | 2025
+Net sales | $ | 27,135 | $ | 19,829 | $ | 90,077 | $ | 73,038
+Cost of goods sold | 16,494 | 13,511 | 57,377 | 50,439
+Gross profit | 10,641 | 6,318 | 32,700 | 22,599
+SG&A expenses | 7,259 | 6,029 | 26,049 | 22,969
+Royalty expense, net | 6 | 6 | 26 | 26
+Amortization of intangible assets | 14 | 14 | 55 | 54
+Income (loss) from operations | 3,362 | 269 | 6,570 | (450 | )
+Interest expense, net | (231 | ) | (233 | ) | (923 | ) | (1,005 | )
+Other, net | 3 | 12 | (5 | ) | 31
+Other expense, net | (228 | ) | (221 | ) | (928 | ) | (974 | )
+Income (loss) before income taxes | 3,134 | 48 | 5,642 | (1,424 | )
+Income tax expense (benefit) | 47 | (1 | ) | 39 | 31
+Net income (loss) | $ | 3,087 | $ | 49 | $ | 5,603 | $ | (1,455 | )
+Net income (loss) per share:
+Basic and diluted | $ | 0.35 | $ | 0.01 | $ | 0.63 | $ | (0.18 | )
+Weighted average shares outstanding:
+Basic and diluted | 8,842 | 8,870 | 8,844 | 8,046
+--MORE--
+Optical Cable Corp. – Fourth Quarter 2026 Earnings Release
+Page 6 of 6
+OPTICAL CABLE CORPORATION
+CONDENSED CONSOLIDATED BALANCE SHEET DATA
+(thousands)
+(unaudited)
+October 31, | October 31,
+2026 | 2025
+Cash | $ | 365 | $ | 238
+Trade accounts receivable, net | 14,376 | 10,281
+Inventories | 22,752 | 19,802
+Other current assets | 431 | 435
+Total current assets | 37,924 | 30,756
+Non-current assets | 9,888 | 9,304
+Total assets | $ | 47,812 | $ | 40,060
+Current liabilities | $ | 15,871 | $ | 16,853
+Non-current liabilities | 4,383 | 1,633
+Total liabilities | 20,254 | 18,486
+Redeemable restricted common stock | 7,951 | 5,067
+Total shareholders’ equity | 19,607 | 16,507
+Total liabilities, redeemable restricted common stock and shareholders’ equity | $ | 47,812 | $ | 40,060
+###
