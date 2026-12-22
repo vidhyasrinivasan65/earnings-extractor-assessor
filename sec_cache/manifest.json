@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T10:39:19+08:00",
+  "fetched_at": "2026-12-22T10:50:55+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,103 +16,103 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-21",
       "ok": true,
-      "detail": "HTTP 200, 34 KB in 844 ms"
+      "detail": "HTTP 200, 34 KB in 50 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 126 ms"
+      "detail": "HTTP 200, 148 KB in 236 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 129 ms"
+      "detail": "HTTP 200, 156 KB in 39 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 117 ms"
+      "detail": "HTTP 200, 153 KB in 39 ms"
     },
     {
       "name": "OPTICAL CABLE CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 249 ms"
+      "detail": "HTTP 200, 2 KB in 58 ms"
     },
     {
       "name": "OPTICAL CABLE CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 124 ms"
+      "detail": "HTTP 200, 11 KB in 24 ms"
     },
     {
       "name": "OPTICAL CABLE CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm",
       "ok": true,
-      "detail": "HTTP 200, 168 KB in 171 ms"
+      "detail": "HTTP 200, 168 KB in 51 ms"
     },
     {
       "name": "FUELCELL ENERGY INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 98 ms"
+      "detail": "HTTP 200, 4 KB in 48 ms"
     },
     {
       "name": "FUELCELL ENERGY INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 431 KB in 188 ms"
+      "detail": "HTTP 200, 431 KB in 35 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 311 ms"
+      "detail": "HTTP 200, 3,175 KB in 77 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 535 ms"
+      "detail": "HTTP 200, 4,447 KB in 40 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 300 ms"
+      "detail": "HTTP 200, 2,745 KB in 25 ms"
     },
     {
       "name": "OPTICAL CABLE CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000230.json",
       "ok": true,
-      "detail": "HTTP 200, 2,399 KB in 4283 ms"
+      "detail": "HTTP 200, 2,399 KB in 25 ms"
     },
     {
       "name": "FUELCELL ENERGY INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json",
       "ok": true,
-      "detail": "HTTP 200, 3,124 KB in 315 ms"
+      "detail": "HTTP 200, 3,124 KB in 270 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 414 ms"
+      "detail": "HTTP 200, 3,644 KB in 43 ms"
     },
     {
       "name": "NORDSON CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
       "ok": true,
-      "detail": "HTTP 200, 3,300 KB in 226 ms"
+      "detail": "HTTP 200, 3,300 KB in 191 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 3167 ms"
+      "detail": "HTTP 200, 3,975 KB in 388 ms"
     }
   ],
   "files": [
