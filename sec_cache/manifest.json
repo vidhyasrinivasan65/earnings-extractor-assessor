@@ -1,137 +1,130 @@
 {
-  "fetched_at": "2026-12-22T10:50:55+08:00",
+  "fetched_at": "2026-12-23T09:18:26+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-16",
-    "end": "2026-12-21",
+    "start": "2026-12-21",
+    "end": "2026-12-22",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 17,
-  "answered": 17,
+  "requests": 16,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-21",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-22",
       "ok": true,
-      "detail": "HTTP 200, 34 KB in 50 ms"
+      "detail": "HTTP 200, 8 KB in 865 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 236 ms"
+      "detail": "HTTP 200, 148 KB in 43 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 39 ms"
+      "detail": "HTTP 200, 156 KB in 18 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 39 ms"
+      "detail": "HTTP 200, 153 KB in 16 ms"
     },
     {
-      "name": "OPTICAL CABLE CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/index.json",
+      "name": "Track Group, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 58 ms"
+      "detail": "HTTP 200, 1 KB in 98 ms"
     },
     {
-      "name": "OPTICAL CABLE CORP filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm",
+      "name": "Track Group, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 24 ms"
+      "detail": "HTTP 200, 10 KB in 77 ms"
     },
     {
-      "name": "OPTICAL CABLE CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm",
+      "name": "Track Group, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
       "ok": true,
-      "detail": "HTTP 200, 168 KB in 51 ms"
+      "detail": "HTTP 200, 187 KB in 102 ms"
     },
     {
-      "name": "FUELCELL ENERGY INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/index.json",
+      "name": "Serapha Bio, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 48 ms"
+      "detail": "HTTP 200, 2 KB in 77 ms"
     },
     {
-      "name": "FUELCELL ENERGY INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+      "name": "Serapha Bio, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 431 KB in 35 ms"
+      "detail": "HTTP 200, 14 KB in 237 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 77 ms"
+      "detail": "HTTP 200, 3,175 KB in 105 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 40 ms"
+      "detail": "HTTP 200, 4,447 KB in 27 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 25 ms"
+      "detail": "HTTP 200, 2,745 KB in 29 ms"
     },
     {
-      "name": "OPTICAL CABLE CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000230.json",
+      "name": "Track Group, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045942.json",
       "ok": true,
-      "detail": "HTTP 200, 2,399 KB in 25 ms"
+      "detail": "HTTP 200, 2,895 KB in 341 ms"
     },
     {
-      "name": "FUELCELL ENERGY INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json",
+      "name": "Serapha Bio, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
       "ok": true,
-      "detail": "HTTP 200, 3,124 KB in 270 ms"
-    },
-    {
-      "name": "COSTCO WHOLESALE CORP /NEW company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 43 ms"
-    },
-    {
-      "name": "NORDSON CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,300 KB in 191 ms"
+      "detail": "HTTP 200, 575 KB in 30 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 388 ms"
+      "detail": "HTTP 200, 3,975 KB in 21 ms"
+    },
+    {
+      "name": "OPTICAL CABLE CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000230.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,399 KB in 186 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000072331.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000886128.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001000230.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001045942.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001782303.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1000230_000143774926040490_0001437749-26-040490-index.htm",
-    "www.sec.gov_Archives_edgar_data_1000230_000143774926040490_ex_1060514.htm",
-    "www.sec.gov_Archives_edgar_data_1000230_000143774926040490_index.json",
-    "www.sec.gov_Archives_edgar_data_886128_000110465926138076_fcel-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_886128_000110465926138076_index.json"
+    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_0001437749-26-040554-index.htm",
+    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_ex_1061442.htm",
+    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_index.json",
+    "www.sec.gov_Archives_edgar_data_1782303_000119312526507016_d103009dex991.htm",
+    "www.sec.gov_Archives_edgar_data_1782303_000119312526507016_index.json"
   ]
 }
