@@ -40095,5 +40095,432 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-25T06:37:33+08:00"
+  },
+  {
+    "accession": "0001193125-26-497549",
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 381,061 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 20,380 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 42,563 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 0.87. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (381,061, 20,380, 42,563 and 0.87). The check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no financial guidance, so none is missing."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the headline figures, each with its exact quote, with net income taken as the figure attributable to the controlling interest."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "381.061 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "20.38 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "42.563 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.87 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release: net sales 381,061 against 327,452 (+16.4%), or +10.2% without acquisitions. Net income was 42,563 against 27,328, and adjusted EBITDA 80.3 against 60.5 million (+33%)."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release text: Building Performance sales +17.7% (+7.9% without acquisitions), Trade & Specialty +14.0% with adjusted EBITDA up 8.7 to 23.9 million. WAVE gave 3.3 and ClarkDietrich 4.7 million more."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the latest trend in the release: net sales +16.4% and operating income 20,380 against 12,264 a year ago. The data-centre market itself is not in the numbers."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Release tables on a year ago: net sales +16.4%, operating income 20,380 against 12,264, and diluted EPS 0.87 against 0.55. Operating cash flow fell, to 41.2 from 51.5 million."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 381.061,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 20.38,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 42.563,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.87,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 5.348225087321977,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 11.169602767011057,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter brought double-digit organic growth and higher earnings, with adjusted EBITDA up 33%.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO credits sales growth in both segments, stronger Trade & Specialty Solutions earnings and higher contributions from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across end markets, including liquid cooling for data centres.",
+        "quote": "We are encouraged by the progress we're making in several of them, including the growing market for liquid cooling solutions in data centers.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered once again, cites double-digit organic growth and sees attractive growth opportunities, with no headwind named."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:43+08:00"
+  },
+  {
+    "accession": "0001437749-26-040490",
+    "cik": "1000230",
+    "company": "OPTICAL CABLE CORP",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 27,135 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 3,362 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 3,087 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 0.35. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (27,135, 3,362, 3,087 and 0.35). The check against the 10-K is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no guidance, so none is missing."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the headline figures and four management claims, each with its exact quote. The release itself is dated 17 December, four days before the filing."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "27.135 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "3.362 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "3.087 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.35 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release tables: net sales 27,135 against 19,829 in the quarter (+36.8%) and 90,077 against 73,038 in the year (+23.3%). The tables do not split sales by market sector."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release tables: gross profit 10,641 against 6,318 in the quarter (+68.4%) and 32,700 against 22,599 in the year (+44.7%), both faster than net sales (+36.8% and +23.3%)."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Release tables: SG&A 7,259 on net sales of 27,135 is about 26.75%, against 6,029 on 19,829 (30.4%). In dollars, SG&A rose 20.4%, more slowly than net sales (+36.8%)."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the latest trend in the release tables: net sales +36.8% on a year ago, and operating income 3,362 against 269. The release gives no figure for 2027."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Release tables on a year ago: net sales +36.8%, gross profit +68.4%, and net income 3,087 against 49. For the year, net income was 5,603 against a loss of 1,455."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 27.135,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 3.362,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 3.087,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.35,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 12.389902340151096,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 11.376451077943615,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says net sales grew 23.3% for the year and 36.8% in the fourth quarter, on demand at home and abroad.",
+        "quote": "Net sales increased 23.3% for the year and 36.8% in the fourth quarter, reflecting robust domestic and international demand in our enterprise, data center, and various other specialty target market sectors.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says gross profit grew faster than net sales because of manufacturing operating leverage.",
+        "quote": "Our strong manufacturing operating leverage created disproportionate increases in gross profit as net sales grew. Gross profit increased 44.7% for the year and 68.4% in the fourth quarter.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says SG&A expenses fell as a share of net sales in the fourth quarter, to 26.7% from 30.4%.",
+        "quote": "SG&A expenses as a percentage of net sales decreased to 26.7% in fourth quarter of fiscal year 2026, compared to 30.4% in the same period last year",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO believes there are significant opportunities for further growth as fiscal year 2027 begins.",
+        "quote": "As we begin fiscal year 2027, we believe there are significant opportunities for further growth ahead",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a record year with strong financial results, and is excited to build on the momentum."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:43+08:00"
   }
 ]
