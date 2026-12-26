@@ -1,130 +1,123 @@
 {
-  "fetched_at": "2026-12-25T09:44:44+08:00",
+  "fetched_at": "2026-12-26T09:06:05+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-21",
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 16,
-  "answered": 16,
+  "requests": 15,
+  "answered": 15,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-24",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-25",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 109 ms"
+      "detail": "HTTP 200, 16 KB in 213 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 65 ms"
+      "detail": "HTTP 200, 148 KB in 56 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 51 ms"
+      "detail": "HTTP 200, 156 KB in 40 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 61 ms"
+      "detail": "HTTP 200, 153 KB in 17 ms"
     },
     {
-      "name": "KB HOME filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/index.json",
+      "name": "Citius Pharmaceuticals, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 37 ms"
+      "detail": "HTTP 200, 1 KB in 132 ms"
     },
     {
-      "name": "KB HOME filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/0000795266-26-000085-index.htm",
+      "name": "Citius Pharmaceuticals, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/ea031640501ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 41 ms"
+      "detail": "HTTP 200, 106 KB in 147 ms"
     },
     {
-      "name": "KB HOME press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+      "name": "PAYCHEX INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/index.json",
       "ok": true,
-      "detail": "HTTP 200, 248 KB in 82 ms"
+      "detail": "HTTP 200, 1 KB in 69 ms"
     },
     {
-      "name": "Serapha Bio, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
+      "name": "PAYCHEX INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 53 ms"
-    },
-    {
-      "name": "Serapha Bio, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
-      "ok": true,
-      "detail": "HTTP 200, 14 KB in 30 ms"
+      "detail": "HTTP 200, 909 KB in 98 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 97 ms"
+      "detail": "HTTP 200, 3,175 KB in 24 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 89 ms"
+      "detail": "HTTP 200, 4,447 KB in 50 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 87 ms"
+      "detail": "HTTP 200, 2,745 KB in 15 ms"
     },
     {
-      "name": "KB HOME company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000795266.json",
+      "name": "Citius Pharmaceuticals, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 3,502 KB in 284 ms"
+      "detail": "HTTP 200, 1,617 KB in 182 ms"
     },
     {
-      "name": "Serapha Bio, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
+      "name": "PAYCHEX INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723531.json",
       "ok": true,
-      "detail": "HTTP 200, 575 KB in 76 ms"
+      "detail": "HTTP 200, 3,465 KB in 42 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 180 ms"
+      "detail": "HTTP 200, 3,975 KB in 53 ms"
     },
     {
       "name": "OPTICAL CABLE CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000230.json",
       "ok": true,
-      "detail": "HTTP 200, 2,399 KB in 379 ms"
+      "detail": "HTTP 200, 2,399 KB in 60 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000795266.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000723531.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001000230.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001506251.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001782303.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1782303_000119312526507016_d103009dex991.htm",
-    "www.sec.gov_Archives_edgar_data_1782303_000119312526507016_index.json",
-    "www.sec.gov_Archives_edgar_data_795266_000079526626000085_0000795266-26-000085-index.htm",
-    "www.sec.gov_Archives_edgar_data_795266_000079526626000085_exh991kbh-earningsrelease1.htm",
-    "www.sec.gov_Archives_edgar_data_795266_000079526626000085_index.json"
+    "www.sec.gov_Archives_edgar_data_1506251_000121390026132618_ea031640501ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1506251_000121390026132618_index.json",
+    "www.sec.gov_Archives_edgar_data_723531_000072353126000011_index.json",
+    "www.sec.gov_Archives_edgar_data_723531_000072353126000011_payx-ex99_1.htm"
   ]
 }
