@@ -3325,5 +3325,124 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm",
     "saved_at": "2026-12-23T06:09:21+08:00"
+  },
+  {
+    "cik": "1471727",
+    "company": "SRX Global Inc.",
+    "accession": "0001493152-26-058209",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "For the full fiscal year, net sales rose 92% to $12.6 million, largely because Halo was included for a full year.",
+        "quote": "Net sales increased 92% to $12.6 million from $6.5 million in fiscal 2025, largely reflecting a full year of Halo operations compared with just over five months following the April 2025 reverse merger."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "For the full fiscal year, gross margin widened by about 940 basis points to 32.8%.",
+        "quote": "Gross profit increased to $4.1 million from $1.5 million, with gross margin expanding approximately 940 basis points to 32.8% from 23.4%."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "For the full fiscal year, the consolidated net loss narrowed to $21.7 million from $45.0 million, which included a loss from discontinued operations.",
+        "quote": "Consolidated net loss narrowed to $21.7 million from $45.0 million in fiscal 2025, which included a $36.4 million loss from discontinued operations related to the Company’s former healthcare business."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company starts fiscal 2027 with no borrowings, substantial liquidity and a portfolio already generating income and cash.",
+        "quote": "We enter fiscal 2027 with no outstanding borrowings, substantial liquidity, a diversified portfolio that is already generating investment income and cash proceeds, and multiple opportunities to unlock value across our existing assets."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a pivotal year and points to substantial liquidity and multiple opportunities to unlock value."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1471727-0001493152-26-058209.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm",
+    "saved_at": "2026-12-30T06:09:23+08:00"
+  },
+  {
+    "cik": "1726978",
+    "company": "Goosehead Insurance, Inc.",
+    "accession": "0001726978-26-000103",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 110.118,
+        "unit": "USD millions",
+        "quote": "Total revenues | 110,118"
+      },
+      "operating_income": {
+        "value": 22.877,
+        "unit": "USD millions",
+        "quote": "Income from operations | 22,877"
+      },
+      "net_income": {
+        "value": 6.888,
+        "unit": "USD millions",
+        "quote": "Net Income attributable to Goosehead Insurance, Inc. | $ | 6,888"
+      },
+      "diluted_eps": {
+        "value": 0.28,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.28"
+      }
+    },
+    "guidance": {
+      "text": "The company reaffirms its full-year 2026 guidance and expects total revenues to grow organically between 12% and 19%.",
+      "quote": "Total revenues are expected to grow organically between 12% and 19%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the third quarter was strong, with total revenue up 17% and core revenue, a non-GAAP measure, up 13%.",
+        "quote": "We delivered strong third quarter results, with total revenue of $110.1 million, up 17%, and core revenue of $94.7 million, up 13%"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income before noncontrolling interests fell to $12.4 million from $13.9 million a year earlier.",
+        "quote": "Third quarter net income of $12.4 million decreased from net income of $13.9 million a year ago"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Total operating expenses rose to $87.2 million from $71.5 million a year earlier.",
+        "quote": "Total operating expenses for the third quarter of 2026 were $87.2 million, up from $71.5 million in the prior-year period."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company's capabilities position it to capture a substantial growth opportunity.",
+        "quote": "These capabilities are strengthening client relationships, expanding the ways we reach and serve clients, and positioning Goosehead to capture the substantial growth opportunity ahead."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong third quarter results and a substantial growth opportunity ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1726978-0001726978-26-000103.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
+    "saved_at": "2026-12-30T06:09:23+08:00"
   }
 ]
