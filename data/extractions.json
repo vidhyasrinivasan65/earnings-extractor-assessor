@@ -3444,5 +3444,93 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
     "saved_at": "2026-12-30T06:09:23+08:00"
+  },
+  {
+    "cik": "40570",
+    "company": "GEE Group Inc.",
+    "accession": "0001477932-26-007799",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.738,
+        "unit": "USD millions",
+        "quote": "NET REVENUES | 21,738"
+      },
+      "operating_income": {
+        "value": -14.145,
+        "unit": "USD millions",
+        "quote": "LOSS FROM OPERATIONS | (14,145 | )"
+      },
+      "net_income": {
+        "value": -13.97,
+        "unit": "USD millions",
+        "quote": "CONSOLIDATED NET LOSS | $ | (13,970 | )"
+      },
+      "diluted_eps": {
+        "value": -3.81,
+        "unit": "USD per share",
+        "quote": "Consolidated net loss per share | $ | (3.81 | )"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Consolidated revenue for the quarter was $21.7 million, compared with $23.5 million a year earlier.",
+        "quote": "Consolidated revenue of $21.7 million for the quarter ended September 30, 2026, compared with $23.5 million for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The quarter's net loss included a non-cash goodwill impairment charge of $13.3 million.",
+        "quote": "Consolidated net loss for the quarter ended September 30, 2026, included a non-cash impairment charge of $13.3 million to reduce the Company’s goodwill."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross margin for the quarter was 39.7%, compared with 35.8% a year earlier.",
+        "quote": "Gross profit and gross margin of $8.6 million and 39.7%, respectively, for the quarter ended September 30, 2026, compared with $8.4 million and 35.8%, respectively for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "Selling, general and administrative expenses for the quarter were $9.4 million, compared with $8.9 million a year earlier.",
+        "quote": "Selling, general and administrative expenses (\"SG&A\") of $9.4 million for the quarter ended September 30, 2026, compared with $8.9 million for the quarter ended September 30, 2025."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The highlights set a larger net loss, an impairment charge and lower revenue beside higher direct hire revenue and a higher gross margin."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/40570-0001477932-26-007799.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/job_ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/0001477932-26-007799-index.htm",
+    "saved_at": "2026-12-31T06:09:24+08:00"
+  },
+  {
+    "cik": "2028834",
+    "company": "21Shares Solana Staking ETF",
+    "accession": "0001213900-26-133568",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (closure notice, no quarterly figures)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/2028834-0001213900-26-133568.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/0001213900-26-133568-index.htm",
+    "saved_at": "2026-12-31T06:09:24+08:00"
   }
 ]
