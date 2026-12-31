@@ -10568,5 +10568,99 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2027-01-01T06:37:41+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2027-01-01-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 0,
+      "total": 3,
+      "failures": [
+        {
+          "name": "WORTHINGTON ENTERPRISES, INC. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        },
+        {
+          "name": "GEE Group Inc. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "21Shares Solana Staking ETF company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 3,
+      "checked": 3,
+      "rechecks": 3,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 12
+    },
+    "companies": [
+      {
+        "cik": "108516",
+        "company": "WORTHINGTON ENTERPRISES, INC.",
+        "accession": "0001193125-26-497549",
+        "period_label": "quarter ended 30 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "40570",
+        "company": "GEE Group Inc.",
+        "accession": "0001477932-26-007799",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "2028834",
+        "company": "21Shares Solana Staking ETF",
+        "accession": "0001213900-26-133568",
+        "period_label": "quarter ended 30 September 2026 (closure notice, no quarterly figures)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 2
+        }
+      }
+    ],
+    "headline": "Checked 3 extractions: 0 figures confirmed, 0 mismatches, 12 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2027-01-01T06:09:25+08:00",
+      "watch_brief": "briefs/2027-01-01-watch.md",
+      "brief_says": null,
+      "saved_for_run": 0,
+      "match": null
+    },
+    "offline": false
   }
 ]
