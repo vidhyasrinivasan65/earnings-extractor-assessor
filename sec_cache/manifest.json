@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T09:40:52+08:00",
+  "fetched_at": "2026-12-31T09:54:53+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,67 +16,67 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-29&enddt=2026-12-30",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 198 ms"
+      "detail": "HTTP 200, 7 KB in 783 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 197 ms"
+      "detail": "HTTP 200, 149 KB in 116 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 172 ms"
+      "detail": "HTTP 200, 156 KB in 29 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 169 ms"
+      "detail": "HTTP 200, 153 KB in 46 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 264 ms"
+      "detail": "HTTP 200, 3,175 KB in 212 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 321 ms"
+      "detail": "HTTP 200, 4,447 KB in 88 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 243 ms"
+      "detail": "HTTP 200, 2,745 KB in 93 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 271 ms"
+      "detail": "HTTP 200, 3,975 KB in 122 ms"
     },
     {
       "name": "OPTICAL CABLE CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000230.json",
       "ok": true,
-      "detail": "HTTP 200, 2,399 KB in 358 ms"
+      "detail": "HTTP 200, 2,399 KB in 120 ms"
     },
     {
       "name": "GEE Group Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040570.json",
       "ok": true,
-      "detail": "HTTP 200, 2,103 KB in 442 ms"
+      "detail": "HTTP 200, 2,103 KB in 113 ms"
     },
     {
       "name": "21Shares Solana Staking ETF company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002028834.json",
       "ok": true,
-      "detail": "HTTP 200, 47 KB in 155 ms"
+      "detail": "HTTP 200, 47 KB in 113 ms"
     }
   ],
   "files": [
