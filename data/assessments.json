@@ -44075,5 +44075,599 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2027-01-01T06:37:41+08:00"
+  },
+  {
+    "accession": "0001193125-26-497549",
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 381,061 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 20,380 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 42,563 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 0.87. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (381,061, 20,380, 42,563 and 0.87). The check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no financial guidance, so none is missing."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the headline figures, each with its exact quote, with net income taken as the figure attributable to the controlling interest."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "381.061 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "20.38 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "42.563 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.87 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release: net sales 381,061 against 327,452 (+16.4%), or +10.2% without acquisitions. Net income was 42,563 against 27,328, and adjusted EBITDA 80.3 against 60.5 million (+33%)."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release: Building Performance sales +17.7% (+7.9% without acquisitions), Trade & Specialty +14.0% with adjusted EBITDA up 8.7 to 23.9 million. WAVE gave 3.3 and ClarkDietrich 4.7 million more."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the latest trend in the release: net sales +16.4% and operating income 20,380 against 12,264 a year ago. The data-centre market itself is not in the numbers."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Release tables on a year ago: net sales +16.4%, operating income 20,380 against 12,264, and diluted EPS 0.87 against 0.55. Operating cash flow fell, to 41.2 from 51.5 million."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 381.061,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 20.38,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 42.563,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.87,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 5.348225087321977,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 11.169602767011057,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter brought double-digit organic growth and higher earnings, with adjusted EBITDA up 33%.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO credits sales growth in both segments, stronger Trade & Specialty Solutions earnings and higher contributions from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across end markets, including liquid cooling for data centres.",
+        "quote": "We are encouraged by the progress we're making in several of them, including the growing market for liquid cooling solutions in data centers.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered once again, cites double-digit organic growth and sees attractive growth opportunities, with no headwind named."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:39+08:00"
+  },
+  {
+    "accession": "0001477932-26-007799",
+    "cik": "40570",
+    "company": "GEE Group Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote holds 21,738 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds a loss of 14,145 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote holds a loss of 13,970 thousand. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote holds a loss of 3.81. The filed figures could not be read today, because the request to data.sec.gov was blocked (403)."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (21,738, -14,145, -13,970 and -3.81), with the right minus signs. The check against the 10-K is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no guidance, so none is missing."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The figures can be used as they stand. The extract leaves out the year-ago net loss (513 thousand), the $1.3 million of review costs in SG&A, and the chief executive's resignation from 31 December 2026."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "21.738 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "-14.145 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "-13.97 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "-3.81 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release table: net revenues 21,738 against 23,461 thousand, a fall of 7.3%. Contract staffing fell to 18,047 from 20,376, while direct hire rose to 3,691 from 3,085."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release table: goodwill impairment 13,287 within the reported net loss of 13,970 thousand. Adding the charge back, with no tax effect, leaves a loss of about 683, still larger than the 513 of a year ago."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Release tables: gross profit 8,626 on revenue of 21,738 is 39.7%, against 8,405 on 23,461 (35.8%). Operating margin was -65.1%, because of the 13,287 impairment."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Release table: SG&A 9,420 against 8,929 thousand (+5.5%), while revenue fell 7.3%. The release says SG&A includes $1.3 million of legal and consulting costs for the strategic alternatives review."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Release tables: revenue fell 7.3% and the net loss was 13,970 against 513 thousand, mostly the 13,287 impairment. Against that, gross margin rose to 39.7% from 35.8% and direct hire revenue rose 19.6%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 21.738,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": -14.145,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": -13.97,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": -3.81,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": -65.07038365995031,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": -64.26534179777349,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Consolidated revenue for the quarter was $21.7 million, compared with $23.5 million a year earlier.",
+        "quote": "Consolidated revenue of $21.7 million for the quarter ended September 30, 2026, compared with $23.5 million for the quarter ended September 30, 2025.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The quarter's net loss included a non-cash goodwill impairment charge of $13.3 million.",
+        "quote": "Consolidated net loss for the quarter ended September 30, 2026, included a non-cash impairment charge of $13.3 million to reduce the Company’s goodwill.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross margin for the quarter was 39.7%, compared with 35.8% a year earlier.",
+        "quote": "Gross profit and gross margin of $8.6 million and 39.7%, respectively, for the quarter ended September 30, 2026, compared with $8.4 million and 35.8%, respectively for the quarter ended September 30, 2025.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "Selling, general and administrative expenses for the quarter were $9.4 million, compared with $8.9 million a year earlier.",
+        "quote": "Selling, general and administrative expenses (\"SG&A\") of $9.4 million for the quarter ended September 30, 2026, compared with $8.9 million for the quarter ended September 30, 2025.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The highlights set a larger net loss, an impairment charge and lower revenue beside higher direct hire revenue and a higher gross margin."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:39+08:00"
+  },
+  {
+    "accession": "0001213900-26-133568",
+    "cik": "2028834",
+    "company": "21Shares Solana Staking ETF",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (closure notice, no quarterly figures)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this empty: the release is a notice that the fund will close, and gives no revenue."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this empty: the release is a notice that the fund will close, and gives no operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this empty: the release is a notice that the fund will close, and gives no net income."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this empty: the release is a notice that the fund will close, and gives no earnings per share."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The release is a closure notice with no results, and the watcher invented nothing."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "The release gives none of the four figures and no guidance, so the empty fields are not a fault."
+      },
+      "S3": {
+        "score": 2,
+        "reason": "No figure to use, and the extract gives only the words 'closure notice'. The analyst must open the release for the dates: last trading day 28 January 2027, liquidation 4 February 2027."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {},
+    "tone": null,
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [],
+    "watcher_tone": null,
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:39+08:00"
   }
 ]
